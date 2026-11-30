@@ -505,7 +505,7 @@ const DATA = {
             <p>礼包码对账 · 复核 SOP · AI Agent 审核 Skill</p>
             <div class="work-entry-stats">
               <span><b>12,687</b>行激活明细</span>
-              <span><b>1</b>个 AI Agent 审核 Skill</span>
+              <span><b>1,732</b>行标记待复核</span>
               <span><b>6.8w</b>条选址数据</span>
             </div>
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
@@ -663,7 +663,7 @@ const DATA = {
           <p>整理五批礼包码的激活记录，交付对账表和复核 SOP；还做了一个 AI Agent Skill，按当期规则复算达人结算。</p>
           <div class="case-stats">
             <span><b>12,687</b>行激活记录</span>
-            <span><b>1</b>份复核 SOP</span>
+            <span><b>1,732</b>行标记待复核</span>
             <span><b>1</b>个 AI Agent 审核 Skill</span>
           </div>
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1127,39 +1127,64 @@ const DATA = {
     title: "礼包码对账与结算审核",
     html: `
       <p class="case-detail-kicker">网易互娱《大唐无双》· 2026 年 4–10 月激活数据</p>
-      <h3 class="case-detail-title">对完这一批，下个月也能照着查</h3>
-      <p class="case-detail-lead">达人把礼包码发给玩家，玩家兑换后，后台会留下激活记录。我把五批记录整理成能对账的工作簿，再写了一份同事能照着做的复核 SOP。达人月度结算里反复要做的复算，我另外做成了一个 AI Agent Skill。</p>
+      <h3 class="case-detail-title">五批礼包码，用掉了多少，来的是哪些玩家</h3>
+      <p class="case-detail-lead">玩家兑换达人发出的礼包码后，后台会留下激活记录。我把五批数据放到同一个工作簿，分开看激活量和玩家构成，也把需要复核的记录单独标出来。</p>
       <div class="case-stats">
         <span><b>12,687</b>行激活记录，含待复核记录</span>
-        <span><b>8</b>张工作表和 1 份 SOP</span>
-        <span><b>1</b>个 AI Agent 审核 Skill</span>
+        <span><b>272</b>个礼包码 · 5 个批次</span>
+        <span><b>1,732</b>行标记待复核，占 13.7%</span>
       </div>
+
+      <section class="case-node focus-panel is-version" aria-labelledby="redeem-review">
+        <header class="case-node-head">
+          <span class="focus-kicker">01 / 数据结果</span>
+          <div>
+            <h4 id="redeem-review">激活最多的一批，新用户占比只有 12.7%</h4>
+            <p>9–10 月有 <strong>4,397</strong> 行激活记录，五批里最多；6–7 月是 <strong>3,605</strong> 行，新用户占比却达到 <strong>55.6%</strong>。做月度复盘时，我把激活量和新用户占比放在一起看，免得把老玩家和回流玩家的参与都算成拉新。</p>
+            <p>五批合计，新用户 <strong>4,483</strong> 条、活跃老用户 <strong>4,454</strong> 条、回流用户 <strong>3,750</strong> 条。8 月有 <strong>78 个码没有激活记录</strong>（共 80 个），我会先对发放记录，不把零激活直接归为投放效果差。</p>
+          </div>
+        </header>
+        <div class="case-media is-pair is-evidence" aria-label="数据图表，点图可放大">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/chart-batch.png" data-shot>
+              <img src="assets/previews/chart-batch.webp" data-original-src="assets/case/chart-batch.png" alt="五个批次的激活量与新用户占比，9–10 月激活量最高，6–7 月新用户占比最高" width="865" height="688" decoding="async" />
+            </a>
+            <figcaption><b>五批激活对比</b><span>点图放大 ↗</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/chart-tier.png" data-shot>
+              <img src="assets/previews/chart-tier.webp" data-original-src="assets/case/chart-tier.png" alt="12,687 行激活记录：新用户 4,483 行、活跃老用户 4,454 行、轻度回流 2,686 行、重度回流 1,064 行" width="968" height="512" decoding="async" />
+            </a>
+            <figcaption><b>激活用户构成</b><span>点图放大 ↗</span></figcaption>
+          </figure>
+        </div>
+      </section>
 
       <section class="case-node focus-panel is-live" aria-labelledby="redeem-skill">
         <header class="case-node-head">
-          <span class="focus-kicker">01 / AI AGENT SKILL</span>
+          <span class="focus-kicker">02 / AI AGENT SKILL</span>
           <div>
             <h4 id="redeem-skill">我做了一个 Skill，让 Agent 先复算一遍</h4>
             <p>每个月的奖励规则可能会变，但看规则、复算结算表、找出差异这几步会重复。我把规则文件、复算脚本和报告格式做进一个 Skill。换一期时，Agent 读当期规则和结算表，先列出对不上的地方，再附上明细，留给运营确认。</p>
           </div>
         </header>
-        <figure class="case-shot">
+        <figure class="case-shot is-evidence">
           <a class="shot-frame" href="assets/case/skill-detail.jpg" data-shot>
             <img src="assets/case/skill-detail.jpg" alt="陈宇萱制作的月度结算审核 Skill 详情" width="942" height="299" loading="lazy" decoding="async" />
           </a>
-          <figcaption><b>我制作的月度结算审核 Skill</b><span>实际工具详情 · 输入规则和结算表，输出差异和核对明细</span></figcaption>
+          <figcaption><b>我制作的月度结算审核 Skill</b><span>点图放大 ↗</span></figcaption>
         </figure>
       </section>
 
       <section class="case-node focus-panel is-version" aria-labelledby="redeem-delivery">
         <header class="case-node-head">
-          <span class="focus-kicker">02 / 数据处理说明与 SOP</span>
+          <span class="focus-kicker">03 / 数据处理说明与 SOP</span>
           <div>
             <h4 id="redeem-delivery">同事接手时，先看哪张表、怎么往下查</h4>
-            <p>我把原始明细、按批次汇总、按码汇总和待复核记录放进同一个工作簿。做月度复盘先看汇总；哪批数字不对，就按码回到那组记录。说明里写清每张表是干什么的、先看哪张、遇到疑似异常怎么抽查。换一批数据，接手的人也有一套顺序可以照着做。</p>
+            <p>我交付了 8 张工作表和 1 份复核 SOP。做月度复盘先看批次汇总；哪批数字不对，就按码回到原始明细。说明里写清每张表是干什么的、先看哪张、遇到疑似异常怎么抽查。换一批数据，接手的人也有一套顺序可以照着做。</p>
           </div>
         </header>
-        <figure class="case-shot is-scroll is-doc">
+        <figure class="case-shot is-scroll is-evidence">
           <div class="shot-box">
             <div class="shot-frame" tabindex="0" role="region" aria-label="数据处理说明与 SOP 长图，可上下滚动">
               <img src="assets/case/koc-sop-public.jpg" alt="我写的五页礼包码数据处理说明与复核 SOP，按原顺序拼接" width="880" height="3632" loading="lazy" decoding="async" />
@@ -1172,35 +1197,6 @@ const DATA = {
           </figcaption>
         </figure>
       </section>
-
-      <section class="case-node" aria-labelledby="redeem-review">
-        <header class="case-node-head">
-          <span class="case-node-date">03</span>
-          <div>
-            <h4 id="redeem-review">五批数据整理后，哪些记录需要再看</h4>
-            <p>我整理了 272 个码的激活记录，把新玩家、活跃老玩家和回流玩家分开统计。12,687 行里有 1,732 行标记待复核，占 13.7%。这些记录都留在明细里，运营能查到具体是哪一个码、为什么被标记，不用拿着汇总数反推。</p>
-          </div>
-        </header>
-      </section>
-
-      <details class="case-extra">
-        <summary>查看批次对比和用户构成</summary>
-        <p class="case-detail-text">比如 8 月的 80 个码里有 78 个没有激活记录。遇到这种情况，我会先核对发放记录，再判断是码没发到，还是发了但没人用。</p>
-        <div class="case-media is-pair is-compact">
-          <figure class="case-shot">
-            <a class="shot-frame" href="assets/case/chart-batch.png" data-shot>
-              <img src="assets/previews/chart-batch.webp" data-original-src="assets/case/chart-batch.png" alt="五个批次的激活量与新用户占比" width="865" height="688" loading="lazy" decoding="async" />
-            </a>
-            <figcaption><b>五批激活对比</b><span>柱为激活记录数，线为新用户占比</span></figcaption>
-          </figure>
-          <figure class="case-shot">
-            <a class="shot-frame" href="assets/case/chart-tier.png" data-shot>
-              <img src="assets/previews/chart-tier.webp" data-original-src="assets/case/chart-tier.png" alt="12,687 行激活记录中的四类用户构成" width="968" height="512" loading="lazy" decoding="async" />
-            </a>
-            <figcaption><b>激活用户构成</b><span>按原汇总口径统计，含待复核记录</span></figcaption>
-          </figure>
-        </div>
-      </details>
 
       <p class="case-detail-text case-related"><a href="#caseStarPlan" data-goto="caseStarPlan">相关案例：创作者招募文案和成稿 →</a></p>
 
@@ -1605,7 +1601,7 @@ const PET_LINES = {
     "招募稿和设计成稿都保留了整张长图，可以在图里滑。",
   ],
   caseCodeData: [
-    "第一块是我做的结算审核 Skill，往下能看完整的复核说明。",
+    "先看数字，小图可以点开放大。",
   ],
   skill: [
     "技能树：内容营销、数据、达人、赛事，还有工具。",

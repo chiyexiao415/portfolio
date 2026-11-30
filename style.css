@@ -2719,23 +2719,22 @@ html[data-theme="light"] .case-longfig figcaption { color: #57504a; }
 html[data-theme="light"] .case-longfig figcaption b { color: #241f1a; }
 @media (max-width: 560px) { .case-longfig { max-width: 100%; } }
 
-.case-extra {
-  max-width: 720px;
-  margin-top: 24px;
-  border: 1px solid var(--line);
-  background: var(--panel);
-}
-.case-extra summary {
-  padding: 13px 16px;
-  color: var(--accent);
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-}
-.case-extra > p,
-.case-extra > .case-media { margin: 0 16px 16px; }
 .case-related { margin-top: 20px; }
 .case-related a { color: var(--accent); text-underline-offset: .2em; }
-.case-shot.is-doc { max-width: 720px; }
-
-.case-media.is-pair.is-compact { align-items: start; }
+.case-media.is-pair.is-evidence {
+  max-width: 540px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.case-media.is-evidence .shot-frame img {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #f4efe4;
+}
+.case-media.is-evidence figcaption,
+.case-shot.is-evidence figcaption { gap: 4px 10px; padding: 9px 12px; }
+.case-shot.is-evidence { max-width: 540px; }
+.case-shot.is-evidence.is-scroll .shot-frame { max-height: min(260px, 32vh); }
+@media (max-width: 420px) {
+  #view:has(#redeem-review) .view-idx { display: none; }
+}
