@@ -661,7 +661,7 @@ const DATA = {
               <h3>5 个批次、1.2 万行数据清洗</h3>
             </div>
           </div>
-          <p>先把分层和异常口径定死，再把原始激活流水洗成一张能对账的汇总表，配一份交接用的 SOP。</p>
+          <p>先把分层和异常口径定死，再把原始激活流水洗成一张能对账的汇总表，配一份交接用的 SOP；同一套审核口径又沉淀成一个可复用的 AI skill。</p>
           <div class="case-stats">
             <span><b>12,687</b>行有效激活</span>
             <span><b>13.7%</b>异常识别</span>
@@ -1317,9 +1317,37 @@ const DATA = {
         </figure>
       </section>
 
+      <section class="case-node focus-panel is-live">
+        <header class="case-node-head">
+          <span class="focus-kicker">REUSABLE TOOL / 可复用工具</span>
+          <div>
+            <h4>同一套口径，又做成了一个 AI skill</h4>
+            <p>说明是给人照着走的；这个 skill 是把审核口径固化下来，下期换批次直接复用，不用从头再讲一遍。</p>
+          </div>
+        </header>
+        <figure class="case-shot">
+          <div class="shot-box">
+            <div class="shot-frame">
+              <img src="assets/previews/skill-detail.webp" data-original-src="assets/case/skill-detail.jpg" alt="小喇叭月度结算审核 skill 详情" width="900" height="285" loading="lazy" decoding="async" />
+            </div>
+          </div>
+          <figcaption>
+            <span class="focus-step" aria-hidden="true">04</span>
+            <b>月度结算审核 skill</b>
+            <span>版本 V26.11.3.1；规则、脚本和报告结构都在里面</span>
+            <a class="shot-open" href="assets/case/skill-detail.jpg" target="_blank" rel="noopener">原图 ↗</a>
+          </figcaption>
+        </figure>
+        <ul class="resume-list">
+          <li><b>规则文件化：</b>档位门槛、单价、每日上限、结算期都写进规则文件，换游戏只改一份。</li>
+          <li><b>脚本复算：</b>按规则逐项复算结算表，结论前置出报告——先列问题清单，再给明细。</li>
+          <li><b>可复用：</b>下期不用重走流程，直接套这个 skill，口径不会每期走样。</li>
+        </ul>
+      </section>
+
       <section class="case-node">
         <header class="case-node-head">
-          <span class="case-node-date">04</span>
+          <span class="case-node-date">05</span>
           <div>
             <h4>数据说了什么</h4>
             <p>五个批次放在一起，问题自己浮出来：<b>6–7 月新用户占 55.6%</b>，是资料片带量最实的一次；<b>8 月只有 11 行有效激活</b>——不是数据脏，是码没真正发出去。</p>
@@ -1765,6 +1793,7 @@ const PET_LINES = {
     "抽审比例写的是 5%，不是 5.01%。",
   ],
   caseCodeData: [
+    "那个审核 skill 是我把口径固化下来的，下期直接套。",
     "1.2 万行明细，全靠口径统一才洗得动。",
     "异常账号单独拎出来，一条没删。",
     "表格可以左右滑，手机上也看得清。",
