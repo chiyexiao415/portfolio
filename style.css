@@ -2733,14 +2733,9 @@ html[data-theme="light"] .case-longfig figcaption b { color: #241f1a; }
   cursor: pointer;
 }
 .case-extra > p,
-.case-extra > figure { margin: 0 16px 16px; }
+.case-extra > .case-media { margin: 0 16px 16px; }
 .case-related { margin-top: 20px; }
 .case-related a { color: var(--accent); text-underline-offset: .2em; }
 .case-shot.is-doc { max-width: 720px; }
-.case-media.is-recruitment .shot-frame img {
-  aspect-ratio: 720 / 525;
-  object-fit: cover;
-  object-position: center 76%;
-}
 
 .case-media.is-pair.is-compact { align-items: start; }
