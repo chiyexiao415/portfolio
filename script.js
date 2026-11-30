@@ -1328,7 +1328,7 @@ const DATA = {
         <figure class="case-shot">
           <div class="shot-box">
             <div class="shot-frame">
-              <img src="assets/previews/skill-detail.webp" data-original-src="assets/case/skill-detail.jpg" alt="小喇叭月度结算审核 skill 详情" width="900" height="285" loading="lazy" decoding="async" />
+              <img src="assets/case/skill-detail.jpg" alt="小喇叭月度结算审核 skill 详情" width="942" height="299" loading="lazy" decoding="async" />
             </div>
           </div>
           <figcaption>
