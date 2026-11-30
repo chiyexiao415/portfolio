@@ -469,7 +469,7 @@ const DATA = {
     en: "WORKS",
     title: "作品",
     html: `
-      <p class="works-intro">三个案例：官方内容、达人合作、数据运营。每个都能看到我写的稿、做出来的物料，和最后跑出来的结果。</p>
+      <p class="works-intro">从官方内容、达人合作到数据运营，按我做过的项目整理。</p>
 
       <nav class="work-index tone-ember" aria-label="作品分类">
         <a class="work-entry" href="#officialContent" data-goto="officialContent">
@@ -489,10 +489,10 @@ const DATA = {
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 02 / KOL &amp; SOCIAL</span>
             <h3>达人合作与账号运营</h3>
-            <p>星推计划 · 招募物料 · 内容抽审</p>
+            <p>星推计划 · 达人激励 · 招募与内容审核</p>
             <div class="work-entry-stats">
-              <span><b>2000w+</b>抖音曝光</span>
-              <span><b>5.01%</b>抽审比例</span>
+              <span><b>2,000 万+</b>合作项目抖音曝光</span>
+              <span><b>151</b>条稿件抽审</span>
               <span><b>5w+</b>个人号曝光</span>
             </div>
             <span class="work-action">2 个部分 · 查看 <span aria-hidden="true">↗</span></span>
@@ -502,10 +502,10 @@ const DATA = {
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 03 / DATA OPERATIONS</span>
             <h3>数据运营</h3>
-            <p>礼包码核算 · 异常识别 · 选址清洗</p>
+            <p>礼包码核销 · 投放复盘 · 选址数据清洗</p>
             <div class="work-entry-stats">
               <span><b>12,687</b>行激活明细</span>
-              <span><b>13.7%</b>异常识别</span>
+              <span><b>13.7%</b>待复核记录占比</span>
               <span><b>6.8w</b>条选址数据</span>
             </div>
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
@@ -614,20 +614,19 @@ const DATA = {
     title: "达人合作与账号运营",
     html: `
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
-      <p class="works-intro">一边跟产品和供应商把达人激励落地，一边运营自己的 cos 账号。</p>
+      <p class="works-intro">在《大唐无双》做达人招募和内容审核，也独立运营抖音 cos 账号。</p>
       <div class="project-grid">
         <a class="project-card tone-violet" href="#caseStarPlan" data-goto="caseStarPlan">
           <div class="project-card-heading">
             <div>
               <span class="work-kicker">星推计划 · 第十六期</span>
-              <h3>达人激励计划与投放</h3>
+              <h3>达人激励与招募</h3>
             </div>
           </div>
-          <p>定本期的激励结构，写 brief 和招募文案，跟长图出稿、发礼包码，结束后核算和抽审。</p>
+          <p>配合周年庆新区调整创作激励。我负责写招募文案、跟进供应商出图，也参与过往活动的稿件抽审。</p>
           <div class="case-stats">
-            <span><b>2000w+</b>抖音曝光</span>
-            <span><b>5.01%</b>抽审比例</span>
-            <span><b>272</b>个礼包码</span>
+            <span><b>2</b>条主赛道</span>
+            <span><b>1</b>项新区创作加奖</span>
           </div>
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
         </a>
@@ -652,20 +651,20 @@ const DATA = {
     title: "数据运营",
     html: `
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
-      <p class="works-intro">两段实习都有一半时间在跟数据打交道：网易核礼包码，赢商网洗商业选址。</p>
+      <p class="works-intro">在网易用激活数据复盘达人投放，在赢商网整理商业选址用的地理、人口和消费数据。</p>
       <div class="project-grid">
         <a class="project-card tone-blue" href="#caseCodeData" data-goto="caseCodeData">
           <div class="project-card-heading">
             <div>
               <span class="work-kicker">网易互娱 · 礼包码核销</span>
-              <h3>5 个批次、1.2 万行数据清洗</h3>
+              <h3>礼包码核销与投放复盘</h3>
             </div>
           </div>
-          <p>先把分层和异常口径定死，再把原始激活流水洗成一张能对账的汇总表，配一份交接用的 SOP；同一套审核口径又沉淀成一个可复用的 AI skill。</p>
+          <p>核对五批礼包码的激活记录，比较各批的新用户和回流用户占比。疑似异常单独标记，结算时可以按码查回明细。</p>
           <div class="case-stats">
-            <span><b>12,687</b>行有效激活</span>
-            <span><b>13.7%</b>异常识别</span>
-            <span><b>8</b>个 sheet</span>
+            <span><b>12,687</b>行激活记录</span>
+            <span><b>1,732</b>行标记待复核</span>
+            <span><b>5</b>个投放批次</span>
           </div>
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
         </a>
@@ -1060,326 +1059,170 @@ const DATA = {
   },
   caseStarPlan: {
     en: "STAR PLAN",
-    title: "星推计划 · 达人激励与投放",
+    title: "星推计划 · 达人激励与招募",
     html: `
-      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与账号运营</a>
-
-      <p class="case-detail-kicker">网易互娱《大唐无双》 · 星推计划第十六期 / 2026.12</p>
-      <h3 class="case-detail-title">一期招募长图，怎么把达人拉进来</h3>
-      <p class="case-detail-lead">星推计划是《大唐无双》给主播和创作者的月度激励，一期 30 天。第十六期我在内容侧：想清楚这期推什么、奖励怎么给，写成 brief 交给供应商出图，再发码、上线后抽审。</p>
-
-      <section class="case-brief" aria-label="这个项目一句话概括">
-        <div><span>目标</span><p>让达人有理由为这一期开播、发视频。</p></div>
-        <div><span>动作</span><p>写 brief → 供应商出长图 → 发码 → 抽审 → 结算。</p></div>
-        <div><span>结果</span><p>话题曝光 2000w+，272 个礼包码全部发出。</p></div>
-        <div><span>复盘</span><p>门槛定高了没人来，定低了结算要一条条吵。</p></div>
-      </section>
-
-      <div class="case-figures">
-        <div class="case-figure"><b>2000w+</b><span>抖音话题曝光</span></div>
-        <div class="case-figure"><b>3</b><span>条赛道</span></div>
-        <div class="case-figure"><b>272</b><span>个礼包码</span></div>
-        <div class="case-figure"><b>151</b><span>条抽审稿件</span></div>
+      <p class="case-detail-kicker">网易互娱《大唐无双》· 星推计划第十六期 · 2026.12</p>
+      <h3 class="case-detail-title">周年庆新区开服，怎么招募达人做内容</h3>
+      <p class="case-detail-lead">星推计划是面向主播和短视频创作者的月度活动。12 月主推周年庆新区，我参与调整创作激励，负责写招募文案和给供应商的出图需求，把达人最关心的三件事讲清楚：怎么报名、能发什么、做到什么程度才算达标。</p>
+      <div class="case-stats">
+        <span><b>12.01–12.31</b>第十六期活动时间</span>
+        <span><b>2</b>条主赛道：直播、短视频</span>
+        <span><b>1</b>项新区创作加奖</span>
       </div>
 
-      <h4 class="case-subhead">我做的事</h4>
-      <ul class="resume-list">
-        <li><b>写了这一期的 brief：</b>推什么、三条赛道各给多少、参与须知五条，供应商照着直接出图。</li>
-        <li><b>定了奖励结构：</b>直播五档加 ACU 排名和新人档，短视频单条与账号总量取高不叠加。</li>
-        <li><b>发了 272 个礼包码：</b>按达人名单分批，一个码对一批激活，结算时追得到人。</li>
-        <li><b>抽审 151 条稿件：</b>内容类型、话题标签、播放量三项核对，2 条打回。</li>
-      </ul>
-
-      <section class="case-node">
+      <section class="case-node focus-panel is-version" aria-labelledby="star-materials">
         <header class="case-node-head">
-          <span class="case-node-date">01</span>
+          <span class="focus-kicker">01 / 招募物料</span>
           <div>
-            <h4>先有这五页 brief，才有那张长图</h4>
-            <p>brief 里写死三件事：三条赛道各自怎么算达标、素材要求（时长、封面、话题）、什么时候上线。右边是供应商照它出的成品——规则没来回改，图一次过。</p>
+            <h4 id="star-materials">把活动规则写成一张达人看得懂的长图</h4>
+            <p>我在文案里先交代活动时间和报名方式，再分开写直播、短视频和新区加奖。供应商负责设计，我对照文案核对出图：哪些奖励可以一起拿、哪些只能取高，不能等到结算再解释。</p>
           </div>
         </header>
-        <div class="case-media is-pair">
-          <figure class="case-shot is-scroll">
-            <div class="shot-box">
-              <div class="shot-frame" tabindex="0" role="region" aria-label="brief 文档，可上下滚动">
-                <img src="assets/previews/koc-brief.webp" data-original-src="assets/case/koc-brief.jpg" alt="星推计划第十六期 brief：招募文案五页" width="720" height="3346" loading="lazy" decoding="async" />
-              </div>
-              <span class="shot-hint">图内可上下滚动</span>
-            </div>
+        <div class="case-media is-pair is-recruitment">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/koc-brief-excerpt.jpg" data-shot>
+              <img src="assets/case/koc-brief-excerpt.jpg" alt="我写的星推计划第十六期招募文案节选：活动日期与报名方式" width="720" height="525" loading="lazy" decoding="async" />
+            </a>
             <figcaption>
-              <span class="focus-step" aria-hidden="true">01</span>
-              <b>brief</b>
-              <span>我写的招募文案与排期，5 页拼成一张</span>
-              <a class="shot-open" href="assets/case/koc-brief.jpg" target="_blank" rel="noopener">原图 ↗</a>
+              <b>我写的招募文案</b><span>节选 · 活动日期和报名方式</span>
             </figcaption>
           </figure>
-          <figure class="case-shot is-scroll">
-            <div class="shot-box">
-              <div class="shot-frame" tabindex="0" role="region" aria-label="招募长图，可上下滚动">
-                <img src="assets/previews/koc-full.webp" data-original-src="assets/case/koc-full.jpg" alt="供应商按 brief 产出的招募长图" width="750" height="6192" loading="lazy" decoding="async" />
-              </div>
-              <span class="shot-hint">图内可上下滚动</span>
-            </div>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/koc-cover.jpg" data-shot>
+              <img src="assets/previews/koc-cover.webp" data-original-src="assets/case/koc-cover.jpg" alt="供应商根据招募文案制作的星推计划第十六期海报" width="750" height="1400" loading="lazy" decoding="async" />
+            </a>
             <figcaption>
-              <span class="focus-step" aria-hidden="true">02</span>
-              <b>成品 · 招募长图</b>
-              <span>供应商照 brief 出图，进群二维码已打码</span>
-              <a class="shot-open" href="assets/case/koc-full.jpg" target="_blank" rel="noopener">原图 ↗</a>
+              <b>供应商设计的招募长图</b><span>封面节选</span>
             </figcaption>
           </figure>
         </div>
       </section>
 
-      <section class="case-node focus-panel is-version">
+      <section class="case-node" aria-labelledby="star-rules">
         <header class="case-node-head">
-          <span class="focus-kicker">INCENTIVE / 激励结构</span>
+          <span class="case-node-date">02</span>
           <div>
-            <h4>三条赛道，三种算法</h4>
-            <p>档位只挂在后台读得到的数上：时长、场观、播放量。三个数齐了才算，结算不用一条条争。</p>
+            <h4 id="star-rules">直播鼓励持续开播，短视频单独给新区内容加奖</h4>
           </div>
         </header>
-        <div class="case-tabs">
-          <input type="radio" id="trackLive" name="track" checked />
-          <input type="radio" id="trackVideo" name="track" />
-          <input type="radio" id="trackNew" name="track" />
-          <div class="tabs-nav">
-            <label for="trackLive">01 直播</label>
-            <label for="trackVideo">02 短视频</label>
-            <label for="trackNew">03 新区打卡</label>
-          </div>
-          <div class="panes">
-            <div class="pane pane-live">
-              <h5>开播天数、时长、场观，三项都到才定档</h5>
-              <p>排名单独一档，取平均在线人数前 40；第一次参与的达人，有效开播满 7 天另有保底。三项一起看，是挡掉「一场播很久」的凑数。</p>
-              <div class="pane-facts"><span>5 档</span><span>ACU 前 40</span><span>新人 ≥7 天</span></div>
-            </div>
-            <div class="pane pane-video">
-              <h5>单条与账号总量，取高的那一档</h5>
-              <p>单条播放分两档、每天最多算 2 条；账号期内总量按区间定档。两个取高不叠加，分发到快手、视频号再补一项。</p>
-              <div class="pane-facts"><span>每日 ≤2 条</span><span>取高不叠加</span><span>单人上限</span></div>
-            </div>
-            <div class="pane pane-new">
-              <h5>这期新开的一条，只做新区内容</h5>
-              <p>开服期内带统一话题发打卡内容，按有效投稿结算。加这条是想让内容往新区聚——几十个话题各讲各的，这一期就看不出跑没跑起来。</p>
-              <div class="pane-facts"><span>统一话题</span><span>按有效投稿</span><span>只做新区</span></div>
-            </div>
-          </div>
+        <div class="case-grid is-3">
+          <article class="case-cell">
+            <h5>直播 · 基础档和新人奖励</h5>
+            <p>基础档同时看有效开播天数、日均时长和总场观。首次参加的主播另有新人奖励，不必只靠平均在线人数排名拿奖励。</p>
+          </article>
+          <article class="case-cell">
+            <h5>短视频 · 单条和账号总量</h5>
+            <p>单条播放和账号月内总播放分别计算，奖励取高、不叠加。单篇表现好和持续更新的创作者，都有对应的参与方式。</p>
+          </article>
+          <article class="case-cell">
+            <h5>新区 · 用统一话题收稿</h5>
+            <p>给带周年庆新区话题、符合要求的短视频加奖。达人知道这期该拍什么，运营也能从常规投稿里找出新区内容。</p>
+          </article>
         </div>
       </section>
 
-      <section class="case-node focus-panel is-live">
+      <section class="case-node" aria-labelledby="star-audit">
         <header class="case-node-head">
-          <span class="focus-kicker">AFTER LAUNCH / 上线之后</span>
+          <span class="case-node-date">03</span>
           <div>
-            <h4>抽审 151 条，2 条打回</h4>
-            <p>上线后按 5% 抽审：内容对不对、标签带没带、播放量跟后台一致不一致。每天再按话题刷一遍最新，玩家在聊什么、吐槽什么，都记下来留给下一期选题。</p>
+            <h4 id="star-audit">过往活动：抽查投稿是不是符合招募规则</h4>
+            <p>我核对内容是否围绕活动、有没有带指定话题，以及播放量是否和后台一致。过往抽审记录里核了 151 条稿件，2 条未通过。看话题时也会记下玩家常问的问题，留作后续选题参考。</p>
           </div>
         </header>
         <figure class="case-shot">
-          <div class="shot-box">
-            <div class="shot-frame">
-              <img src="assets/previews/koc-review.webp" data-original-src="assets/case/koc-review.png" alt="稿件审核后台" width="1832" height="780" loading="lazy" decoding="async" />
-            </div>
-          </div>
-          <figcaption>
-            <span class="focus-step" aria-hidden="true">03</span>
-            <b>稿件审核台</b>
-            <span>通过 / 不通过、话题标签、播放量在同一屏对完，作者与账号信息已打码</span>
-            <a class="shot-open" href="assets/case/koc-review.png" target="_blank" rel="noopener">原图 ↗</a>
-          </figcaption>
+          <a class="shot-frame" href="assets/case/koc-review.png" data-shot>
+            <img src="assets/previews/koc-review.webp" data-original-src="assets/case/koc-review.png" alt="稿件审核台示例，可核对话题、播放量和审核结果" width="1832" height="780" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>稿件审核台</b><span>后台界面示例，创作者信息已遮挡</span></figcaption>
         </figure>
-        <div class="case-stats">
-          <span><b>5%</b> 抽审比例</span>
-          <span><b>151</b> 条抽审稿件</span>
-          <span><b>2</b> 条按规则打回</span>
-        </div>
       </section>
 
-      <h4 class="case-subhead">这一期的产出</h4>
-      <ul class="resume-list">
-        <li><b>招募长图：</b>三条赛道统一话题收口，抖音话题曝光 2000w+。</li>
-        <li><b>272 个礼包码：</b>按达人名单分批发放，一个码追一批激活。</li>
-        <li><b>151 条抽审：</b>2 条不合规打回，其余进入结算。</li>
-      </ul>
-
-      <h4 class="case-subhead">复盘</h4>
-      <p class="case-detail-text">这期最费劲的是把「有效」写清楚。规则模糊，结算就要一条条吵；写太死，达人又觉得不值得播。下期想先把新人档的判定简化一处，少一轮来回解释。</p>
-
-      <h4 class="case-subhead">结算那一段在哪</h4>
-      <p class="case-detail-text">发出去的 272 个码，激活数据我也核了，顺手写了份下期能直接用的处理说明：<a href="#caseCodeData" data-goto="caseCodeData">CASE 03 · 礼包码数据处理</a>。</p>
+      <h4 class="case-subhead">下次招募，我会先检查什么</h4>
+      <p class="case-detail-text">我会请新主播和常发视频的达人各看一遍长图，问他们会选哪条赛道、需要带什么话题、奖励能不能叠加。哪一句还得靠别人解释，就在发出前补一个例子。</p>
+      <p class="case-detail-text case-related"><a href="#caseCodeData" data-goto="caseCodeData">看过往活动的礼包码核销与投放复盘 →</a></p>
 
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与账号运营</a>
     `,
   },
   caseCodeData: {
     en: "REDEEM DATA",
-    title: "礼包码数据处理与说明",
+    title: "礼包码核销与投放复盘",
     html: `
-      <a class="case-back" href="#dataWork" data-goto="dataWork">← 返回数据运营</a>
-
-      <p class="case-detail-kicker">网易互娱《大唐无双》 · 星推计划结算</p>
-      <h3 class="case-detail-title">从 1.4 万行流水，到一份别人拿到就能用的说明</h3>
-      <p class="case-detail-lead">每期达人活动结束都要盘一次激活数据。这一期 272 个礼包码、1.4 万行记录，我要回答两个问题：这些激活里到底有多少是真玩家，以及怎么让接手的人不用再问我一遍。</p>
-
-      <section class="case-brief" aria-label="这个项目一句话概括">
-        <div><span>目标</span><p>让别人拿到这份数据，不用再问我第二遍。</p></div>
-        <div><span>我做的</span><p>分层 → 定异常 → 出结论 → 写说明。</p></div>
-        <div><span>结果</span><p>12,687 行有效激活，1,732 行单独标出，一份 8 张表的说明。</p></div>
-        <div><span>收获</span><p>交付的价值不在表做得漂亮，在别人敢直接用。</p></div>
-      </section>
-
-      <div class="case-figures">
-        <div class="case-figure"><b>12,687</b><span>行有效激活</span></div>
-        <div class="case-figure"><b>1,732</b><span>行疑似异常</span></div>
-        <div class="case-figure"><b>13.7%</b><span>异常占比</span></div>
-        <div class="case-figure"><b>272</b><span>个礼包码</span></div>
+      <p class="case-detail-kicker">网易互娱《大唐无双》· 2026 年 4–10 月</p>
+      <h3 class="case-detail-title">礼包码用掉了多少，来的是哪些玩家</h3>
+      <p class="case-detail-lead">达人活动结束后，运营要核对发出去的码有没有被使用，也要看使用的人是新玩家、活跃老玩家，还是一段时间没登录的回流玩家。我负责整理 4–10 月的五批激活记录，按同一套规则分组，给投放复盘和结算复核用。</p>
+      <div class="case-stats">
+        <span><b>272</b>个礼包码</span>
+        <span><b>12,687</b>行激活记录，含待复核记录</span>
+        <span><b>1,732</b>行标记待复核，占 13.7%</span>
       </div>
-
-      <h4 class="case-subhead">我做的事</h4>
-      <ul class="resume-list">
-        <li><b>洗：</b>1.4 万行按同一套分层，五个批次能放进一张表里对比。</li>
-        <li><b>判：</b>异常不删，单独标出来并写清命中哪条特征，复核的人有据可查。</li>
-        <li><b>交：</b>8 张表加一页说明，哪张给谁、什么时候看，都写在上面。</li>
-      </ul>
 
       <section class="case-node">
         <header class="case-node-head">
           <span class="case-node-date">01</span>
           <div>
-            <h4>原始明细长什么样</h4>
-            <p>后台导出的原始表：一行一个账号、16 列。单看哪一列都正常，连起来才认得出是同一批机器号。</p>
+            <h4>先分清是哪类玩家，再标记需要复核的记录</h4>
+            <p>我用注册时间和登录记录区分新用户、活跃老用户、轻度回流和重度回流。再按礼包码排查集中激活、同日注册且均未消费、账号尾号连号等情况。</p>
+            <p><strong>命中规则只做标记，不删原始记录，也不直接认定刷量。</strong>核对时可以从按码汇总找到那一组账号，再看触发了什么规则。</p>
           </div>
         </header>
-        <figure class="case-shot">
-          <div class="shot-box">
-            <div class="shot-frame">
-              <img src="assets/previews/koc-raw.webp" data-original-src="assets/case/koc-raw.png" alt="礼包码原始明细节选" width="1445" height="340" loading="lazy" decoding="async" />
-            </div>
-          </div>
-          <figcaption>
-            <span class="focus-step" aria-hidden="true">01</span>
-            <b>原始明细</b>
-            <span>uid、urs、消费与付费列已打码，只留结构</span>
-            <a class="shot-open" href="assets/case/koc-raw.png" target="_blank" rel="noopener">原图 ↗</a>
-          </figcaption>
-        </figure>
       </section>
 
-      <section class="case-node">
+      <section class="case-node focus-panel is-version" aria-labelledby="redeem-review">
         <header class="case-node-head">
-          <span class="case-node-date">02</span>
+          <span class="focus-kicker">02 / 投放复盘</span>
           <div>
-            <h4>什么算异常，先想清楚再动手</h4>
-            <p>我没有凭感觉删号，先定三条能验证的特征，任一命中就单独标出：同一条码一分钟内挤进 5 个以上账号；同一天注册、消费点数为 0；urs 尾号连号、像批量注册。</p>
-          </div>
-        </header>
-        <div class="case-grid is-3">
-          <article class="case-cell">
-            <span class="case-tag">刷量</span>
-            <h5>集中激活</h5>
-            <p>正常玩家领取是散的，一分钟挤进 5 个以上，多半是同一批人在刷。</p>
-          </article>
-          <article class="case-cell">
-            <span class="case-tag">空号</span>
-            <h5>注册即领</h5>
-            <p>同一天注册、消费为 0，只为了领码，不算真实用户。</p>
-          </article>
-          <article class="case-cell">
-            <span class="case-tag">脚本</span>
-            <h5>尾号连号</h5>
-            <p>urs 前缀一致、尾号连续，是批量注册工具的典型特征。</p>
-          </article>
-        </div>
-        <p class="case-detail-text">五个月跑下来，三条命中的比例每月都不一样：6–7 月是「集中激活」为主，5 月是「批量小号」为主。同一套规则、不同的形态，说明每批投放走的渠道不一样。</p>
-      </section>
-
-      <section class="case-node focus-panel is-version">
-        <header class="case-node-head">
-          <span class="focus-kicker">DELIVERABLE / 交出去的东西</span>
-          <div>
-            <h4>最后落成了一份说明</h4>
-            <p>五页拼成一张：先说清这份文件是什么、多少行、异常多少；再说 8 张表各给谁看、什么时候看；最后给出审核时按顺序走的三步。拿到文件的人照着走，不用回来问。</p>
-          </div>
-        </header>
-        <figure class="case-shot is-scroll is-doc">
-          <div class="shot-box">
-            <div class="shot-frame" tabindex="0" role="region" aria-label="数据处理说明，可上下滚动">
-              <img src="assets/previews/koc-sop-full.webp" data-original-src="assets/case/koc-sop-full.jpg" alt="抖音达人礼包码数据处理说明：五页拼成的长图" width="880" height="3632" loading="lazy" decoding="async" />
-            </div>
-            <span class="shot-hint">图内可上下滚动</span>
-          </div>
-          <figcaption>
-            <span class="focus-step" aria-hidden="true">03</span>
-            <b>数据处理说明</b>
-            <span>我写的，五页拼成一张；付费额与同事姓名已打码</span>
-            <a class="shot-open" href="assets/case/koc-sop-full.jpg" target="_blank" rel="noopener">原图 ↗</a>
-          </figcaption>
-        </figure>
-      </section>
-
-      <section class="case-node focus-panel is-live">
-        <header class="case-node-head">
-          <span class="focus-kicker">REUSABLE TOOL / 可复用工具</span>
-          <div>
-            <h4>同一套口径，又做成了一个 AI skill</h4>
-            <p>说明是给人照着走的；这个 skill 是把审核口径固化下来，下期换批次直接复用，不用从头再讲一遍。</p>
-          </div>
-        </header>
-        <figure class="case-shot">
-          <div class="shot-box">
-            <div class="shot-frame">
-              <img src="assets/case/skill-detail.jpg" alt="小喇叭月度结算审核 skill 详情" width="942" height="299" loading="lazy" decoding="async" />
-            </div>
-          </div>
-          <figcaption>
-            <span class="focus-step" aria-hidden="true">04</span>
-            <b>月度结算审核 skill</b>
-            <span>版本 V26.11.3.1；规则、脚本和报告结构都在里面</span>
-            <a class="shot-open" href="assets/case/skill-detail.jpg" target="_blank" rel="noopener">原图 ↗</a>
-          </figcaption>
-        </figure>
-        <ul class="resume-list">
-          <li><b>规则文件化：</b>档位门槛、单价、每日上限、结算期都写进规则文件，换游戏只改一份。</li>
-          <li><b>脚本复算：</b>按规则逐项复算结算表，结论前置出报告——先列问题清单，再给明细。</li>
-          <li><b>可复用：</b>下期不用重走流程，直接套这个 skill，口径不会每期走样。</li>
-        </ul>
-      </section>
-
-      <section class="case-node">
-        <header class="case-node-head">
-          <span class="case-node-date">05</span>
-          <div>
-            <h4>数据说了什么</h4>
-            <p>五个批次放在一起，问题自己浮出来：<b>6–7 月新用户占 55.6%</b>，是资料片带量最实的一次；<b>8 月只有 11 行有效激活</b>——不是数据脏，是码没真正发出去。</p>
+            <h4 id="redeem-review">激活最多的一批，新用户占比反而不高</h4>
+            <p>6–7 月的新用户占比是 <strong>55.6%</strong>，五批里最高。9–10 月有 <strong>4,397</strong> 行激活记录，是数量最多的一批，但新用户只占 <strong>12.7%</strong>，主要是活跃老用户和回流用户。复盘拉新时，我会把新用户占比和激活量放在一起看，不只比总量。</p>
+            <p>8 月 80 个码里有 78 个没有激活记录。我会先对照发放名单，确认码有没有发到达人手里，再判断这批的表现。</p>
           </div>
         </header>
         <div class="case-media is-pair is-compact">
           <figure class="case-shot">
-            <div class="shot-box">
-              <div class="shot-frame">
-                <img src="assets/previews/chart-batch.webp" data-original-src="assets/case/chart-batch.png" alt="五个批次的激活量与新用户占比" width="865" height="688" loading="lazy" decoding="async" />
-              </div>
-            </div>
-            <figcaption><b>激活量与新用户占比</b> <span>柱是有效激活，线是新用户占比</span></figcaption>
+            <a class="shot-frame" href="assets/case/chart-batch.png" data-shot>
+              <img src="assets/previews/chart-batch.webp" data-original-src="assets/case/chart-batch.png" alt="五个批次的激活量与新用户占比" width="865" height="688" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>五批激活对比</b><span>柱为激活记录数，线为新用户占比</span></figcaption>
           </figure>
           <figure class="case-shot">
-            <div class="shot-box">
-              <div class="shot-frame">
-                <img src="assets/previews/chart-tier.webp" data-original-src="assets/case/chart-tier.png" alt="有效激活的分层构成" width="968" height="512" loading="lazy" decoding="async" />
-              </div>
-            </div>
-            <figcaption><b>分层构成</b> <span>新用户与活跃老用户对半，回流占三成</span></figcaption>
+            <a class="shot-frame" href="assets/case/chart-tier.png" data-shot>
+              <img src="assets/previews/chart-tier.webp" data-original-src="assets/case/chart-tier.png" alt="12,687 行激活记录中的四类用户构成" width="968" height="512" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>激活用户构成</b><span>按原汇总口径统计，含待复核记录</span></figcaption>
           </figure>
         </div>
-        <ul class="resume-list">
-          <li><b>55.6%：</b>6–7 月新用户占比最高，那两个月拉新最有效。</li>
-          <li><b>78 / 80：</b>8 月 80 个码里 78 个零激活——先查投放，别先怀疑数据。</li>
-          <li><b>13.7%：</b>异常形态每批都在换，一套规则不能一直用到底。</li>
-        </ul>
       </section>
 
-      <h4 class="case-subhead">复盘</h4>
-      <p class="case-detail-text">我对了三遍：抽 30 行手算分层、三条规则单跑看会不会互相吃掉、拿按码汇总跟 272 个码对数量，前两遍查出两处口径写反。这件事让我改了习惯——交付不是把表发出去，是把判断也一起交出去。</p>
+      <section class="case-node" aria-labelledby="redeem-delivery">
+        <header class="case-node-head">
+          <span class="case-node-date">03</span>
+          <div>
+            <h4 id="redeem-delivery">一份结算工作簿，也能查回原始记录</h4>
+            <p>我交付了一个含 8 张工作表的工作簿和一份处理说明。做活动复盘先看按批次汇总；核对某个达人的激活，就按礼包码查明细；如果某批数字异常，说明里也写了怎么抽样复核。</p>
+          </div>
+        </header>
+        <figure class="case-shot is-doc">
+          <a class="shot-frame" href="assets/case/koc-sop-excerpt.jpg" data-shot>
+            <img src="assets/case/koc-sop-excerpt.jpg" alt="礼包码数据处理说明节选：批次、记录总数与异常复核步骤" width="880" height="620" loading="lazy" decoding="async" />
+          </a>
+          <figcaption>
+            <b>我写的数据处理说明</b><span>节选 · 数据范围和复核步骤</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <details class="case-extra">
+        <summary>补充工具：达人月度结算复算</summary>
+        <p class="case-detail-text">我还把直播和短视频的激励规则整理成结算审核工具。工具按档位和上限复算应发奖励，列出和结算表不一致的地方，交给运营确认。它核的是达人奖励，不用来判定礼包码激活是否异常。</p>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/skill-detail.jpg" data-shot>
+            <img src="assets/case/skill-detail.jpg" alt="小喇叭月度结算审核工具详情" width="942" height="299" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>月度结算审核工具</b><span>说明页 · 规则检查、复算与差异核对</span></figcaption>
+        </figure>
+      </details>
+
+      <p class="case-detail-text case-related"><a href="#caseStarPlan" data-goto="caseStarPlan">看星推计划的达人激励与招募物料 →</a></p>
 
       <a class="case-back" href="#dataWork" data-goto="dataWork">← 返回数据运营</a>
     `,
@@ -1747,7 +1590,6 @@ const PET_LINES = {
     "点开三个案例，可以分别看项目和结果。",
     "左边偏内容，中间偏达人，右边偏数据。",
     "案例页比列表长，慢慢滑就行。",
-    "每页开头有四行字，先看那四行最快。",
   ],
   officialContent: [
     "左边偏图文，右边偏直播和互动。",
@@ -1762,15 +1604,11 @@ const PET_LINES = {
   ],
   creatorWork: [
     "这里一边是达人合作，一边是我自己做的账号。",
-    "星推计划那期，brief 和成品是并排放着的。",
-    "左边是我写给供应商的，右边是他照出来的。",
-    "两页对照着看，能看出 brief 写得够不够具体。",
+    "星推计划里有招募文案和供应商做的封面。",
   ],
   dataWork: [
-    "数据清洗后，把判定口径做成了 SOP 和模板。",
-    "礼包码那页，重点在最后那份说明。",
-    "异常账号没删，单独标出来留着复核。",
-    "表格和图都能点开看原图。",
+    "礼包码那页可以对比哪批激活多，哪批新用户多。",
+    "疑似异常的记录只做了标记，留着复核。",
   ],
   caseContent: [
     "这里有两条线：万国霸业资料片宣发、潜龙争霸赛。",
@@ -1785,21 +1623,12 @@ const PET_LINES = {
     "稿子改过几轮，最后那版是发出去的。",
   ],
   caseStarPlan: [
-    "这页讲的是激励怎么定，不是稿子怎么写。",
-    "金额不对外，表里只写结构和口径。",
-    "长图能点开看原图。",
-    "三条赛道可以点着切，别只看直播那条。",
-    "brief 那五页，是我给供应商的原件。",
-    "抽审比例写的是 5%，不是 5.01%。",
+    "第十六期在直播和短视频之外，加了新区创作奖励。",
+    "招募文案和封面都可以点开看。",
   ],
   caseCodeData: [
-    "那个审核 skill 是我把口径固化下来的，下期直接套。",
-    "1.2 万行明细，全靠口径统一才洗得动。",
-    "异常账号单独拎出来，一条没删。",
-    "表格可以左右滑，手机上也看得清。",
-    "这份说明是我写的，五页拼成一张。",
-    "付费额和同事名字都遮掉了。",
-    "三个结论在最后，往下滑两屏就到。",
+    "激活最多的批次，新用户占比反而不高。",
+    "两张图可以点开，往下还有我写的复核说明。",
   ],
   skill: [
     "技能树：内容营销、数据、达人、赛事，还有工具。",

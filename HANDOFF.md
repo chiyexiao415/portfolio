@@ -39,7 +39,9 @@ portfolio/
 ## 4. 页面与路由
 
 主菜单 6 项：`#profile` `#games` `#quest` `#works` `#skill` `#contact`。
-作品分类是 `#officialContent`（CASE 01）、`#creatorWork`（CASE 02）和 `#dataWork`（CASE 03）。CASE 01 下有 `#officialDaily`（日常官号）、`#caseContent`（万国霸业）和 `#caseDouble11`（双十一直播）。CASE 02 下有 `#caseStarPlan`（星推计划），CASE 03 下有 `#caseCodeData`（礼包码清洗）。这些子页不另占作品分类编号。
+作品分类是 `#officialContent`（CASE 01）、`#creatorWork`（CASE 02）和 `#dataWork`（CASE 03）。CASE 01 下有 `#officialDaily`（日常官号）、`#caseContent`（万国霸业）和 `#caseDouble11`（双十一直播）。CASE 02 下有 `#caseStarPlan`（星推计划），CASE 03 下有 `#caseCodeData`（礼包码核销与投放复盘）。这些子页不另占作品分类编号。
+
+星推第十六期是 12 月的招募方案；12,687 行激活是 4–10 月五批数据，**包含**标记待复核的 1,732 行。不要把过往抽审或激活数据写成第十六期成果。页面展示招募稿和处理说明节选，不链接含完整奖励金额、礼包码或同事信息的原始材料。
 
 页面现状：
 
