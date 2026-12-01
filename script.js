@@ -635,7 +635,7 @@ const DATA = {
             <span class="work-kicker">个人 · 抖音</span>
             <h3>cos 账号运营</h3>
           </div>
-          <p>Cos 是我坚持了十年的爱好。这里放一些个人账号记录和拍照前写的构思。</p>
+          <p>Cos 是我坚持了十年的爱好。这里放一些账号记录、拍照前的构思，还有我喜欢的角色和画面。</p>
           <div class="case-stats">
             <span><b>10年</b>cos 爱好</span>
             <span><b>9年</b>B 站用户</span>
@@ -1131,7 +1131,7 @@ const DATA = {
 
       <p class="case-detail-kicker">个人爱好 · cos / 二次元 / 拍照记录</p>
       <h3 class="case-detail-title">一些我喜欢的角色，和我自己的账号记录</h3>
-      <p class="case-detail-lead">Cos 是我坚持了十年的爱好。出喜欢的角色时，会有一种“他们也短暂活在这个世界上”的感觉。我也一直是 B 站重度用户，注册到现在 9 年，平时看的内容很杂：EVA、银魂、棋魂、天官赐福、异形舞台、女神异闻录 5、魔道祖师……基本都在我的兴趣范围里。</p>
+      <p class="case-detail-lead">Cos 是我坚持了十年的爱好。出喜欢的角色时，会觉得他们好像真的在这个世界上出现了一小会儿。我也是 B 站九年用户，平时看的 IP 很杂：EVA、银魂、棋魂、天官赐福、异形舞台、女神异闻录 5、魔道祖师……这些都在我的兴趣范围里。</p>
 
       <section class="personal-hero-card" aria-label="明日香 cos 视觉引导">
         <a class="personal-hero-photo" href="assets/case/personal-asuka-hero.jpg" data-shot>
@@ -1139,8 +1139,8 @@ const DATA = {
         </a>
         <div class="personal-hero-copy">
           <span class="work-kicker">HOBBY 01 / COSPLAY</span>
-          <h4>十年爱好，换到另一个故事里</h4>
-          <p>我觉得生活里需要一点不属于自己的时间。换上喜欢角色的衣服，好像可以短暂离开日常，让他们也在这个世界里出现一下。</p>
+          <h4>给生活留一点不属于自己的时间</h4>
+          <p>我很喜欢这张图，所以想把它放在最前面。它不需要解释太多，只是很像我喜欢 cos 的原因：有一小段时间，可以站在另一个故事里。</p>
         </div>
       </section>
 
@@ -1179,7 +1179,7 @@ const DATA = {
           <span class="case-node-date">02</span>
           <div>
             <h4 id="personal-account-title">发在个人账号里的几条</h4>
-            <p>账号截图放在一起看会更直观。标题基本都偏口语和玩梗一点，比起很正式地介绍角色，我更喜欢保留一点自己的语气。</p>
+            <p>账号截图放在一起看会更直观。每条我都会按角色或照片的感觉去想标题，BGM 也会特意选贴合当时画面的：有些偏台词感，有些偏氛围，有些就是想让人第一眼被角色抓住。</p>
           </div>
         </header>
         <div class="personal-phone-grid" aria-label="账号内容截图">
@@ -1262,8 +1262,8 @@ const DATA = {
           </article>
           <article class="case-cell">
             <span class="case-tag">表达</span>
-            <h5>保留自己的语气</h5>
-            <p>标题和文案不会写得太端着，尽量像我自己会说的话。</p>
+            <h5>标题和 BGM 都要贴角色</h5>
+            <p>不是随便配一首热门歌，而是看这张照片适合什么情绪、什么节奏。</p>
           </article>
           </div>
         </div>
