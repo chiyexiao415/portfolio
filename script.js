@@ -635,11 +635,11 @@ const DATA = {
             <span class="work-kicker">个人 · 抖音</span>
             <h3>cos 账号运营</h3>
           </div>
-          <p>选题、脚本、拍摄、剪辑都自己来。用个人账号做 cos 和泛二次元内容，也把拍摄前的构思、发布后的数据留成复盘。</p>
+          <p>平时会拍 cos，也会把拍照前的想法写下来。这里放一点个人账号和明日香相关的记录。</p>
           <div class="case-stats">
-            <span><b>2</b>条作品数据复盘</span>
+            <span><b>2</b>条账号记录</span>
             <span><b>2,701</b>流量激励</span>
-            <span><b>1</b>套拍摄脚本</span>
+            <span><b>1</b>份拍摄构思</span>
           </div>
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
         </a>
@@ -1125,27 +1125,22 @@ const DATA = {
   },
   casePersonalAccount: {
     en: "PERSONAL ACCOUNT",
-    title: "个人 cos 账号运营",
+    title: "个人兴趣 · Cosplay",
     html: `
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与账号运营</a>
 
-      <p class="case-detail-kicker">个人抖音账号 · cos / 泛二次元内容</p>
-      <h3 class="case-detail-title">从喜欢一个角色，到把它拍成账号内容</h3>
-      <p class="case-detail-lead">我会先写拍摄构思，把角色气质拆成场景、动作、镜头和一句能被记住的话；拍完后再看播放、点赞和评论，判断哪些表达更容易被泛二次元用户接住。</p>
+      <p class="case-detail-kicker">个人爱好 · 明日香 / cos / 拍照记录</p>
+      <h3 class="case-detail-title">一些我喜欢的角色、照片和账号记录</h3>
+      <p class="case-detail-lead">这一页不是正式项目，更像是兴趣展示。我喜欢二次元和 cos，也会在拍照前写一点构思：想拍什么场景、什么角度、什么情绪，拍完再发到自己的账号里。</p>
 
       <section class="personal-hero-card" aria-label="明日香 cos 视觉引导">
         <a class="personal-hero-photo" href="assets/case/personal-asuka-hero.jpg" data-shot>
           <img src="assets/previews/personal-asuka-hero.webp" data-original-src="assets/case/personal-asuka-hero.jpg" alt="夕阳下的明日香 cos 剪影照片" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" />
         </a>
         <div class="personal-hero-copy">
-          <span class="work-kicker">COSPLAY / PERSONAL ACCOUNT</span>
-          <h4>把爱好当成一次完整的小型内容项目</h4>
-          <p>我喜欢二次元、角色扮演和带情绪的画面。做个人账号时，不只是把照片发出去，而是从「这个角色应该站在哪里、说什么、给人什么感觉」开始想。</p>
-          <div class="case-stats">
-            <span><b>5,235</b>单条最高播放</span>
-            <span><b>882</b>单条最高点赞</span>
-            <span><b>2,701</b>流量激励</span>
-          </div>
+          <span class="work-kicker">HOBBY 01 / ASUKA COS</span>
+          <h4>明日香 / 拍照记录</h4>
+          <p>这张我想放在最前面。天快黑的时候，人只剩一个轮廓，红色头发还能被光照到一点。</p>
         </div>
       </section>
 
@@ -1153,8 +1148,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">01</span>
           <div>
-            <h4 id="personal-script-title">拍照前，我会先写脚本</h4>
-            <p>这份 PDF 是明日香拍摄前的构思脚本。我把参考图、场景、构图和拍摄提醒放在一起，现场就能按脚本快速确认：横图怎么拍、哪几个地点适合、哪个角度更贴角色。</p>
+            <h4 id="personal-script-title">拍照前写的一点构思</h4>
+            <p>这是拍明日香之前整理的 PDF。我会先找参考图，再把可能的场景、构图、动作写下来。这样到现场不会完全靠临场发挥，也能记得哪些角度想试一下。</p>
           </div>
         </header>
         <div class="personal-script-grid">
@@ -1183,8 +1178,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">02</span>
           <div>
-            <h4 id="personal-account-title">发布后，看账号截图和数据反馈</h4>
-            <p>我会留意封面、标题、播放、点赞和收藏。比如明日香相关内容里，偏「角色台词感」和「漂亮但带一点反差」的表达更容易被点开，也更容易被评论接梗。</p>
+            <h4 id="personal-account-title">发在个人账号里的几条</h4>
+            <p>下面是账号里截出来的几条记录。标题基本都偏口语和玩梗一点，比起很正式地介绍角色，我更喜欢保留一点自己的语气。</p>
           </div>
         </header>
         <div class="personal-account-layout">
@@ -1227,25 +1222,25 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">03</span>
           <div>
-            <h4 id="personal-review-title">这段经历对我的帮助</h4>
-            <p>个人账号让我更敏感地看到：同一个角色，用户会被什么第一眼吸引、什么文案能让人停留、什么反馈值得放进下一条选题。它不是正式项目，但训练的是内容判断、拍摄执行和复盘意识。</p>
+            <h4 id="personal-review-title">为什么放进作品集</h4>
+            <p>因为这是我真实会做、也真的喜欢做的东西。它不需要被写得很“项目化”，但能说明我平时会看二次元内容，会自己拍、自己剪、自己发，也会在意一张图和一句话给人的感觉。</p>
           </div>
         </header>
         <div class="case-grid is-3">
           <article class="case-cell">
-            <span class="case-tag">选题</span>
-            <h5>从角色特质出发</h5>
-            <p>先想角色气质和用户记忆点，再决定场景、动作和标题。</p>
+            <span class="case-tag">角色</span>
+            <h5>先想她是什么感觉</h5>
+            <p>不是只换一套衣服，而是先想这个角色适合什么场景和表情。</p>
           </article>
           <article class="case-cell">
-            <span class="case-tag">执行</span>
-            <h5>脚本降低现场成本</h5>
-            <p>拍摄前把参考、角度、道具和补拍点写清楚，现场更稳。</p>
+            <span class="case-tag">拍摄</span>
+            <h5>把想法写下来</h5>
+            <p>提前整理参考和构图，到了现场就知道哪些画面一定要拍。</p>
           </article>
           <article class="case-cell">
-            <span class="case-tag">复盘</span>
-            <h5>把兴趣变成观察样本</h5>
-            <p>用播放、点赞、收藏和评论判断表达是否被目标用户接住。</p>
+            <span class="case-tag">账号</span>
+            <h5>保留自己的语气</h5>
+            <p>标题和文案不会写得太端着，尽量像我自己会说的话。</p>
           </article>
         </div>
       </section>

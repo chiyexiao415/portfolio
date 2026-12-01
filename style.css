@@ -1950,24 +1950,24 @@ html[data-theme="light"] .shot-box::after {
 
 /* 个人账号案例 */
 .personal-hero-card {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(280px, .95fr);
-  gap: clamp(18px, 3vw, 32px);
-  align-items: stretch;
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(240px, 32vw, 360px);
+  max-width: 920px;
   margin-top: 28px;
-  padding: clamp(14px, 2.5vw, 24px);
-  border: 1px solid color-mix(in srgb, var(--section-ember) 30%, var(--line));
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--section-ember) 36%, var(--line));
   background:
-    radial-gradient(circle at 18% 0%, rgba(255, 136, 112, .23), transparent 34%),
-    linear-gradient(135deg, rgba(74, 38, 57, .78), rgba(12, 18, 30, .92));
-  box-shadow: 0 24px 70px rgba(0, 0, 0, .22);
+    linear-gradient(135deg, #151018, #06080d);
+  box-shadow:
+    0 18px 46px rgba(0, 0, 0, .18),
+    inset 0 0 0 1px rgba(255, 255, 255, .04);
 }
 .personal-hero-photo {
-  position: relative;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
   display: block;
-  min-height: clamp(220px, 28vw, 390px);
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, .16);
   background: #0b1117;
 }
 .personal-hero-photo::after {
@@ -1975,42 +1975,39 @@ html[data-theme="light"] .shot-box::after {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, transparent 48%, rgba(10, 12, 18, .52)),
-    linear-gradient(0deg, rgba(10, 12, 18, .38), transparent 42%);
+    linear-gradient(90deg, rgba(7, 8, 12, .08) 0%, rgba(7, 8, 12, .38) 43%, rgba(7, 8, 12, .94) 78%),
+    linear-gradient(0deg, rgba(7, 8, 12, .38), transparent 45%);
   pointer-events: none;
 }
 .personal-hero-photo img {
   display: block;
   width: 100%;
   height: 100%;
-  min-height: inherit;
   object-fit: cover;
-  object-position: center;
+  object-position: center 54%;
 }
 .personal-hero-copy {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 14px;
-  min-width: 0;
+  width: min(48%, 430px);
+  margin-left: auto;
+  padding: clamp(34px, 5vw, 58px) clamp(26px, 4vw, 48px);
+  color: #fff8ef;
 }
 .personal-hero-copy h4 {
-  max-width: 560px;
-  font-size: clamp(24px, 3.8vw, 42px);
+  margin-top: 20px;
+  font-size: clamp(30px, 5vw, 56px);
   font-weight: 600;
-  line-height: 1.18;
-  letter-spacing: .02em;
+  line-height: 1.05;
+  letter-spacing: .04em;
 }
 .personal-hero-copy p {
-  max-width: 620px;
-  color: #d9cbd0;
-  font-size: 14.5px;
-  line-height: 1.95;
+  margin-top: 18px;
+  max-width: 390px;
+  color: rgba(255, 248, 239, .76);
+  font-size: 14px;
+  line-height: 1.85;
 }
-.personal-hero-copy .case-stats { margin-top: 4px; }
-.personal-hero-copy .case-stats span {
-  background: rgba(255, 255, 255, .08);
-  border-color: rgba(255, 255, 255, .18);
+.personal-hero-copy .work-kicker {
+  color: #ff7b68;
 }
 .personal-script-grid {
   display: grid;
@@ -2063,13 +2060,21 @@ html[data-theme="light"] .shot-box::after {
 }
 html[data-theme="light"] .personal-hero-card {
   background:
-    radial-gradient(circle at 18% 0%, rgba(229, 130, 104, .24), transparent 34%),
-    linear-gradient(135deg, rgba(255, 244, 236, .92), rgba(245, 249, 255, .84));
+    linear-gradient(135deg, #151018, #06080d);
 }
-html[data-theme="light"] .personal-hero-copy p { color: #4a4136; }
+html[data-theme="light"] .personal-hero-copy p { color: rgba(255, 248, 239, .76); }
 @media (max-width: 920px) {
-  .personal-hero-card,
   .personal-account-layout { grid-template-columns: 1fr; }
+  .personal-hero-card { min-height: 320px; }
+  .personal-hero-photo::after {
+    background:
+      linear-gradient(0deg, rgba(7, 8, 12, .95) 0%, rgba(7, 8, 12, .58) 45%, rgba(7, 8, 12, .08) 100%);
+  }
+  .personal-hero-copy {
+    width: 100%;
+    margin: 0;
+    padding-top: 160px;
+  }
   .personal-phone-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
