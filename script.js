@@ -469,7 +469,7 @@ const DATA = {
     en: "WORKS",
     title: "作品",
     html: `
-      <p class="works-intro">从官方内容、达人合作到数据运营，按我做过的项目整理。</p>
+      <p class="works-intro">从官方内容、达人合作、个人创作到数据运营，按我做过的项目整理。</p>
 
       <nav class="work-index tone-ember" aria-label="作品分类">
         <a class="work-entry" href="#officialContent" data-goto="officialContent">
@@ -488,12 +488,12 @@ const DATA = {
         <a class="work-entry" href="#creatorWork" data-goto="creatorWork">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 02 / KOL &amp; SOCIAL</span>
-            <h3>达人合作与账号运营</h3>
-            <p>抖音创作者合作 · 招募长图 · 投稿审核</p>
+            <h3>达人合作与创作运营</h3>
+            <p>官方达人招募与审核 · 个人 cos 账号 · 拍摄构思与 BGM</p>
             <div class="work-entry-stats">
-              <span><b>2,000 万+</b>合作项目抖音曝光</span>
               <span><b>151</b>条稿件抽审</span>
-              <span><b>5w+</b>个人号曝光</span>
+              <span><b>10年</b>cos 爱好</span>
+              <span><b>9年</b>B 站用户</span>
             </div>
             <span class="work-action">2 个部分 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
@@ -611,7 +611,7 @@ const DATA = {
   creatorWork: {
     caseNumber: "02",
     en: "KOL & SOCIAL",
-    title: "达人合作与账号运营",
+    title: "达人合作与创作运营",
     html: `
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
       <p class="works-intro">在《大唐无双》做达人招募和内容审核，也独立运营抖音 cos 账号。</p>
@@ -1120,14 +1120,14 @@ const DATA = {
 
       <p class="case-detail-text case-related"><a href="#caseCodeData" data-goto="caseCodeData">相关案例：礼包码对账与结算审核 →</a></p>
 
-      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与账号运营</a>
+      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
     `,
   },
   casePersonalAccount: {
     en: "PERSONAL ACCOUNT",
     title: "个人兴趣 · Cosplay",
     html: `
-      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与账号运营</a>
+      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
 
       <p class="case-detail-kicker">个人爱好 · cos / 二次元 / 拍照记录</p>
       <h3 class="case-detail-title">一些我喜欢的角色，和我自己的账号记录</h3>
@@ -1269,7 +1269,7 @@ const DATA = {
         </div>
       </section>
 
-      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与账号运营</a>
+      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
     `,
   },
   caseCodeData: {
