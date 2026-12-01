@@ -635,10 +635,10 @@ const DATA = {
             <span class="work-kicker">个人 · 抖音</span>
             <h3>cos 账号运营</h3>
           </div>
-          <p>平时会拍 cos，也会把拍照前的想法写下来。这里放一点个人账号和明日香相关的记录。</p>
+          <p>Cos 是我坚持了十年的爱好。这里放一些个人账号记录和拍照前写的构思。</p>
           <div class="case-stats">
-            <span><b>2</b>条账号记录</span>
-            <span><b>2,701</b>流量激励</span>
+            <span><b>10年</b>cos 爱好</span>
+            <span><b>9年</b>B 站用户</span>
             <span><b>1</b>份拍摄构思</span>
           </div>
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1129,18 +1129,18 @@ const DATA = {
     html: `
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与账号运营</a>
 
-      <p class="case-detail-kicker">个人爱好 · 明日香 / cos / 拍照记录</p>
-      <h3 class="case-detail-title">一些我喜欢的角色、照片和账号记录</h3>
-      <p class="case-detail-lead">这一页不是正式项目，更像是兴趣展示。我喜欢二次元和 cos，也会在拍照前写一点构思：想拍什么场景、什么角度、什么情绪，拍完再发到自己的账号里。</p>
+      <p class="case-detail-kicker">个人爱好 · cos / 二次元 / 拍照记录</p>
+      <h3 class="case-detail-title">一些我喜欢的角色，和我自己的账号记录</h3>
+      <p class="case-detail-lead">Cos 是我坚持了十年的爱好。出喜欢的角色时，会有一种“他们也短暂活在这个世界上”的感觉。我也一直是 B 站重度用户，注册到现在 9 年，平时看的内容很杂：EVA、银魂、棋魂、天官赐福、异形舞台、女神异闻录 5、魔道祖师……基本都在我的兴趣范围里。</p>
 
       <section class="personal-hero-card" aria-label="明日香 cos 视觉引导">
         <a class="personal-hero-photo" href="assets/case/personal-asuka-hero.jpg" data-shot>
           <img src="assets/previews/personal-asuka-hero.webp" data-original-src="assets/case/personal-asuka-hero.jpg" alt="夕阳下的明日香 cos 剪影照片" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" />
         </a>
         <div class="personal-hero-copy">
-          <span class="work-kicker">HOBBY 01 / ASUKA COS</span>
-          <h4>明日香 / 拍照记录</h4>
-          <p>这张我想放在最前面。天快黑的时候，人只剩一个轮廓，红色头发还能被光照到一点。</p>
+          <span class="work-kicker">HOBBY 01 / COSPLAY</span>
+          <h4>十年爱好，换到另一个故事里</h4>
+          <p>我觉得生活里需要一点不属于自己的时间。换上喜欢角色的衣服，好像可以短暂离开日常，让他们也在这个世界里出现一下。</p>
         </div>
       </section>
 
@@ -1149,7 +1149,7 @@ const DATA = {
           <span class="case-node-date">01</span>
           <div>
             <h4 id="personal-script-title">拍照前写的一点构思</h4>
-            <p>这是拍明日香之前整理的 PDF。我会先找参考图，再把可能的场景、构图、动作写下来。这样到现场不会完全靠临场发挥，也能记得哪些角度想试一下。</p>
+            <p>这是拍明日香之前整理的 PDF。我会先找参考图，再把可能的场景、构图、动作写下来。不是很正式的方案，更像是给自己看的拍摄备忘。</p>
           </div>
         </header>
         <div class="personal-script-grid">
@@ -1179,11 +1179,10 @@ const DATA = {
           <span class="case-node-date">02</span>
           <div>
             <h4 id="personal-account-title">发在个人账号里的几条</h4>
-            <p>下面是账号里截出来的几条记录。标题基本都偏口语和玩梗一点，比起很正式地介绍角色，我更喜欢保留一点自己的语气。</p>
+            <p>账号截图放在一起看会更直观。标题基本都偏口语和玩梗一点，比起很正式地介绍角色，我更喜欢保留一点自己的语气。</p>
           </div>
         </header>
-        <div class="personal-account-layout">
-          <div class="personal-phone-grid" aria-label="账号内容截图">
+        <div class="personal-phone-grid" aria-label="账号内容截图">
             <figure class="case-shot">
               <a class="shot-frame" href="assets/case/personal-post_01.jpg" data-shot>
                 <img src="assets/previews/personal-post_01.webp" data-original-src="assets/case/personal-post_01.jpg" alt="抖音 cos 作品截图：我是天使相关标题" width="720" height="1281" loading="lazy" decoding="async" />
@@ -1208,40 +1207,65 @@ const DATA = {
               </a>
               <figcaption><b>09.22</b><span>1525 播放 / 545 点赞</span></figcaption>
             </figure>
-          </div>
-          <figure class="case-shot personal-stats-shot">
-            <a class="shot-frame" href="assets/case/personal-stats.jpg" data-shot>
-              <img src="assets/previews/personal-stats.webp" data-original-src="assets/case/personal-stats.jpg" alt="两条明日香 cos 作品的数据后台截图" width="720" height="884" loading="lazy" decoding="async" />
-            </a>
-            <figcaption><b>作品数据</b><span>两条作品共获得 2701 流量激励</span></figcaption>
-          </figure>
+            <figure class="case-shot">
+              <a class="shot-frame" href="assets/case/personal-post_05.jpg" data-shot>
+                <img src="assets/previews/personal-post_05.webp" data-original-src="assets/case/personal-post_05.jpg" alt="抖音 cos 作品截图：左滑上妆" width="720" height="1227" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><b>11.10</b><span>886 播放 / 152 点赞</span></figcaption>
+            </figure>
+            <figure class="case-shot">
+              <a class="shot-frame" href="assets/case/personal-post_06.jpg" data-shot>
+                <img src="assets/previews/personal-post_06.webp" data-original-src="assets/case/personal-post_06.jpg" alt="抖音 cos 作品截图：银魂相关内容" width="720" height="1274" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><b>10.11</b><span>605 播放 / 197 点赞</span></figcaption>
+            </figure>
+            <figure class="case-shot">
+              <a class="shot-frame" href="assets/case/personal-post_07.jpg" data-shot>
+                <img src="assets/previews/personal-post_07.webp" data-original-src="assets/case/personal-post_07.jpg" alt="抖音图文分析页截图：明日香 cos 作品" width="720" height="1558" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><b>09.24</b><span>3814 浏览 / 603 点赞</span></figcaption>
+            </figure>
+            <figure class="case-shot">
+              <a class="shot-frame" href="assets/case/personal-post_08.jpg" data-shot>
+                <img src="assets/previews/personal-post_08.webp" data-original-src="assets/case/personal-post_08.jpg" alt="抖音图文分析页截图：明日香 cos 作品" width="720" height="1558" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><b>10.01</b><span>5235 浏览 / 882 点赞</span></figcaption>
+            </figure>
         </div>
       </section>
 
-      <section class="case-node" aria-labelledby="personal-review-title">
+      <section class="case-node" aria-labelledby="personal-bilibili-title">
         <header class="case-node-head">
           <span class="case-node-date">03</span>
           <div>
-            <h4 id="personal-review-title">为什么放进作品集</h4>
-            <p>因为这是我真实会做、也真的喜欢做的东西。它不需要被写得很“项目化”，但能说明我平时会看二次元内容，会自己拍、自己剪、自己发，也会在意一张图和一句话给人的感觉。</p>
+            <h4 id="personal-bilibili-title">B 站九年用户</h4>
+            <p>我不是只偶尔刷到二次元内容，而是真的长期泡在里面。很多 IP、梗、角色关系和同人语境，都是这样一点点看出来的。</p>
           </div>
         </header>
-        <div class="case-grid is-3">
+        <div class="personal-bilibili-block">
+          <figure class="case-shot personal-bilibili-shot">
+            <a class="shot-frame" href="assets/case/personal-bilibili-9y.jpg" data-shot>
+              <img src="assets/previews/personal-bilibili-9y.webp" data-original-src="assets/case/personal-bilibili-9y.jpg" alt="B 站注册日九周年截图" width="720" height="800" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>注册日 9 周年</b><span>2017.10.14 — 2026.10.14</span></figcaption>
+          </figure>
+          <div class="case-grid is-3">
           <article class="case-cell">
-            <span class="case-tag">角色</span>
-            <h5>先想她是什么感觉</h5>
-            <p>不是只换一套衣服，而是先想这个角色适合什么场景和表情。</p>
+            <span class="case-tag">兴趣</span>
+            <h5>十年 cos</h5>
+            <p>不是临时凑一页爱好，而是一直会花时间做的事。</p>
           </article>
           <article class="case-cell">
-            <span class="case-tag">拍摄</span>
-            <h5>把想法写下来</h5>
-            <p>提前整理参考和构图，到了现场就知道哪些画面一定要拍。</p>
+            <span class="case-tag">IP</span>
+            <h5>看的范围很杂</h5>
+            <p>EVA、银魂、棋魂、天官赐福、异形舞台、P5、魔道祖师都在看。</p>
           </article>
           <article class="case-cell">
-            <span class="case-tag">账号</span>
+            <span class="case-tag">表达</span>
             <h5>保留自己的语气</h5>
             <p>标题和文案不会写得太端着，尽量像我自己会说的话。</p>
           </article>
+          </div>
         </div>
       </section>
 
