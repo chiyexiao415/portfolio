@@ -2053,14 +2053,15 @@ html[data-theme="light"] .shot-box::after {
 .personal-phone-grid figcaption b { font-size: 12px; }
 .personal-bilibili-block {
   display: grid;
-  grid-template-columns: minmax(220px, 340px) minmax(0, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(14px, 2vw, 22px);
   align-items: start;
+  margin-bottom: 18px;
 }
 .personal-bilibili-shot img {
-  aspect-ratio: 1 / 1.1;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
-  object-position: center;
+  object-position: top;
 }
 html[data-theme="light"] .personal-hero-card {
   background:
@@ -2079,7 +2080,7 @@ html[data-theme="light"] .personal-hero-copy p { color: rgba(255, 248, 239, .76)
     padding-top: 90px;
   }
   .personal-phone-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .personal-bilibili-block { grid-template-columns: 1fr; }
+  .personal-bilibili-block { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 680px) {
   .personal-hero-card {
@@ -2095,6 +2096,7 @@ html[data-theme="light"] .personal-hero-copy p { color: rgba(255, 248, 239, .76)
 }
 @media (max-width: 480px) {
   .personal-phone-grid { grid-template-columns: 1fr; }
+  .personal-bilibili-block { grid-template-columns: 1fr; }
 }
 
 .focus-panel {

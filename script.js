@@ -1131,7 +1131,7 @@ const DATA = {
 
       <p class="case-detail-kicker">个人爱好 · cos / 二次元 / 拍照记录</p>
       <h3 class="case-detail-title">一些我喜欢的角色，和我自己的账号记录</h3>
-      <p class="case-detail-lead">Cos 是我坚持了十年的爱好。出喜欢的角色时，会觉得他们好像真的在这个世界上出现了一小会儿。我也是 B 站九年用户，平时看的 IP 很杂：EVA、银魂、棋魂、天官赐福、异形舞台、女神异闻录 5、魔道祖师……这些都在我的兴趣范围里。</p>
+      <p class="case-detail-lead">Cos 是我坚持了十年的爱好。出喜欢的角色时，会觉得他们好像真的在这个世界上出现了一小会儿。我也是 B 站九年用户，出过的角色来源也很杂：EVA、银魂、棋魂、天官赐福、异形舞台、女神异闻录 5、魔道祖师、Re:0、鬼灭之刃……</p>
 
       <section class="personal-hero-card" aria-label="明日香 cos 视觉引导">
         <a class="personal-hero-photo" href="assets/case/personal-asuka-hero.jpg" data-shot>
@@ -1238,8 +1238,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">03</span>
           <div>
-            <h4 id="personal-bilibili-title">B 站九年用户</h4>
-            <p>我不是只偶尔刷到二次元内容，而是真的长期泡在里面。很多 IP、梗、角色关系和同人语境，都是这样一点点看出来的。</p>
+            <h4 id="personal-bilibili-title">早期漫展和 B 站九年</h4>
+            <p>这些是很早期的漫展和 cos 存档。和 B 站九年放在一起，是想说明这件事不是临时兴趣，而是从很早就一直在我的生活里。</p>
           </div>
         </header>
         <div class="personal-bilibili-block">
@@ -1249,23 +1249,35 @@ const DATA = {
             </a>
             <figcaption><b>注册日 9 周年</b><span>2017.10.14 — 2026.10.14</span></figcaption>
           </figure>
-          <div class="case-grid is-3">
+          <figure class="case-shot personal-bilibili-shot">
+            <a class="shot-frame" href="assets/case/personal-archive-2019.jpg" data-shot>
+              <img src="assets/previews/personal-archive-2019.webp" data-original-src="assets/case/personal-archive-2019.jpg" alt="2019 年早期漫展 cos 存档截图" width="720" height="1013" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>早期漫展存档</b><span>2019 年夏天</span></figcaption>
+          </figure>
+          <figure class="case-shot personal-bilibili-shot">
+            <a class="shot-frame" href="assets/case/personal-archive-2020.jpg" data-shot>
+              <img src="assets/previews/personal-archive-2020.webp" data-original-src="assets/case/personal-archive-2020.jpg" alt="2019 至 2020 年早期 cos 存档截图" width="720" height="1210" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>早期 cos 存档</b><span>2019—2020</span></figcaption>
+          </figure>
+        </div>
+        <div class="case-grid is-3">
           <article class="case-cell">
-            <span class="case-tag">兴趣</span>
-            <h5>十年 cos</h5>
-            <p>不是临时凑一页爱好，而是一直会花时间做的事。</p>
+            <span class="case-tag">时间</span>
+            <h5>很早就开始了</h5>
+            <p>从漫展、宅舞和角色扮演开始，慢慢变成一直保留的爱好。</p>
           </article>
           <article class="case-cell">
             <span class="case-tag">IP</span>
-            <h5>看的范围很杂</h5>
-            <p>EVA、银魂、棋魂、天官赐福、异形舞台、P5、魔道祖师都在看。</p>
+            <h5>出过的 IP 很杂</h5>
+            <p>EVA、银魂、棋魂、天官赐福、异形舞台、P5、魔道祖师、Re:0、鬼灭之刃都有。</p>
           </article>
           <article class="case-cell">
             <span class="case-tag">表达</span>
             <h5>标题和 BGM 都要贴角色</h5>
             <p>不是随便配一首热门歌，而是看这张照片适合什么情绪、什么节奏。</p>
           </article>
-          </div>
         </div>
       </section>
 
