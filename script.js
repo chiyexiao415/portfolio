@@ -630,18 +630,19 @@ const DATA = {
           </div>
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
         </a>
-        <article class="project-card tone-ember">
+        <a class="project-card tone-ember" href="#casePersonalAccount" data-goto="casePersonalAccount">
           <div class="project-card-heading">
             <span class="work-kicker">个人 · 抖音</span>
             <h3>cos 账号运营</h3>
           </div>
-          <p>选题、脚本、拍摄、剪辑都自己来，做泛二次元内容，持续更新。</p>
+          <p>选题、脚本、拍摄、剪辑都自己来。用个人账号做 cos 和泛二次元内容，也把拍摄前的构思、发布后的数据留成复盘。</p>
           <div class="case-stats">
-            <span><b>5w+</b>累计曝光</span>
-            <span><b>5k+</b>点赞收藏</span>
+            <span><b>2</b>条作品数据复盘</span>
+            <span><b>2,701</b>流量激励</span>
+            <span><b>1</b>套拍摄脚本</span>
           </div>
-          <p class="case-detail-text" style="margin-top:14px;font-size:13px;">账号截图和作品还在整理，素材到位后补进这一块。</p>
-        </article>
+          <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
+        </a>
       </div>
     `,
   },
@@ -1122,6 +1123,136 @@ const DATA = {
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与账号运营</a>
     `,
   },
+  casePersonalAccount: {
+    en: "PERSONAL ACCOUNT",
+    title: "个人 cos 账号运营",
+    html: `
+      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与账号运营</a>
+
+      <p class="case-detail-kicker">个人抖音账号 · cos / 泛二次元内容</p>
+      <h3 class="case-detail-title">从喜欢一个角色，到把它拍成账号内容</h3>
+      <p class="case-detail-lead">我会先写拍摄构思，把角色气质拆成场景、动作、镜头和一句能被记住的话；拍完后再看播放、点赞和评论，判断哪些表达更容易被泛二次元用户接住。</p>
+
+      <section class="personal-hero-card" aria-label="明日香 cos 视觉引导">
+        <a class="personal-hero-photo" href="assets/case/personal-asuka-hero.jpg" data-shot>
+          <img src="assets/previews/personal-asuka-hero.webp" data-original-src="assets/case/personal-asuka-hero.jpg" alt="夕阳下的明日香 cos 剪影照片" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" />
+        </a>
+        <div class="personal-hero-copy">
+          <span class="work-kicker">COSPLAY / PERSONAL ACCOUNT</span>
+          <h4>把爱好当成一次完整的小型内容项目</h4>
+          <p>我喜欢二次元、角色扮演和带情绪的画面。做个人账号时，不只是把照片发出去，而是从「这个角色应该站在哪里、说什么、给人什么感觉」开始想。</p>
+          <div class="case-stats">
+            <span><b>5,235</b>单条最高播放</span>
+            <span><b>882</b>单条最高点赞</span>
+            <span><b>2,701</b>流量激励</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-node" aria-labelledby="personal-script-title">
+        <header class="case-node-head">
+          <span class="case-node-date">01</span>
+          <div>
+            <h4 id="personal-script-title">拍照前，我会先写脚本</h4>
+            <p>这份 PDF 是明日香拍摄前的构思脚本。我把参考图、场景、构图和拍摄提醒放在一起，现场就能按脚本快速确认：横图怎么拍、哪几个地点适合、哪个角度更贴角色。</p>
+          </div>
+        </header>
+        <div class="personal-script-grid">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/personal-asuka-script-01.jpg" data-shot>
+              <img src="assets/previews/personal-asuka-script-01.webp" data-original-src="assets/case/personal-asuka-script-01.jpg" alt="明日香拍摄脚本第一页：照片色调、横屏过道、礁石等参考" width="520" height="796" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>脚本 01</b><span>整体色调和横屏构图参考</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/personal-asuka-script-02.jpg" data-shot>
+              <img src="assets/previews/personal-asuka-script-02.webp" data-original-src="assets/case/personal-asuka-script-02.jpg" alt="明日香拍摄脚本第二页：同过道、灯塔、楼梯等场景参考" width="520" height="793" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>脚本 02</b><span>场景补拍和动作提示</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/personal-asuka-script-03.jpg" data-shot>
+              <img src="assets/previews/personal-asuka-script-03.webp" data-original-src="assets/case/personal-asuka-script-03.jpg" alt="明日香拍摄脚本第三页：明日香台词和情绪参考" width="520" height="738" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>脚本 03</b><span>台词、表情和情绪关键词</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-node" aria-labelledby="personal-account-title">
+        <header class="case-node-head">
+          <span class="case-node-date">02</span>
+          <div>
+            <h4 id="personal-account-title">发布后，看账号截图和数据反馈</h4>
+            <p>我会留意封面、标题、播放、点赞和收藏。比如明日香相关内容里，偏「角色台词感」和「漂亮但带一点反差」的表达更容易被点开，也更容易被评论接梗。</p>
+          </div>
+        </header>
+        <div class="personal-account-layout">
+          <div class="personal-phone-grid" aria-label="账号内容截图">
+            <figure class="case-shot">
+              <a class="shot-frame" href="assets/case/personal-post_01.jpg" data-shot>
+                <img src="assets/previews/personal-post_01.webp" data-original-src="assets/case/personal-post_01.jpg" alt="抖音 cos 作品截图：我是天使相关标题" width="720" height="1281" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><b>10.16</b><span>1213 播放 / 416 点赞</span></figcaption>
+            </figure>
+            <figure class="case-shot">
+              <a class="shot-frame" href="assets/case/personal-post_02.jpg" data-shot>
+                <img src="assets/previews/personal-post_02.webp" data-original-src="assets/case/personal-post_02.jpg" alt="抖音 cos 作品截图：跟我一起下地狱也算上天堂了" width="720" height="1281" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><b>09.25</b><span>773 播放 / 200 点赞</span></figcaption>
+            </figure>
+            <figure class="case-shot">
+              <a class="shot-frame" href="assets/case/personal-post_03.jpg" data-shot>
+                <img src="assets/previews/personal-post_03.webp" data-original-src="assets/case/personal-post_03.jpg" alt="抖音 cos 作品截图：公主病相关标题" width="720" height="1281" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><b>09.24</b><span>1658 播放 / 509 点赞</span></figcaption>
+            </figure>
+            <figure class="case-shot">
+              <a class="shot-frame" href="assets/case/personal-post_04.jpg" data-shot>
+                <img src="assets/previews/personal-post_04.webp" data-original-src="assets/case/personal-post_04.jpg" alt="抖音 cos 作品截图：R3 好不好你好不好" width="720" height="1281" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><b>09.22</b><span>1525 播放 / 545 点赞</span></figcaption>
+            </figure>
+          </div>
+          <figure class="case-shot personal-stats-shot">
+            <a class="shot-frame" href="assets/case/personal-stats.jpg" data-shot>
+              <img src="assets/previews/personal-stats.webp" data-original-src="assets/case/personal-stats.jpg" alt="两条明日香 cos 作品的数据后台截图" width="720" height="884" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>作品数据</b><span>两条作品共获得 2701 流量激励</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-node" aria-labelledby="personal-review-title">
+        <header class="case-node-head">
+          <span class="case-node-date">03</span>
+          <div>
+            <h4 id="personal-review-title">这段经历对我的帮助</h4>
+            <p>个人账号让我更敏感地看到：同一个角色，用户会被什么第一眼吸引、什么文案能让人停留、什么反馈值得放进下一条选题。它不是正式项目，但训练的是内容判断、拍摄执行和复盘意识。</p>
+          </div>
+        </header>
+        <div class="case-grid is-3">
+          <article class="case-cell">
+            <span class="case-tag">选题</span>
+            <h5>从角色特质出发</h5>
+            <p>先想角色气质和用户记忆点，再决定场景、动作和标题。</p>
+          </article>
+          <article class="case-cell">
+            <span class="case-tag">执行</span>
+            <h5>脚本降低现场成本</h5>
+            <p>拍摄前把参考、角度、道具和补拍点写清楚，现场更稳。</p>
+          </article>
+          <article class="case-cell">
+            <span class="case-tag">复盘</span>
+            <h5>把兴趣变成观察样本</h5>
+            <p>用播放、点赞、收藏和评论判断表达是否被目标用户接住。</p>
+          </article>
+        </div>
+      </section>
+
+      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与账号运营</a>
+    `,
+  },
   caseCodeData: {
     en: "REDEEM DATA",
     title: "礼包码对账与结算审核",
@@ -1337,6 +1468,7 @@ const VIEW_PARENTS = {
   caseContent: "officialContent",
   caseDouble11: "officialContent",
   caseStarPlan: "creatorWork",
+  casePersonalAccount: "creatorWork",
   caseCodeData: "dataWork",
 };
 const VIEW_PARENT_LABEL = {
@@ -1600,6 +1732,10 @@ const PET_LINES = {
   ],
   caseStarPlan: [
     "招募稿和设计成稿都保留了整张长图，可以在图里滑。",
+  ],
+  casePersonalAccount: [
+    "这页是个人账号：脚本、截图、数据和兴趣都放一起。",
+    "最上面的明日香照片可以点开放大。",
   ],
   caseCodeData: [
     "先看数字，小图可以点开放大。",
