@@ -469,7 +469,7 @@ const DATA = {
     en: "WORKS",
     title: "作品",
     html: `
-      <p class="works-intro">从官方内容、达人合作、个人创作到数据运营，按我做过的项目整理。</p>
+      <p class="works-intro">从官方内容、达人合作、个人创作、数据运营到 AI 工作流，按我做过的项目整理。</p>
 
       <nav class="work-index tone-ember" aria-label="作品分类">
         <a class="work-entry" href="#officialContent" data-goto="officialContent">
@@ -509,6 +509,19 @@ const DATA = {
               <span><b>6.8w</b>条选址数据</span>
             </div>
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="work-entry" href="#caseAIWork" data-goto="caseAIWork">
+          <div class="work-entry-copy">
+            <span class="work-kicker">CASE 04 / AI WORKFLOW</span>
+            <h3>把 AI 接进生产流程</h3>
+            <p>视频先定帧再生图 · 新闻稿骨架复核 · 结算 skill</p>
+            <div class="work-entry-stats">
+              <span><b>3h→1.5h</b>单条视频</span>
+              <span><b>48h→12h</b>单篇稿</span>
+              <span><b>5h→2h</b>单次复核</span>
+            </div>
+            <span class="work-action">3 条线 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
       </nav>
@@ -594,7 +607,7 @@ const DATA = {
 
       <section class="resume-sec">
         <header class="resume-sec-head"><h3>官网新闻</h3><em>NEWS</em></header>
-        <p class="case-detail-text">官网日常新闻稿撰写与发布。</p>
+        <p class="case-detail-text">官网日常新闻稿撰写与发布。版本更新、开服公告走固定流程，单篇成稿从 48 小时压到 12 小时；热点稿按窗口期跟进，累计 50+ 篇、曝光 100 万+。</p>
       </section>
 
       <section class="resume-sec">
@@ -604,7 +617,8 @@ const DATA = {
 
       <section class="resume-sec">
         <header class="resume-sec-head"><h3>抖音官号视频</h3><em>DOUYIN</em></header>
-        <p class="case-detail-text">日常官号视频发布。</p>
+        <p class="case-detail-text">日常官号视频发布。先定关键帧、再做图生视频，端游赛事和手游日常各一套风格模板，单条制作 3 小时压到 1.5 小时。</p>
+        <p class="case-detail-text case-related"><a href="#caseAIWork" data-goto="caseAIWork">看这条流程怎么跑的 →</a></p>
       </section>
     `,
   },
@@ -1328,7 +1342,7 @@ const DATA = {
           <div>
             <h4 id="redeem-skill">我做了一个 Skill，让 Agent 先复算一遍</h4>
             <p>月度结算时，我总要做三件事：读当期规则、复算结算表、找出对不上的地方。我把规则文件、复算脚本和报告格式做进了一个 Skill。它先列差异，再附上明细，方便我查回原表。</p>
-            <p>数据量大时，复算会慢，要等它跑完。遇到规则变动，我会先按新规则手动核对，必要时更新 Skill。它能先帮我过一遍表，最后怎么结算还是由人确认。</p>
+            <p>数据量大时，复算会慢，要等它跑完。遇到规则变动，我会先按新规则手动核对，必要时更新 Skill。它能先帮我过一遍表，最后怎么结算还是由人确认。单次复核从 5 小时降到 2 小时，问题能定位到具体档位和达人。</p>
           </div>
         </header>
         <figure class="case-shot is-evidence">
@@ -1361,9 +1375,73 @@ const DATA = {
         </figure>
       </section>
 
-      <p class="case-detail-text case-related"><a href="#caseStarPlan" data-goto="caseStarPlan">相关案例：创作者招募文案和成稿 →</a></p>
+      <p class="case-detail-text case-related"><a href="#caseStarPlan" data-goto="caseStarPlan">相关案例：创作者招募文案和成稿 →</a>　<a href="#caseAIWork" data-goto="caseAIWork">把 AI 接进生产流程 →</a></p>
 
       <a class="case-back" href="#dataWork" data-goto="dataWork">← 返回数据运营</a>
+    `,
+  },
+  caseAIWork: {
+    en: "AI WORKFLOW",
+    title: "把 AI 接进生产流程",
+    html: `
+      <p class="case-detail-kicker">网易互娱《大唐无双》· 2026 年 · AI 接进日常生产</p>
+      <h3 class="case-detail-title">三条重复度最高的活，让模型先跑一遍</h3>
+      <p class="case-detail-lead">做视频、写新闻稿、审结算，这三件事每期都要重来一次。我把它们拆成同一套顺序：模型出草稿，我定方向和口径，最后人工逐条核对。下面三条线各自对应一条流程和一组前后对比。</p>
+
+      <div class="case-stats">
+        <span><b>3h → 1.5h</b>单条视频制作</span>
+        <span><b>48h → 12h</b>单篇新闻稿成稿</span>
+        <span><b>5h → 2h</b>单次结算复核</span>
+      </div>
+
+      <section class="case-node focus-panel is-version" aria-labelledby="ai-video">
+        <header class="case-node-head">
+          <span class="focus-kicker">01 / 视频</span>
+          <div>
+            <h4 id="ai-video">先定帧，再图生视频</h4>
+            <p>直接文生视频是抽卡，十条里能用一两条。我把顺序反过来：先让模型出大纲和分镜，我审完改定关键帧的画面，再拿定稿的图去做图生视频。画面先定下来，动起来才不会跑偏。</p>
+            <p>风格按业务线分开。端游赛事走 PVP——硬光、高对比、快剪，封面要有冲突感；手游运营走日常——柔光、低饱和、慢镜头，封面看氛围不看信息量。两套逻辑分别写进提示词模板，换项目不用从头摸索。</p>
+          </div>
+        </header>
+        <div class="case-stats">
+          <span><b>95%</b>成片合格率</span>
+          <span><b>1.5h</b>单条制作（原 3h）</span>
+          <span><b>2</b>套风格模板</span>
+        </div>
+        <!-- 待补：关键帧与成片对比图 / 视频 -->
+      </section>
+
+      <section class="case-node focus-panel is-live" aria-labelledby="ai-copy">
+        <header class="case-node-head">
+          <span class="focus-kicker">02 / 文案</span>
+          <div>
+            <h4 id="ai-copy">骨架交给模型，判断留给人</h4>
+            <p>新闻稿的时间大多花在信息核对和格式搬运上。我让模型先从更新日志、策划案里抽出信息骨架——改动点、时间、数值、活动规则，先保证不漏；再按过往新闻的语气和结构重写一遍。标题和导语我自己改，这两处决定有没有人点进来。</p>
+            <p>人名、时间、金额这些硬信息一律回原文逐条核对，不让模型代劳。发布环节用六马 AI 助手直接编辑、存进官网，按历史新闻格式自动排版，省掉反复调格式。</p>
+            <p>热点跟进也走这条线。窗口常常只有一两天，素材让 AI 先出，从看到热点到成稿能压到一天内，不用等排期排到热度过去。</p>
+          </div>
+        </header>
+        <div class="case-stats">
+          <span><b>12h</b>单篇成稿（原 48h）</span>
+          <span><b>50+ 篇</b>热点稿</span>
+          <span><b>100 万+</b>热点内容曝光</span>
+        </div>
+        <!-- 待补：提示词骨架对照 / 热点稿截图 -->
+      </section>
+
+      <section class="case-node focus-panel is-version" aria-labelledby="ai-audit">
+        <header class="case-node-head">
+          <span class="focus-kicker">03 / 结算复核</span>
+          <div>
+            <h4 id="ai-audit">把口径做成一个 skill</h4>
+            <p>小喇叭月度结算要按活动档位逐条比对，档位错判、漏发、多结都得翻出来。核查逻辑每期几乎一样，我把它整理成了一个 skill：规则文件、复算脚本、报告结构都在里面，下一期直接调用，不用从头再讲一遍口径。</p>
+            <p>单次复核从 5 小时降到 2 小时，问题能定位到具体档位和达人，而不是只报一个总数对不上。</p>
+          </div>
+        </header>
+        <p class="case-detail-text case-related"><a href="#caseCodeData" data-goto="caseCodeData">看这个 skill 的详情和数据结果 →</a></p>
+      </section>
+
+      <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
     `,
   },
   skill: {
@@ -1501,6 +1579,7 @@ const VIEW_PARENTS = {
   caseStarPlan: "creatorWork",
   casePersonalAccount: "creatorWork",
   caseCodeData: "dataWork",
+  caseAIWork: "works",
 };
 const VIEW_PARENT_LABEL = {
   works: "返回作品",
@@ -1770,6 +1849,12 @@ const PET_LINES = {
   ],
   caseCodeData: [
     "先看数字，小图可以点开放大。",
+  ],
+  caseAIWork: [
+    "这页是三条线：视频、文案、结算复核。",
+    "视频我先定关键帧，再拿图去做动效，比直接抽卡稳。",
+    "数字都是前后对比，原耗时写在括号里。",
+    "写稿那部分，硬信息我坚持回原文核对。",
   ],
   skill: [
     "技能树：内容营销、数据、达人、赛事，还有工具。",
