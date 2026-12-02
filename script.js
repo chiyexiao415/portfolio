@@ -641,15 +641,15 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">03 / 半年数据</span>
           <div>
-            <h4 id="daily-data">半年下来，端游粉丝涨了 <strong>24%</strong></h4>
-            <p>把六个月的官号数据放在一起看：端游粉丝从 <strong>1.89 万</strong> 涨到 <strong>2.35 万</strong>，净增 <strong>4,600+</strong>，增幅 <strong>+24%</strong>；手游从 <strong>2.86 万</strong> 到 <strong>2.98 万</strong>，增幅 <strong>+4.1%</strong>。播放端，端游半年曝光与播放合计 <strong>16w+</strong>，手游 <strong>1.4w+</strong>。</p>
-            <p>其中 AI 素材产出 <strong>39 条</strong>，累计播放 <strong>15w+</strong>，单条平均 <strong>3,800+</strong>，互动率 <strong>0.82%</strong>。端游的均值（约 <strong>4,200</strong>）明显高于中位数（约 <strong>3,300</strong>），说明总量是被少数几条爆款拉起来的，多数作品落在三千上下；手游单条均值只有端游的 <strong>27%</strong>，但互动率 <strong>1.26%</strong> 高于整体，属于受众更集中、更愿意聊的一类。</p>
+            <h4 id="daily-data">半年下来，官号粉丝涨了 <strong>12%</strong></h4>
+            <p>把六个月的数据放在一起看：端手游两个官号合计播放与曝光 <strong>17w+</strong>，粉丝从 <strong>4.75 万</strong> 涨到 <strong>5.33 万</strong>，净增 <strong>5,800+</strong>，整体增幅 <strong>+12%</strong>。分渠道看，端游涨得更快，半年 <strong>+24%</strong>；手游是 <strong>+4.1%</strong>。</p>
+            <p>其中 AI 素材产出 <strong>39 条</strong>，累计播放 <strong>15w+</strong>，单条平均 <strong>3,800+</strong>，互动率 <strong>0.82%</strong>，端游渠道贡献了 <strong>96%</strong> 的播放。均值（约 <strong>4,200</strong>）明显高于中位数（约 <strong>3,300</strong>），说明总量是被少数几条爆款拉起来的，多数作品落在三千上下。</p>
           </div>
         </header>
         <div class="case-stats">
-          <span><b>+24%</b>端游粉丝增幅</span>
-          <span><b>+4.1%</b>手游粉丝增幅</span>
-          <span><b>16w+</b>端游半年播放</span>
+          <span><b>+12%</b>官号粉丝整体增幅</span>
+          <span><b>17w+</b>半年播放与曝光</span>
+          <span><b>5,800+</b>粉丝净增</span>
           <span><b>39 条</b>AI 素材 · <b>15w+</b>播放</span>
         </div>
       </section>
