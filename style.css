@@ -2889,3 +2889,12 @@ html[data-theme="light"] .case-longfig figcaption b { color: #241f1a; }
 @media (max-width: 420px) {
   #view:has(#redeem-review) .view-idx { display: none; }
 }
+
+/* 案例正文里的关键数字统一强调 */
+.case-detail-text strong,
+.case-detail-lead strong,
+.case-node-head p strong,
+.case-milestone p strong {
+  color: var(--accent);
+  font-weight: 700;
+}

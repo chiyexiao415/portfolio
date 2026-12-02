@@ -590,22 +590,54 @@ const DATA = {
     title: "日常官号内容",
     html: `
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
-      <p class="works-intro">按发布渠道整理，具体稿件截图和视频链接待补。</p>
 
-      <section class="resume-sec">
-        <header class="resume-sec-head"><h3>官网新闻</h3><em>NEWS</em></header>
-        <p class="case-detail-text">官网日常新闻稿撰写与发布。版本更新、开服公告走固定流程，单篇成稿从 48 小时压到 12 小时；热点稿按窗口期跟进，累计 50+ 篇、曝光 100 万+。</p>
+      <p class="case-detail-kicker">网易互娱《大唐无双》· 日常官号运营</p>
+      <h3 class="case-detail-title">官网、公众号、抖音，每天都要出新东西</h3>
+      <p class="case-detail-lead">日常内容的量比项目稿大得多，节奏也快。写稿和做视频这两块最重复，我把它们各拆成一条固定流程：模型出草稿，我定方向和口径，最后人工核对。结果是新闻稿单篇 <strong>48 小时 → 12 小时</strong>，视频单条 <strong>3 小时 → 1.5 小时</strong>。公众号图文按活动节点单独做。</p>
+
+      <div class="case-stats">
+        <span><b>48h → 12h</b>单篇新闻稿</span>
+        <span><b>3h → 1.5h</b>单条视频</span>
+        <span><b>1 天内</b>热点稿从选题到发布</span>
+      </div>
+
+      <section class="case-node focus-panel is-live" aria-labelledby="daily-copy">
+        <header class="case-node-head">
+          <span class="focus-kicker">01 / 官网新闻</span>
+          <div>
+            <h4 id="daily-copy">骨架交给模型，判断留给人</h4>
+            <p>日常新闻稿的时间大多花在信息核对和格式搬运上，真正写的部分不多。我先让模型从更新日志、策划案里抽出信息骨架——改动点、时间、数值、活动规则，保证不漏；再按过往新闻的语气和结构重写一遍。标题和导语我自己改，这两处决定有没有人点进来。</p>
+            <p>人名、时间、金额一律回原文逐条核对，不让模型代劳。发布环节借 AI 辅助直接编辑、存进官网，按历史新闻格式自动排版，省掉反复调格式。</p>
+            <p>热点跟进也走这条线：窗口常常只有一两天，素材让 AI 先出，从看到热点到发出稿子能压到 <strong>1 天</strong> 内，不用等排期排到热度过去。</p>
+          </div>
+        </header>
+        <div class="case-stats">
+          <span><b>12h</b>单篇成稿（原 48h）</span>
+          <span><b>50+ 篇</b>热点稿</span>
+          <span><b>100 万+</b>热点内容曝光</span>
+        </div>
       </section>
 
-      <section class="resume-sec">
-        <header class="resume-sec-head"><h3>公众号图文</h3><em>WECHAT</em></header>
-        <p class="case-detail-text">公众号文章撰稿、配图与平面设计。</p>
+      <section class="case-node focus-panel is-version" aria-labelledby="daily-video">
+        <header class="case-node-head">
+          <span class="focus-kicker">02 / 抖音官号视频</span>
+          <div>
+            <h4 id="daily-video">先定帧，再做图生视频</h4>
+            <p>官号视频要日更，画面里出现的活动、时间、奖励都不能错。直接文生视频是抽卡，十条里能用一两条；我把顺序反过来——先让模型出大纲和分镜，我审完改定关键帧，再拿定稿的图去做图生视频。画面先定住，动起来才不会跑偏。</p>
+            <p>风格按业务线分开：端游赛事走 PVP，硬光、高对比、快剪，封面要有冲突感；手游日常走情绪，柔光、低饱和、慢镜头，封面看氛围不看信息量。两套逻辑分别写进提示词模板，换项目不用从头摸索。</p>
+          </div>
+        </header>
+        <div class="case-stats">
+          <span><b>95%</b>成片合格率</span>
+          <span><b>1.5h</b>单条制作（原 3h）</span>
+          <span><b>2</b>套风格模板</span>
+        </div>
       </section>
 
-      <section class="resume-sec">
-        <header class="resume-sec-head"><h3>抖音官号视频</h3><em>DOUYIN</em></header>
-        <p class="case-detail-text">日常官号视频发布。先定关键帧、再做图生视频，端游赛事和手游日常各一套风格模板，单条制作 3 小时压到 1.5 小时。</p>
-      </section>
+      <h4 class="case-subhead">公众号图文</h4>
+      <p class="case-detail-text">按活动节点出选题，撰稿、配图和平面设计都自己跟进。</p>
+
+      <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
     `,
   },
   creatorWork: {
@@ -912,22 +944,6 @@ const DATA = {
         </a>
       </div>
 
-      <section class="case-node focus-panel is-version" aria-labelledby="video-imagefirst">
-        <header class="case-node-head">
-          <span class="focus-kicker">视频 / IMAGE FIRST</span>
-          <div>
-            <h4 id="video-imagefirst">先定帧，再做图生视频</h4>
-            <p>赛程视频要按轮次讲规则，画面里的对阵和日期都不能错。直接文生视频是抽卡，十条里能用一两条；我把顺序反过来——先让模型出大纲和分镜，我审完改定关键帧，再拿定稿的图去做图生视频。画面先定住，动起来才不会跑偏。</p>
-            <p>风格按业务线分开：端游赛事走 PVP，硬光、高对比、快剪，封面要有冲突感；手游日常走情绪，柔光、低饱和、慢镜头，封面看氛围不看信息量。两套逻辑分别写进提示词模板，换项目不用从头摸索。</p>
-          </div>
-        </header>
-        <div class="case-stats">
-          <span><b>95%</b>成片合格率</span>
-          <span><b>1.5h</b>单条制作（原 3h）</span>
-          <span><b>2</b>套风格模板</span>
-        </div>
-      </section>
-
       <h4 class="case-subhead">赛事产出与结果</h4>
       <div class="case-stats">
         <span><b>3</b>支赛程视频</span>
@@ -995,27 +1011,12 @@ const DATA = {
         </div>
       </section>
 
-      <section class="case-node" aria-labelledby="copy-skeleton">
-        <header class="case-node-head">
-          <span class="case-node-date">写稿</span>
-          <div>
-            <h4 id="copy-skeleton">骨架交给模型，判断留给人</h4>
-            <p>稿子里真正费时间的不是写，是核对和搬格式。我先让模型从更新日志和策划案里抽出信息骨架——改动点、时间、数值、活动规则，保证不漏；再按过往新闻的语气重写一遍。标题和导语我自己改，这两处决定有没有人点进来。</p>
-            <p>人名、时间、金额一律回原文逐条核对，不让模型代劳。发布环节借 AI 辅助直接编辑、存进官网，按历史新闻格式自动排版。</p>
-          </div>
-        </header>
-        <div class="case-stats">
-          <span><b>12h</b>单篇成稿（原 48h）</span>
-          <span><b>1 天内</b>热点稿从选题到发布</span>
-        </div>
-      </section>
-
       <section class="case-node">
         <header class="case-node-head">
           <span class="case-node-date">开播前</span>
           <div>
             <h4>整理商品库存，跟进上架测试</h4>
-            <p>端手游累计整理 100+ 件商品，核对道具、价格、库存和限购。跟进 QA 先跑通一笔下单到道具到账的流程，再逐款核对上架结果。</p>
+            <p>端手游累计整理 <strong>100+</strong> 件商品，核对道具、价格、库存和限购。跟进 QA 先跑通一笔下单到道具到账的流程，再逐款核对上架结果。</p>
             <p>把每一步的交付物、通过标准、每日同步内容和卡点处理写进测试 SOP，下次开播前可以照着检查。</p>
           </div>
         </header>
@@ -1056,7 +1057,7 @@ const DATA = {
           <article class="case-card">
             <span class="case-tag">直播中</span>
             <h4 class="case-subhead" style="margin: 8px 0;">同步跟进直播现场</h4>
-            <p>开播后同步跟进现场进度。本次直播观看量 50 万+。</p>
+            <p>开播后同步跟进现场进度。本次直播观看量 <strong>50 万+</strong>。</p>
           </article>
           <article class="case-card">
             <span class="case-tag">直播后</span>
@@ -1138,7 +1139,7 @@ const DATA = {
           <span class="case-node-date">02</span>
           <div>
             <h4 id="star-audit">招募发出去以后，我还会看达人实际拍了什么</h4>
-            <p>往期活动里，我抽查了 151 条投稿，其中 2 条没有通过。除了核对视频和招募主题是否一致，我也会去看玩家在话题里聊什么。有些玩家反复问的问题，可以留给下一期做选题。</p>
+            <p>往期活动里，我抽查了 <strong>151</strong> 条投稿，其中 <strong>2</strong> 条没有通过。除了核对视频和招募主题是否一致，我也会去看玩家在话题里聊什么。有些玩家反复问的问题，可以留给下一期做选题。</p>
           </div>
         </header>
         <figure class="case-shot">
@@ -1359,7 +1360,7 @@ const DATA = {
           <div>
             <h4 id="redeem-skill">我做了一个 Skill，让 Agent 先复算一遍</h4>
             <p>月度结算时，我总要做三件事：读当期规则、复算结算表、找出对不上的地方。我把规则文件、复算脚本和报告格式做进了一个 Skill。它先列差异，再附上明细，方便我查回原表。</p>
-            <p>数据量大时，复算会慢，要等它跑完。遇到规则变动，我会先按新规则手动核对，必要时更新 Skill。它能先帮我过一遍表，最后怎么结算还是由人确认。单次复核从 5 小时降到 2 小时，问题能定位到具体档位和达人。</p>
+            <p>数据量大时，复算会慢，要等它跑完。遇到规则变动，我会先按新规则手动核对，必要时更新 Skill。它能先帮我过一遍表，最后怎么结算还是由人确认。单次复核从 <strong>5 小时</strong> 降到 <strong>2 小时</strong>，问题能定位到具体档位和达人。</p>
           </div>
         </header>
         <figure class="case-shot is-evidence">
@@ -1375,7 +1376,7 @@ const DATA = {
           <span class="focus-kicker">03 / 数据处理说明与 SOP</span>
           <div>
             <h4 id="redeem-delivery">同事接手时，先看哪张表、怎么往下查</h4>
-            <p>我交付了 8 张工作表和 1 份复核 SOP。做月度复盘先看批次汇总；哪批数字不对，就按码回到原始明细。说明里写清每张表是干什么的、先看哪张、遇到疑似异常怎么抽查。换一批数据，接手的人也有一套顺序可以照着做。</p>
+            <p>我交付了 <strong>8 张工作表</strong>和 <strong>1 份复核 SOP</strong>。做月度复盘先看批次汇总；哪批数字不对，就按码回到原始明细。说明里写清每张表是干什么的、先看哪张、遇到疑似异常怎么抽查。换一批数据，接手的人也有一套顺序可以照着做。</p>
           </div>
         </header>
         <figure class="case-shot is-scroll is-evidence">
