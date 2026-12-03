@@ -1399,7 +1399,7 @@ const DATA = {
             <p>我交付了 <strong>8 张工作表</strong>和 <strong>1 份复核 SOP</strong>。做月度复盘先看批次汇总；哪批数字不对，就按码回到原始明细。说明里写清每张表是干什么的、先看哪张、遇到疑似异常怎么抽查。换一批数据，接手的人也有一套顺序可以照着做。</p>
           </div>
         </header>
-        <figure class="case-shot is-scroll is-evidence">
+        <figure class="case-shot is-scroll">
           <div class="shot-box">
             <div class="shot-frame" tabindex="0" role="region" aria-label="数据处理说明与 SOP 长图，可上下滚动">
               <img src="assets/case/koc-sop-public.jpg" alt="我写的五页礼包码数据处理说明与复核 SOP，按原顺序拼接" width="880" height="3632" loading="lazy" decoding="async" />
@@ -1424,7 +1424,7 @@ const DATA = {
     html: `
       <p class="case-detail-kicker">赢商网 · 商业选址数据运营实习 · 2026 年</p>
       <h3 class="case-detail-title">抓回来的数据对不上内部库，先查错在哪一边</h3>
-      <p class="case-detail-lead">商业选址报告要交给品牌客户，数据一半靠公开渠道抓取，一半是公司自己的商场库。我做的是把两边对齐：逐条核查匹配、按比例抽检、人工复核，再把判定口径整理成后面的人能照着做的 SOP。</p>
+      <p class="case-detail-lead">选址报告是要交给品牌客户的，数据一半靠公开渠道抓回来，一半是公司自己的商场库。两边对不上，报告就出不去。我的活是把两边对齐：先逐条核，再抽检，最后把这套判断写成后面接手的人照着就能做的东西。</p>
       <div class="case-stats">
         <span><b>6.8w+</b>条原始数据</span>
         <span><b>4,200+</b>条重复剔除</span>
@@ -1436,12 +1436,12 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">01 / 逐条核查</span>
           <div>
-            <h4 id="clean-check">差异行挑出来，再判断是抓错了还是库里旧了</h4>
-            <p>匹配表一行一个门店：一边是内部库的项目编号、区划和楼层，一边是抓取来的商场名称与品牌，中间夹着差异列。同行不同名、区划码对不上、楼层缺失，都会掉成 <strong>#N/A</strong> 或 <strong>#VALUE!</strong>。我按项目编号和省市区分组，先把差异行挑出来，再人工判断问题出在哪一边。</p>
-            <p>核查不是抽查几行就算完。每批按 <strong>12%</strong> 抽取、不少于 <strong>200 条</strong>复核，抽检差错率压在 <strong>0.8%</strong> 以内；发现问题就回到全量按同一规则复查。实习期累计处理地理、人口、消费三类原始数据 <strong>6.8 万余条</strong>，去重 <strong>4,200 余条</strong>，补全可修复的缺失字段 <strong>1.1 万余处</strong>，剔除逻辑冲突和无效异常 <strong>2,200 余条</strong>。</p>
+            <h4 id="clean-check">名字写法不一致、区号错位，都会掉成 #N/A</h4>
+            <p>匹配表一行一个门店。一边是内部库的项目编号、区划和楼层，一边是抓回来的商场名和品牌，中间几列专门算差异。名字写法不一样、区号对不上、楼层空着，差异列就掉成 <strong>#N/A</strong> 或 <strong>#VALUE!</strong>。我先按项目编号和省市区分组，把差异行挑出来，再一行一行看：是抓错了，还是库里本来就是旧的。</p>
+            <p>挑完不算完。每批按 <strong>12%</strong> 抽检、不少于 <strong>200 条</strong>，差错率压在 <strong>0.8%</strong> 以内；同一类错误在一批里出现两次以上，就回到全量按同一规则再捋一遍，而不是逐条改到不出错为止。实习期经手地理、人口、消费三类原始数据 <strong>6.8 万余条</strong>，去重 <strong>4,200 余条</strong>，把能补的缺失字段补回 <strong>1.1 万余处</strong>，剔掉冲突和无效异常 <strong>2,200 余条</strong>。</p>
           </div>
         </header>
-        <figure class="case-shot is-evidence">
+        <figure class="case-shot">
           <a class="shot-frame" href="assets/case/winshang-check.jpg" data-shot>
             <img src="assets/previews/winshang-check.webp" data-original-src="assets/case/winshang-check.jpg" alt="爬虫抓取结果与公司内部商场库的逐行匹配核查表，差异列标出 #N/A 与 #VALUE!" width="1022" height="790" loading="lazy" decoding="async" />
           </a>
@@ -1453,12 +1453,12 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">02 / 交付口径</span>
           <div>
-            <h4 id="clean-sample">客户要的是能直接拿去做选址判断的表</h4>
-            <p>给品牌客户的测试样例按商圈和商场逐列给数：商圈类型、工作日与节假日客流、3 公里内工作人口和居住人口、地铁站数与停车位、各业态店铺数。字段怎么算、口径怎么定，都写在描述列里，比如客流按去重后的到访人数统计、停车场只算场内车位。</p>
-            <p>拿不到的数宁可标缺，也不补零——这类表后面要进客户自己的选址模型，一个假零会带偏整列判断。我参与这类表的核对和说明撰写，也把常被问到的口径问题整理成答复模板。</p>
+            <h4 id="clean-sample">客户拿到表就要做判断，所以每个字段都写清怎么算</h4>
+            <p>客户看这张表，是要决定这个商圈值不值得进、进哪个楼层。所以样例表按商场一列一列给数：商圈类型、工作日和节假日的客流、3 公里内上班和住在这儿的人口、地铁站和停车位、各业态开了多少家店。每个字段怎么算，都写在描述列里，客户问到不用再解释第二遍。</p>
+            <p>拿不到的数我宁愿空着，也不填 0。这张表后面要进客户自己的选址模型，一个假的 0 会把整列判断带偏。</p>
           </div>
         </header>
-        <figure class="case-shot is-evidence">
+        <figure class="case-shot">
           <a class="shot-frame" href="assets/case/winshang-sample.jpg" data-shot>
             <img src="assets/previews/winshang-sample.webp" data-original-src="assets/case/winshang-sample.jpg" alt="给品牌客户的数据测试样例：商圈类型、客流、人口、地铁与停车位、业态店铺数逐列给数" width="1180" height="451" loading="lazy" decoding="async" />
           </a>
@@ -1470,33 +1470,39 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">03 / 沉淀 SOP</span>
           <div>
-            <h4 id="clean-sop">同类问题反复出现，就把处置办法写成流程</h4>
-            <p>三类问题分开处置：重复按主键去重，疑似重复只标记、不自动合并；缺失值按 <strong>&lt;5%</strong>、<strong>5–30%</strong>、<strong>&gt;30%</strong> 三档分级，分别走补全、回溯、退回上游；异常值先用 IQR 和 Z 分数筛一遍，再回到业务规则判断，最后按保留、修正、剔除三分法处置，剔除项另存台账可追溯。</p>
-            <p>交付固定六件：数据集、字段说明书、清洗日志、质量报告、异常台账、脚本周。质量基线写死：保留率 <strong>≥95%</strong>、缺失率 <strong>≤3%</strong>、重复率 0、单位口径一致 <strong>100%</strong>、抽检差错率 <strong>≤0.8%</strong>、准时交付 <strong>100%</strong>。单批次平均处理时长从 <strong>7 小时</strong> 降到 <strong>4.9 小时</strong>，新人上手周期缩短约 <strong>30%</strong>。</p>
-            <p>我还把上游数据的三类常见上报缺陷反馈回去（区划码错位、单位混用、项目名与编号不一致），后续同类脏数据占比下降约 <strong>17%</strong>。</p>
+            <h4 id="clean-sop">同样的问题一个月遇上十几次，就写成流程</h4>
+            <p>重复的按主键去；写法不同、编码对不上的疑似重复只标记，交人工确认，不自动合并。缺失按比例分三档：不到 <strong>5%</strong> 补全并留痕，<strong>5% 到 30%</strong> 回溯原始来源，超过三成不进报告、退回上游重报。异常值先用 IQR 和 Z 分数筛一遍，再对着业务规则判断，最后按留、改、剔三分法处置，剔掉的另存台账，能查回原值。</p>
+            <p>交付固定六件：数据集、字段说明书、清洗日志、质量报告、异常台账、脚本周。验收基线也写死：保留率 <strong>≥95%</strong>、缺失率 <strong>≤3%</strong>、重复率 0、单位口径一致 <strong>100%</strong>、抽检差错率 <strong>≤0.8%</strong>、准时交付 <strong>100%</strong>。单批次处理从 <strong>7 小时</strong> 压到 <strong>4.9 小时</strong>，新人上手周期少了约 <strong>30%</strong>。</p>
+            <p>也把这些毛病的源头指回去：区号错位、单位混用、项目名和项目编号对不上。反馈之后，同类脏数据占比少了约 <strong>17%</strong>。</p>
           </div>
         </header>
-        <div class="case-stats">
-          <span><b>6</b>件交付物</span>
-          <span><b>≤0.8%</b>抽检差错率</span>
-          <span><b>−30%</b>新人上手周期</span>
-          <span><b>−17%</b>同类脏数据占比</span>
-        </div>
+        <figure class="case-shot is-scroll is-tall">
+          <div class="shot-box">
+            <div class="shot-frame" tabindex="0" role="region" aria-label="数据清洗作业规范节选长图，可上下滚动">
+              <img src="assets/previews/sop-excerpt.webp" data-original-src="assets/case/sop-excerpt.jpg" alt="数据清洗作业规范节选：质量验收基线、抽样复核规则、三类问题处置线、应用效果" width="1000" height="1329" loading="lazy" decoding="async" />
+            </div>
+            <span class="shot-hint">图内可上下滚动</span>
+          </div>
+          <figcaption>
+            <b>数据清洗作业规范（节选）</b><span>质量基线 · 抽样复核 · 处置规则 · 应用效果</span>
+            <a class="shot-open" href="assets/case/sop-excerpt.jpg" target="_blank" rel="noopener">查看整张长图 ↗</a>
+          </figcaption>
+        </figure>
       </section>
 
       <section class="case-node focus-panel is-live" aria-labelledby="clean-category">
         <header class="case-node-head">
           <span class="focus-kicker">04 / 品类研究</span>
           <div>
-            <h4 id="clean-category">报告框架统一了，谁的数都对得上</h4>
-            <p>品类研究不用各写各的。组里一起把框架定下来：场所端看商圈和客流，品类端看业态结构和开关店，品牌端看开店清单和档次分布，每个维度后面跟一条数据提取规则。接手新品类时，按这张表拆，数和结论才落在同一套口径上。</p>
+            <h4 id="clean-category">框架定下来，不同人写出来的报告才对得上</h4>
+            <p>品类研究我先把框架拉出来：场所端看商圈和客流，品类端看业态结构和开关店，品牌端看开店清单和档次分布，每个维度后面跟一条取数规则。后面接新品类，按这张表往下拆，谁写都能落在同一套口径上。</p>
           </div>
         </header>
         <figure class="case-shot is-evidence">
           <a class="shot-frame" href="assets/case/winshang-category.jpg" data-shot>
-            <img src="assets/previews/winshang-category.webp" data-original-src="assets/case/winshang-category.jpg" alt="组内品类研究经验梳理节选：场所端、品类端、品牌端的报告框架与数据提取规则" width="1148" height="1396" loading="lazy" decoding="async" />
+            <img src="assets/previews/winshang-category.webp" data-original-src="assets/case/winshang-category.jpg" alt="品类研究经验梳理节选：场所端、品类端、品牌端的报告框架与数据提取规则" width="1148" height="1396" loading="lazy" decoding="async" />
           </a>
-          <figcaption><b>品类研究经验梳理（节选）</b><span>点图放大 ↗</span></figcaption>
+          <figcaption><b>品类研究框架（节选）</b><span>点图放大 ↗</span></figcaption>
         </figure>
       </section>
 
