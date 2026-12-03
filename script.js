@@ -718,18 +718,21 @@ const DATA = {
           </div>
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
         </a>
-        <article class="project-card tone-ember">
+        <a class="project-card tone-ember" href="#caseDataClean" data-goto="caseDataClean">
           <div class="project-card-heading">
-            <span class="work-kicker">赢商网</span>
-            <h3>商业选址多源数据清洗</h3>
+            <div>
+              <span class="work-kicker">赢商网 · 商业选址数据</span>
+              <h3>爬虫匹配核查与数据清洗</h3>
+            </div>
           </div>
-          <p>地理、人口、消费三类数据的去重、缺失值分级、异常值校验，判定口径整理成 SOP 和模板。</p>
+          <p>逐条核查抓取数据与内部库是否对得上，按比例抽检再人工复核；去重、缺失值分级、异常值处置的口径写成 SOP。</p>
           <div class="case-stats">
-            <span><b>6.8w</b>条数据</span>
-            <span><b>95%</b>保留率</span>
+            <span><b>6.8w+</b>条原始数据</span>
+            <span><b>95%</b>有效保留率</span>
             <span><b>7h→4.9h</b>单批时长</span>
           </div>
-        </article>
+          <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
+        </a>
       </div>
     `,
   },
@@ -1415,6 +1418,93 @@ const DATA = {
       <a class="case-back" href="#dataWork" data-goto="dataWork">← 返回数据运营</a>
     `,
   },
+  caseDataClean: {
+    en: "LOCATION DATA",
+    title: "商业选址数据清洗",
+    html: `
+      <p class="case-detail-kicker">赢商网 · 商业选址数据运营实习 · 2026 年</p>
+      <h3 class="case-detail-title">抓回来的数据对不上内部库，先查错在哪一边</h3>
+      <p class="case-detail-lead">商业选址报告要交给品牌客户，数据一半靠公开渠道抓取，一半是公司自己的商场库。我做的是把两边对齐：逐条核查匹配、按比例抽检、人工复核，再把判定口径整理成后面的人能照着做的 SOP。</p>
+      <div class="case-stats">
+        <span><b>6.8w+</b>条原始数据</span>
+        <span><b>4,200+</b>条重复剔除</span>
+        <span><b>95%</b>有效保留率</span>
+        <span><b>7h→4.9h</b>单批处理时长</span>
+      </div>
+
+      <section class="case-node focus-panel is-version" aria-labelledby="clean-check">
+        <header class="case-node-head">
+          <span class="focus-kicker">01 / 逐条核查</span>
+          <div>
+            <h4 id="clean-check">差异行挑出来，再判断是抓错了还是库里旧了</h4>
+            <p>匹配表一行一个门店：一边是内部库的项目编号、区划和楼层，一边是抓取来的商场名称与品牌，中间夹着差异列。同行不同名、区划码对不上、楼层缺失，都会掉成 <strong>#N/A</strong> 或 <strong>#VALUE!</strong>。我按项目编号和省市区分组，先把差异行挑出来，再人工判断问题出在哪一边。</p>
+            <p>核查不是抽查几行就算完。每批按 <strong>12%</strong> 抽取、不少于 <strong>200 条</strong>复核，抽检差错率压在 <strong>0.8%</strong> 以内；发现问题就回到全量按同一规则复查。实习期累计处理地理、人口、消费三类原始数据 <strong>6.8 万余条</strong>，去重 <strong>4,200 余条</strong>，补全可修复的缺失字段 <strong>1.1 万余处</strong>，剔除逻辑冲突和无效异常 <strong>2,200 余条</strong>。</p>
+          </div>
+        </header>
+        <figure class="case-shot is-evidence">
+          <a class="shot-frame" href="assets/case/winshang-check.jpg" data-shot>
+            <img src="assets/previews/winshang-check.webp" data-original-src="assets/case/winshang-check.jpg" alt="爬虫抓取结果与公司内部商场库的逐行匹配核查表，差异列标出 #N/A 与 #VALUE!" width="1022" height="790" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>门店匹配核查表</b><span>品牌与门店名已隐去 · 点图放大 ↗</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="case-node focus-panel is-live" aria-labelledby="clean-sample">
+        <header class="case-node-head">
+          <span class="focus-kicker">02 / 交付口径</span>
+          <div>
+            <h4 id="clean-sample">客户要的是能直接拿去做选址判断的表</h4>
+            <p>给品牌客户的测试样例按商圈和商场逐列给数：商圈类型、工作日与节假日客流、3 公里内工作人口和居住人口、地铁站数与停车位、各业态店铺数。字段怎么算、口径怎么定，都写在描述列里，比如客流按去重后的到访人数统计、停车场只算场内车位。</p>
+            <p>拿不到的数宁可标缺，也不补零——这类表后面要进客户自己的选址模型，一个假零会带偏整列判断。我参与这类表的核对和说明撰写，也把常被问到的口径问题整理成答复模板。</p>
+          </div>
+        </header>
+        <figure class="case-shot is-evidence">
+          <a class="shot-frame" href="assets/case/winshang-sample.jpg" data-shot>
+            <img src="assets/previews/winshang-sample.webp" data-original-src="assets/case/winshang-sample.jpg" alt="给品牌客户的数据测试样例：商圈类型、客流、人口、地铁与停车位、业态店铺数逐列给数" width="1180" height="451" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>客户数据测试样例</b><span>商场与品牌清单已遮挡 · 点图放大 ↗</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="case-node focus-panel is-version" aria-labelledby="clean-sop">
+        <header class="case-node-head">
+          <span class="focus-kicker">03 / 沉淀 SOP</span>
+          <div>
+            <h4 id="clean-sop">同类问题反复出现，就把处置办法写成流程</h4>
+            <p>三类问题分开处置：重复按主键去重，疑似重复只标记、不自动合并；缺失值按 <strong>&lt;5%</strong>、<strong>5–30%</strong>、<strong>&gt;30%</strong> 三档分级，分别走补全、回溯、退回上游；异常值先用 IQR 和 Z 分数筛一遍，再回到业务规则判断，最后按保留、修正、剔除三分法处置，剔除项另存台账可追溯。</p>
+            <p>交付固定六件：数据集、字段说明书、清洗日志、质量报告、异常台账、脚本周。质量基线写死：保留率 <strong>≥95%</strong>、缺失率 <strong>≤3%</strong>、重复率 0、单位口径一致 <strong>100%</strong>、抽检差错率 <strong>≤0.8%</strong>、准时交付 <strong>100%</strong>。单批次平均处理时长从 <strong>7 小时</strong> 降到 <strong>4.9 小时</strong>，新人上手周期缩短约 <strong>30%</strong>。</p>
+            <p>我还把上游数据的三类常见上报缺陷反馈回去（区划码错位、单位混用、项目名与编号不一致），后续同类脏数据占比下降约 <strong>17%</strong>。</p>
+          </div>
+        </header>
+        <div class="case-stats">
+          <span><b>6</b>件交付物</span>
+          <span><b>≤0.8%</b>抽检差错率</span>
+          <span><b>−30%</b>新人上手周期</span>
+          <span><b>−17%</b>同类脏数据占比</span>
+        </div>
+      </section>
+
+      <section class="case-node focus-panel is-live" aria-labelledby="clean-category">
+        <header class="case-node-head">
+          <span class="focus-kicker">04 / 品类研究</span>
+          <div>
+            <h4 id="clean-category">报告框架统一了，谁的数都对得上</h4>
+            <p>品类研究不用各写各的。组里一起把框架定下来：场所端看商圈和客流，品类端看业态结构和开关店，品牌端看开店清单和档次分布，每个维度后面跟一条数据提取规则。接手新品类时，按这张表拆，数和结论才落在同一套口径上。</p>
+          </div>
+        </header>
+        <figure class="case-shot is-evidence">
+          <a class="shot-frame" href="assets/case/winshang-category.jpg" data-shot>
+            <img src="assets/previews/winshang-category.webp" data-original-src="assets/case/winshang-category.jpg" alt="组内品类研究经验梳理节选：场所端、品类端、品牌端的报告框架与数据提取规则" width="1148" height="1396" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>品类研究经验梳理（节选）</b><span>点图放大 ↗</span></figcaption>
+        </figure>
+      </section>
+
+      <p class="case-detail-text case-related"><a href="#caseCodeData" data-goto="caseCodeData">相关案例：礼包码对账与结算审核 →</a></p>
+
+      <a class="case-back" href="#dataWork" data-goto="dataWork">← 返回数据运营</a>
+    `,
+  },
   skill: {
     en: "SKILL TREE",
     title: "技能树",
@@ -1550,6 +1640,7 @@ const VIEW_PARENTS = {
   caseStarPlan: "creatorWork",
   casePersonalAccount: "creatorWork",
   caseCodeData: "dataWork",
+  caseDataClean: "dataWork",
 };
 const VIEW_PARENT_LABEL = {
   works: "返回作品",
@@ -1816,6 +1907,11 @@ const PET_LINES = {
   casePersonalAccount: [
     "这页是个人账号：脚本、截图、数据和兴趣都放一起。",
     "最上面的明日香照片可以点开放大。",
+  ],
+  caseDataClean: [
+    "六万八千条数据，一条条对下来，眼睛是真的酸。",
+    "抽检不是走过场，12% 抽下去，差错率得压在 0.8% 以内。",
+    "SOP 写清楚的好处：下次换人接手，不用从头讲一遍。",
   ],
   caseCodeData: [
     "先看数字，小图可以点开放大。",
