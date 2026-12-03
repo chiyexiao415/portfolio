@@ -1441,9 +1441,9 @@ const DATA = {
             <p>挑完不算完。每批按 <strong>12%</strong> 抽检、不少于 <strong>200 条</strong>，差错率压在 <strong>0.8%</strong> 以内；同一类错误在一批里出现两次以上，就回到全量按同一规则再捋一遍，而不是逐条改到不出错为止。实习期经手地理、人口、消费三类原始数据 <strong>6.8 万余条</strong>，去重 <strong>4,200 余条</strong>，把能补的缺失字段补回 <strong>1.1 万余处</strong>，剔掉冲突和无效异常 <strong>2,200 余条</strong>。</p>
           </div>
         </header>
-        <figure class="case-shot">
+        <figure class="case-shot" style="max-width: 720px;">
           <a class="shot-frame" href="assets/case/winshang-check.jpg" data-shot>
-            <img src="assets/previews/winshang-check.webp" data-original-src="assets/case/winshang-check.jpg" alt="爬虫抓取结果与公司内部商场库的逐行匹配核查表，差异列标出 #N/A 与 #VALUE!" width="1022" height="790" loading="lazy" decoding="async" />
+            <img src="assets/case/winshang-check.jpg" data-original-src="assets/case/winshang-check.jpg" alt="爬虫抓取结果与公司内部商场库的逐行匹配核查表，差异列标出 #N/A 与 #VALUE!" width="1022" height="790" loading="lazy" decoding="async" />
           </a>
           <figcaption><b>门店匹配核查表</b><span>品牌与门店名已隐去 · 点图放大 ↗</span></figcaption>
         </figure>
@@ -1458,9 +1458,9 @@ const DATA = {
             <p>拿不到的数我宁愿空着，也不填 0。这张表后面要进客户自己的选址模型，一个假的 0 会把整列判断带偏。</p>
           </div>
         </header>
-        <figure class="case-shot">
+        <figure class="case-shot" style="max-width: 720px;">
           <a class="shot-frame" href="assets/case/winshang-sample.jpg" data-shot>
-            <img src="assets/previews/winshang-sample.webp" data-original-src="assets/case/winshang-sample.jpg" alt="给品牌客户的数据测试样例：商圈类型、客流、人口、地铁与停车位、业态店铺数逐列给数" width="1180" height="451" loading="lazy" decoding="async" />
+            <img src="assets/case/winshang-sample.jpg" data-original-src="assets/case/winshang-sample.jpg" alt="给品牌客户的数据测试样例：商圈类型、客流、人口、地铁与停车位、业态店铺数逐列给数" width="1180" height="451" loading="lazy" decoding="async" />
           </a>
           <figcaption><b>客户数据测试样例</b><span>商场与品牌清单已遮挡 · 点图放大 ↗</span></figcaption>
         </figure>
@@ -1476,10 +1476,10 @@ const DATA = {
             <p>也把这些毛病的源头指回去：区号错位、单位混用、项目名和项目编号对不上。反馈之后，同类脏数据占比少了约 <strong>17%</strong>。</p>
           </div>
         </header>
-        <figure class="case-shot is-scroll is-tall">
+        <figure class="case-shot is-scroll" style="max-width: 800px;">
           <div class="shot-box">
             <div class="shot-frame" tabindex="0" role="region" aria-label="数据清洗作业规范节选长图，可上下滚动">
-              <img src="assets/previews/sop-excerpt.webp" data-original-src="assets/case/sop-excerpt.jpg" alt="数据清洗作业规范节选：质量验收基线、抽样复核规则、三类问题处置线、应用效果" width="1000" height="1329" loading="lazy" decoding="async" />
+              <img src="assets/case/sop-excerpt.jpg" data-original-src="assets/case/sop-excerpt.jpg" alt="数据清洗作业规范节选：质量验收基线、抽样复核规则、三类问题处置线、应用效果" width="1000" height="1329" loading="lazy" decoding="async" />
             </div>
             <span class="shot-hint">图内可上下滚动</span>
           </div>
@@ -1498,9 +1498,9 @@ const DATA = {
             <p>品类研究我先把框架拉出来：场所端看商圈和客流，品类端看业态结构和开关店，品牌端看开店清单和档次分布，每个维度后面跟一条取数规则。后面接新品类，按这张表往下拆，谁写都能落在同一套口径上。</p>
           </div>
         </header>
-        <figure class="case-shot is-evidence">
+        <figure class="case-shot" style="max-width: 560px;">
           <a class="shot-frame" href="assets/case/winshang-category.jpg" data-shot>
-            <img src="assets/previews/winshang-category.webp" data-original-src="assets/case/winshang-category.jpg" alt="品类研究经验梳理节选：场所端、品类端、品牌端的报告框架与数据提取规则" width="1148" height="1396" loading="lazy" decoding="async" />
+            <img src="assets/case/winshang-category.jpg" data-original-src="assets/case/winshang-category.jpg" alt="品类研究经验梳理节选：场所端、品类端、品牌端的报告框架与数据提取规则" width="1148" height="1396" loading="lazy" decoding="async" />
           </a>
           <figcaption><b>品类研究框架（节选）</b><span>点图放大 ↗</span></figcaption>
         </figure>
