@@ -469,7 +469,7 @@ const DATA = {
     en: "WORKS",
     title: "作品",
     html: `
-      <p class="works-intro">从官方内容、达人合作、个人创作到数据运营，按我做过的项目整理。</p>
+      <p class="works-intro">从官方内容、达人合作、个人创作、数据运营到独立开发，按我做过的项目整理。</p>
 
       <nav class="work-index tone-ember" aria-label="作品分类">
         <a class="work-entry" href="#officialContent" data-goto="officialContent">
@@ -509,6 +509,19 @@ const DATA = {
               <span><b>6.8w</b>条选址数据</span>
             </div>
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="work-entry" href="#personalWork" data-goto="personalWork">
+          <div class="work-entry-copy">
+            <span class="work-kicker">CASE 04 / INDEPENDENT BUILD</span>
+            <h3>独立开发 · 3D 游戏 Demo</h3>
+            <p>Godot 4 · 白模到可玩包 · AI 图生 3D 建模 · 三档画质</p>
+            <div class="work-entry-stats">
+              <span><b>1</b>个可玩包</span>
+              <span><b>1100+</b>场景资源</span>
+              <span><b>3</b>档画质</span>
+            </div>
+            <span class="work-action">1 个项目 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
       </nav>
@@ -1110,6 +1123,158 @@ const DATA = {
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
     `,
   },
+  personalWork: {
+    caseNumber: "04",
+    en: "INDEPENDENT BUILD",
+    title: "独立开发 · 3D 游戏 Demo",
+    html: `
+      <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
+      <p class="works-intro">下班后自己做的一个 3D 小 Demo：从白模、建模到能发给别人双击就玩的安装包，全流程一个人走完。</p>
+      <div class="project-grid">
+        <a class="project-card tone-rose" href="#caseRoseGarden" data-goto="caseRoseGarden">
+          <div class="project-card-heading has-preview">
+            <div>
+              <span class="work-kicker">个人项目 · Godot 4</span>
+              <h3>红桃皇后的玻璃玫瑰花园</h3>
+            </div>
+            <img class="project-preview" src="assets/case/rose-cover.jpg" alt="" width="1600" height="961" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+          <p>《爱丽丝》同人题材的第三人称探索 Demo。玻璃穹顶、玫瑰从地缝涌出来，能走、能对话、能坐下喝茶，有开场和结尾。</p>
+          <div class="case-stats">
+            <span><b>1100+</b>场景资源</span>
+            <span><b>20+</b>件 AI 图生 3D 资产</span>
+            <span><b>145MB</b>可玩包</span>
+          </div>
+          <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    `,
+  },
+  caseRoseGarden: {
+    en: "ROSE GARDEN",
+    title: "红桃皇后的玻璃玫瑰花园",
+    html: `
+      <p class="case-detail-kicker">个人项目 · Godot 4 / Blender / 图生 3D</p>
+      <h3 class="case-detail-title">一个人把《爱丽丝》里的玻璃花房做出来</h3>
+      <p class="case-detail-lead">题材来自红桃皇后那句「砍掉她的头」：把她的花园做成一座玻璃穹顶，玫瑰从地缝里涌出来。在网易做营销实习的时候，我每天写的是文案、对接达人和看数据，这些能证明我会做内容，但证明不了我懂一个东西是怎么被做出来的。所以想自己完整走一遍。限制也很明确——白天上班只能晚上做、不会建模、没有预算、引擎从零学。</p>
+
+      <section class="case-node" aria-labelledby="rose-cover-title">
+        <header class="case-node-head">
+          <span class="focus-kicker">00 / 成品</span>
+          <div>
+            <h4 id="rose-cover-title">先看现在能玩到什么</h4>
+            <p>花园里能自由走动、转视角，走近 NPC 会触发对话，茶区可以坐下看一圈玫瑰花海，走到边界会提示。开场是一张章节页，结尾有收束和重开。</p>
+          </div>
+        </header>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/rose-cover.jpg" data-shot>
+            <img src="assets/case/rose-cover.jpg" alt="游戏内茶区实机画面：玫瑰围成的茶桌、四把椅子、坐着的爱丽丝" width="1600" height="961" loading="eager" fetchpriority="high" decoding="async" />
+          </a>
+          <figcaption><b>茶区实机画面</b><span>游戏内直接截图，不是渲染图</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="case-node" aria-labelledby="rose-grey-title">
+        <header class="case-node-head">
+          <span class="case-node-date">01</span>
+          <div>
+            <h4 id="rose-grey-title">先搭白模，把比例定死</h4>
+            <p>第一版全是灰盒：一个穹顶、一圈柱子、四把椅子、一张桌子，全用方块和圆柱拼。这一步只解决三件事——从门口进来视线落在哪、花园直径多大走起来不空、茶区该占多少面积。比例定不下来，后面所有装饰都是白做。穹顶最后是 40 米直径、16.6 米高、34 根肋，因为对着行走速度调了三版才觉得走起来不空。</p>
+          </div>
+        </header>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/rose-broken.jpg" data-shot>
+            <img src="assets/case/rose-broken.jpg" alt="早期版本截图：树变成圆球拼贴、钟塔显示异常" width="1268" height="906" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>早期版本翻车现场</b><span>模型没打进包里，树退化成程序生成的球，钟也错了</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="case-node" aria-labelledby="rose-assets-title">
+        <header class="case-node-head">
+          <span class="case-node-date">02</span>
+          <div>
+            <h4 id="rose-assets-title">建模：AI 起量，人收尾</h4>
+            <p>流程是四条：先生成风格图定调 → 图生 3D 出粗模 → 在 Blender 里修拓扑、调贴图、改朝向 → 拖进 Godot 组装。玫瑰、茶椅、喷泉、真理时钟、蘑菇、茶杯茶碟、扑克牌头 NPC、爱丽丝本体，二十来件资产都是这条路出来的。单件最高到过 <strong>560 万顶点</strong>（喷泉）、<strong>194 万三角面</strong>（茶椅），所以后面必须减面、贴图降到 2K、法线压一遍。AI 给不了的是判断：玫瑰花瓣该多厚、椅子腿该多细、茶杯离桌沿多远才不像悬空。</p>
+          </div>
+        </header>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/rose-assets.jpg" data-shot>
+            <img src="assets/case/rose-assets.jpg" alt="四格拼图：Tripo 里的茶椅与资产记录墙、混元里的喷泉与钟和蘑菇、单朵玫瑰模型、扑克牌头 NPC 三视图" width="1600" height="1000" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>建模记录与成品对照</b><span>上：茶椅、喷泉；下：玫瑰、扑克牌头 NPC</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="case-node" aria-labelledby="rose-param-title">
+        <header class="case-node-head">
+          <span class="case-node-date">03</span>
+          <div>
+            <h4 id="rose-param-title">把「感觉不对」拆成能改的参数</h4>
+            <p>这是我花时间最多、也最像产品工作的一段。我的习惯是把问题写成一条能执行的参数，而不是「这里再好看一点」。</p>
+          </div>
+        </header>
+        <div class="case-table-wrap">
+          <table class="case-table">
+            <thead><tr><th>我的原话</th><th>落到参数上</th></tr></thead>
+            <tbody>
+              <tr><td>光太紫了，像加了滤镜</td><td>平行光从 0.72 的紫调回 1.0 / 0.90 / 0.74，环境光强度降 0.15</td></tr>
+              <tr><td>椅子像个玩具，人嵌在里头</td><td>茶区整体缩放 1.18 → 0.70，座面高 0.47m，对齐爱丽丝 1.6m 身高</td></tr>
+              <tr><td>坐下以后镜头怼后脑勺</td><td>椅子移到独立碰撞层，相机弹簧臂只碰静态层</td></tr>
+              <tr><td>人插进桌沿，茶具悬空</td><td>椅子离桌心 1.09m → 1.30m，桌沿到椅面留 0.2m</td></tr>
+              <tr><td>中文全是方块</td><td>字体从系统字体换成打包进工程的霞鹜文楷</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="case-note">这张表看着琐碎，但它是我理解「改需求」的方式：把模糊的体感翻译成别人能复现的参数。</p>
+      </section>
+
+      <section class="case-node" aria-labelledby="rose-talk-title">
+        <header class="case-node-head">
+          <span class="case-node-date">04</span>
+          <div>
+            <h4 id="rose-talk-title">同一处对话，第二次进去会说别的</h4>
+            <p>第一次走近，她挡在路中间，说「你挡着我了！」，继续往前挤会被顶回来；第二次再过去，她让开半步，台词换成另一套，顺便提示往哪边走。技术上不复杂——一个状态标记加一张分支台词表，但玩家能感觉到这个世界记得自己做过什么。</p>
+          </div>
+        </header>
+      </section>
+
+      <section class="case-node" aria-labelledby="rose-open-title">
+        <header class="case-node-head">
+          <span class="case-node-date">05</span>
+          <div>
+            <h4 id="rose-open-title">开场和结尾单独做了，没套模板</h4>
+            <p>没要引擎默认的启动图，自己画了一张黑底金字的章节页：「本章地点 · 红桃皇后的玫瑰花房」，下面一条金色细线加英文副标题。结尾也不是直接关窗口：黑场、一句收束的话、延迟几秒才允许按 F 重开，避免一激动把结局按过去。</p>
+          </div>
+        </header>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/rose-splash.jpg" data-shot>
+            <img src="assets/case/rose-splash.jpg" alt="游戏启动章节页：黑底金字，写着本章地点 红桃皇后的玫瑰花房" width="1400" height="788" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>入场章节页</b><span>自己画的，配了中文章节行</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="case-node" aria-labelledby="rose-result-title">
+        <header class="case-node-head">
+          <span class="case-node-date">06</span>
+          <div>
+            <h4 id="rose-result-title">结果：别人拿到能直接玩</h4>
+            <p>Windows 145MB、Mac 165MB 两个包，双击就能进。场景资源 1100+ 个，主脚本五千多行，全部自己写。朋友反馈电脑带不动之后，加了 <strong>F1 三档画质</strong>：低档关阴影、关 SSAO、关辉光、渲染 70%，中档保留阴影和 2x 抗锯齿，高档保持原样，选择会记住。打包体积也从最初 689MB 压到 145MB。</p>
+          </div>
+        </header>
+        <div class="case-stats">
+          <span><b>145MB</b>Windows 可玩包</span>
+          <span><b>3</b>档画质可切</span>
+          <span><b>689MB → 145MB</b>打包体积</span>
+        </div>
+      </section>
+
+      <p class="case-detail-text case-related">还没做完的：手机端适配、存档、第二条支线。等这版作品集收尾之后再补。</p>
+
+      <a class="case-back" href="#personalWork" data-goto="personalWork">← 返回独立开发</a>
+    `,
+  },
   caseStarPlan: {
     en: "STAR PLAN",
     title: "星推计划 · 达人激励与招募",
@@ -1640,6 +1805,8 @@ const VIEW_PARENTS = {
   officialContent: "works",
   creatorWork: "works",
   dataWork: "works",
+  personalWork: "works",
+  caseRoseGarden: "personalWork",
   officialDaily: "officialContent",
   caseContent: "officialContent",
   caseDouble11: "officialContent",
@@ -1653,6 +1820,7 @@ const VIEW_PARENT_LABEL = {
   officialContent: "返回官方内容",
   creatorWork: "返回达人合作",
   dataWork: "返回数据运营",
+  personalWork: "返回独立开发",
 };
 let active = 0;
 let renderedView;
@@ -1894,6 +2062,15 @@ const PET_LINES = {
   ],
   dataWork: [
     "礼包码那页有我写的复核说明和做出来的 Agent Skill。",
+  ],
+  personalWork: [
+    "这页只有一个项目，是我下班后自己做的。",
+    "从白模做到能双击玩的包，一个人走完。",
+  ],
+  caseRoseGarden: [
+    "这页图比较多，都是实机截图和建模界面。",
+    "建模的样子和最后跑起来的样子可以对照看。",
+    "那张坏掉的树是早期导包出的事故，我没删。",
   ],
   caseContent: [
     "这里有两条线：万国霸业资料片宣发、潜龙争霸赛。",

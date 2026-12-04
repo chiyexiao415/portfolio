@@ -13,11 +13,13 @@
   --section-ember: #ffc29d;
   --section-violet: #d6b9eb;
   --section-blue: #a8d8ec;
+  --section-rose: #f0b6c4;
 }
 
 .tone-ember { --section-accent: var(--section-ember); }
 .tone-violet { --section-accent: var(--section-violet); }
 .tone-blue { --section-accent: var(--section-blue); }
+.tone-rose { --section-accent: var(--section-rose); }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -166,6 +168,7 @@ html[data-theme="light"] {
   --section-ember: #9b4125;
   --section-violet: #644578;
   --section-blue: #255f77;
+  --section-rose: #8c3a52;
 }
 html[data-theme="light"] body::before {
   background:
