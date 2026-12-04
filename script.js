@@ -1151,8 +1151,17 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">01</span>
           <div>
-            <h4 id="rose-grey-title">先搭白模，把比例定死</h4>
-            <p>最开始就是这样三张灰图，没有玫瑰、没有材质，只有几何体。左：俯视整座穹顶，中间喷泉、一圈环形高台、外圈一道道花池，用来量花园直径和柱子数量。中：站在地面往里看，测门的开口高度、柱子间距，确认视线不会被挡。右：塞进一片彩色球体当花海，只用来数密度——走一圈，看会不会空。</p>
+            <h4 id="rose-grey-title">先写大纲，再搭白模</h4>
+            <p>第一件事不是开引擎，是写文档：想做什么、故事分几幕、花园分几个区、每样东西多大、四周怎么排。三页纸写完，才敢动建模——穹顶直径、茶桌高度、椅子离桌心多远，都是先在这里定下来的数，后面改的是数值，不是方向。</p>
+            <div class="case-media is-narrow">
+              <figure class="case-shot">
+                <a class="shot-frame" href="assets/case/rose-outline.jpg" data-shot>
+                  <img src="assets/case/rose-outline.jpg" alt="初版策划大纲三页：想做什么、故事大纲、场景分区、玩法落地、时间安排" width="1500" height="685" loading="lazy" decoding="async" />
+                </a>
+                <figcaption><b>初版策划大纲（三页）</b><span>故事 → 场景分区与尺寸 → 玩法落地 → 四周排期</span></figcaption>
+              </figure>
+            </div>
+            <p>然后才是这三张灰图，没有玫瑰、没有材质，只有几何体。左：俯视整座穹顶，中间喷泉、一圈环形高台、外圈一道道花池，用来量花园直径和柱子数量。中：站在地面往里看，测门的开口高度、柱子间距，确认视线不会被挡。右：塞进一片彩色球体当花海，只用来数密度——走一圈，看会不会空。</p>
             <p>这一步只解决三件事：从门口进来视线落在哪、花园多大走起来不空、茶区该占多少面积。穹顶最后定在 40 米直径、16.6 米高、34 根肋，对着行走速度改了三版。比例定不下来，后面所有装饰都是白做。</p>
           </div>
         </header>
