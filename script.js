@@ -1184,6 +1184,14 @@ const DATA = {
         <figcaption><b>再往后一点，翻车现场</b><span>导出时模型没打进包里，树退化成程序生成的球，钟也错了</span></figcaption>
       </figure>
         </div>
+        <div class="case-media is-mini">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-sit.jpg" data-shot>
+              <img src="assets/case/rose-sit.jpg" alt="爱丽丝坐姿四个错误版本：站在椅子上、屁股悬空、穿进椅背、卡在椅背前" width="760" height="1013" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>坐下这件事改了四版</b><span>先是站到椅子上，再是屁股悬空，然后整个人嵌进椅背，最后卡在桌沿和椅背之间</span></figcaption>
+          </figure>
+        </div>
       </section>
       <section class="case-node" aria-labelledby="rose-assets-title">
         <header class="case-node-head">
@@ -1252,21 +1260,19 @@ const DATA = {
             <p class="case-note">顺带一个彩蛋：中间那座真理时钟出自很喜欢的一部小说，那句台词是照着原句改的——「真理时钟尊重一切真理，你只能选择成为真理，或击溃真理」。</p>
           </div>
         </header>
-        <div class="case-media is-small">
-<figure class="case-shot">
-        <a class="shot-frame" href="assets/case/rose-talk-diff.jpg" data-shot>
-          <img src="assets/case/rose-talk-diff.jpg" alt="牌园丁红桃三对话前后对比：交互完成前首句与完成后的首句不同" width="1505" height="1280" loading="lazy" decoding="async" />
-        </a>
-        <figcaption><b>同一个 NPC 的两次首句</b><span>上：交互完成前；下：对话任务推进之后</span></figcaption>
-      </figure>
-        </div>
-        <div class="case-media is-small">
-<figure class="case-shot">
-          <a class="shot-frame" href="assets/case/rose-talk-ui.jpg" data-shot>
-            <img src="assets/case/rose-talk-ui.jpg" alt="对话框样式：左侧名字签、一行台词、底部选择与离开提示" width="1277" height="718" loading="lazy" decoding="async" />
-          </a>
-          <figcaption><b>对话框长什么样</b><span>名字签 + 一句台词，按 1/2/3 选回答，F 离开</span></figcaption>
-        </figure>
+        <div class="case-media is-pair" style="align-items: start;">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-talk-diff.jpg" data-shot>
+              <img src="assets/case/rose-talk-diff.jpg" alt="牌园丁红桃三对话前后对比：交互完成前首句与完成后的首句不同" width="1505" height="1280" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>同一个 NPC 的两次首句</b><span>上：交互完成前；下：任务推进之后</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-talk-ui.jpg" data-shot>
+              <img src="assets/case/rose-talk-ui.jpg" alt="对话框样式：左侧名字签、一行台词、底部选择与离开提示" width="1277" height="718" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>对话框长什么样</b><span>名字签 + 一句台词，按 1/2/3 选回答，F 离开</span></figcaption>
+          </figure>
         </div>
       </section>
 
