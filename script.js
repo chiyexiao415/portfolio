@@ -511,7 +511,7 @@ const DATA = {
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a class="work-entry" href="#personalWork" data-goto="personalWork">
+        <a class="work-entry" href="#caseRoseGarden" data-goto="caseRoseGarden">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 04 / INDEPENDENT BUILD</span>
             <h3>独立开发 · 3D 游戏 Demo</h3>
@@ -521,7 +521,7 @@ const DATA = {
               <span><b>1100+</b>场景资源</span>
               <span><b>3</b>档画质</span>
             </div>
-            <span class="work-action">1 个项目 · 查看 <span aria-hidden="true">↗</span></span>
+            <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
       </nav>
@@ -1123,33 +1123,6 @@ const DATA = {
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
     `,
   },
-  personalWork: {
-    caseNumber: "04",
-    en: "INDEPENDENT BUILD",
-    title: "独立开发 · 3D 游戏 Demo",
-    html: `
-      <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
-      <p class="works-intro">下班后自己做的一个 3D 小 Demo：从白模、建模到能发给别人双击就玩的安装包，全流程一个人走完。</p>
-      <div class="project-grid">
-        <a class="project-card tone-rose" href="#caseRoseGarden" data-goto="caseRoseGarden">
-          <div class="project-card-heading has-preview">
-            <div>
-              <span class="work-kicker">个人项目 · Godot 4</span>
-              <h3>红桃皇后的玻璃玫瑰花园</h3>
-            </div>
-            <img class="project-preview" src="assets/case/rose-cover.jpg" alt="" width="1600" height="961" loading="eager" fetchpriority="high" decoding="async" />
-          </div>
-          <p>《爱丽丝》同人题材的第三人称探索 Demo。玻璃穹顶、玫瑰从地缝涌出来，能走、能对话、能坐下喝茶，有开场和结尾。</p>
-          <div class="case-stats">
-            <span><b>1100+</b>场景资源</span>
-            <span><b>20+</b>件 AI 图生 3D 资产</span>
-            <span><b>145MB</b>可玩包</span>
-          </div>
-          <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
-        </a>
-      </div>
-    `,
-  },
   caseRoseGarden: {
     en: "ROSE GARDEN",
     title: "红桃皇后的玻璃玫瑰花园",
@@ -1272,7 +1245,7 @@ const DATA = {
 
       <p class="case-detail-text case-related">还没做完的：手机端适配、存档、第二条支线。等这版作品集收尾之后再补。</p>
 
-      <a class="case-back" href="#personalWork" data-goto="personalWork">← 返回独立开发</a>
+      <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
     `,
   },
   caseStarPlan: {
@@ -1805,8 +1778,7 @@ const VIEW_PARENTS = {
   officialContent: "works",
   creatorWork: "works",
   dataWork: "works",
-  personalWork: "works",
-  caseRoseGarden: "personalWork",
+  caseRoseGarden: "works",
   officialDaily: "officialContent",
   caseContent: "officialContent",
   caseDouble11: "officialContent",
@@ -1820,7 +1792,7 @@ const VIEW_PARENT_LABEL = {
   officialContent: "返回官方内容",
   creatorWork: "返回达人合作",
   dataWork: "返回数据运营",
-  personalWork: "返回独立开发",
+
 };
 let active = 0;
 let renderedView;
@@ -2062,10 +2034,6 @@ const PET_LINES = {
   ],
   dataWork: [
     "礼包码那页有我写的复核说明和做出来的 Agent Skill。",
-  ],
-  personalWork: [
-    "这页只有一个项目，是我下班后自己做的。",
-    "从白模做到能双击玩的包，一个人走完。",
   ],
   caseRoseGarden: [
     "这页图比较多，都是实机截图和建模界面。",
