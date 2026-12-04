@@ -117,6 +117,14 @@ gh api repos/chiyexiao415/portfolio/pages/builds/latest --jq .status  # building
 - 图片素材：`koc-cover`（长图封面，裁掉了二维码段）、`koc-copy`（招募文案）、`koc-raw`（原始明细，账号列已打码）
 - 缓存版本号改为 `?v=20261126b`
 
+## 11.1 新增（2026-12-04）
+
+- 作品索引加第 4 个入口 `#personalWork`（CASE 04 / INDEPENDENT BUILD，独立开发），配色新增 `.tone-rose`（`--section-rose` 深 `#f0b6c4` / 浅 `#8c3a52`）
+- 新增案例页 `#caseRoseGarden`：《红桃皇后的玻璃玫瑰花园》个人 Godot 4 Demo，按 STAR 写，节点 00–06：成品图、白模阶段、AI 建模、参数拆解表、二次对话、开场结尾、结果
+- 图片：`assets/case/rose-cover.jpg`（茶区实机）、`rose-broken.jpg`（早期导包事故）、`rose-assets.jpg`（Tripo/混元 界面 + 玫瑰 + 扑克牌头 NPC 四格拼图）、`rose-splash.jpg`（章节页启动图）。都是直接引原图、没做 webp 预览，所以 `src` 就是 jpg 本身
+- 父级关系：`personalWork → works`，`caseRoseGarden → personalWork`；`VIEW_PARENT_LABEL` 加了 `personalWork: 返回独立开发`；`PET_LINES` 加了两条
+- 缓存版本号改为 `?v=rose-garden01`
+
 ## 12. 较早改动（2026-11-25）
 
 - 作品页改成按能力分组，卡片封面 + 能力说明
