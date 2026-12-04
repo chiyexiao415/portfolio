@@ -1176,20 +1176,12 @@ const DATA = {
             <figcaption><b>③ 花海雏形</b><span>只用来数密度</span></figcaption>
           </figure>
         </div>
-        <div class="case-media is-small">
-<figure class="case-shot">
-        <a class="shot-frame" href="assets/case/rose-broken.jpg" data-shot>
-          <img src="assets/case/rose-broken.jpg" alt="早期版本截图：树变成圆球拼贴、钟塔显示异常" width="1268" height="906" loading="lazy" decoding="async" />
-        </a>
-        <figcaption><b>再往后一点，翻车现场</b><span>导出时模型没打进包里，树退化成程序生成的球，钟也错了</span></figcaption>
-      </figure>
-        </div>
-        <div class="case-media is-mini">
+                <div class="case-media is-narrow">
           <figure class="case-shot">
-            <a class="shot-frame" href="assets/case/rose-sit.jpg" data-shot>
-              <img src="assets/case/rose-sit.jpg" alt="爱丽丝坐姿四个错误版本：站在椅子上、屁股悬空、穿进椅背、卡在椅背前" width="760" height="1013" loading="lazy" decoding="async" />
+            <a class="shot-frame" href="assets/case/rose-fails.jpg" data-shot>
+              <img src="assets/case/rose-fails.jpg" alt="左：树和钟的导出翻车；右：爱丽丝坐姿四个错误版本" width="1136" height="520" loading="lazy" decoding="async" />
             </a>
-            <figcaption><b>坐下这件事改了四版</b><span>先是站到椅子上，再是屁股悬空，然后整个人嵌进椅背，最后卡在桌沿和椅背之间</span></figcaption>
+            <figcaption><b>左：模型没进包，树成了球；右：坐下改了四版</b><span>站到椅子上、屁股悬空、嵌进椅背、卡在桌沿和椅背之间</span></figcaption>
           </figure>
         </div>
       </section>
