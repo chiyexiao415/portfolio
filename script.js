@@ -2322,4 +2322,12 @@ if (hasInitialView) {
 }
 
 startBoot();
+/* 作品集里的实机视频：默认音量降到一半，别一进来就吵 */
+document.addEventListener("play", (e) => {
+  const v = e.target;
+  if (v && v.tagName === "VIDEO" && !v.dataset.volSet) {
+    v.volume = 0.45;
+    v.dataset.volSet = "1";
+  }
+}, true);
 
