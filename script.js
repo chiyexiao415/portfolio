@@ -1165,9 +1165,9 @@ const DATA = {
         </header>
         <figure class="case-shot">
           <a class="shot-frame" href="assets/case/rose-cover.jpg" data-shot>
-            <img src="assets/case/rose-cover.jpg" alt="游戏内茶区实机画面：玫瑰围成的茶桌、四把椅子、坐着的爱丽丝" width="1600" height="961" loading="eager" fetchpriority="high" decoding="async" />
+            <img src="assets/case/rose-cover.jpg" alt="游戏内实机画面：玫瑰主路、路灯、花海、远处喷泉与任务面板" width="1280" height="722" loading="eager" fetchpriority="high" decoding="async" />
           </a>
-          <figcaption><b>茶区实机画面</b><span>游戏内直接截图，不是渲染图</span></figcaption>
+          <figcaption><b>花园主路实机画面</b><span>游戏里直接截的，左上角是任务面板</span></figcaption>
         </figure>
       </section>
 
@@ -1191,10 +1191,26 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">02</span>
           <div>
-            <h4 id="rose-assets-title">建模：AI 起量，人收尾</h4>
-            <p>流程是四条：先生成风格图定调 → 图生 3D 出粗模 → 在 Blender 里修拓扑、调贴图、改朝向 → 拖进 Godot 组装。玫瑰、茶椅、喷泉、真理时钟、蘑菇、茶杯茶碟、扑克牌头 NPC、爱丽丝本体，二十来件资产都是这条路出来的。单件最高到过 <strong>560 万顶点</strong>（喷泉）、<strong>194 万三角面</strong>（茶椅），所以后面必须减面、贴图降到 2K、法线压一遍。AI 给不了的是判断：玫瑰花瓣该多厚、椅子腿该多细、茶杯离桌沿多远才不像悬空。</p>
+            <h4 id="rose-assets-title">从一张四视图到能走的人物</h4>
+            <p>我不太会画画，所以画面从头到尾是「先让 AI 出图，再把它变成模型」。拿爱丽丝举例：豆包生四视图（正面 / 45 度 / 侧面 / 背面），四张脸得对上同一个人才敢往下走；四视图丢进 Tripo 图生 3D 出粗模，白袍褶子、发丝那一层都是 AI 生出来的；再到 Blender 里绑骨、减面、把 A-pose 摆正、改好朝向；最后导进 Godot 当玩家角色。模型信息面板里，她一共 69 个对象、82 万顶点、27 万三角面——不减面跑不动。</p>
+            <p>光影和镜头是另一条线，基本靠跟 Claude、GPT 一句句对：紫光偏色、SSAO 太脏、雾太浓、相机弹簧臂穿墙，这些我自己说不出术语，就把截图丢过去问「这个感觉像什么参数」，再回 level.gd 里改数值试。整个 level.gd 五千多行，脚本报错也是这么一行行读出来的。</p>
           </div>
         </header>
+        <div class="case-media is-pair">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-fourview.jpg" data-shot>
+              <img src="assets/case/rose-fourview.jpg" alt="豆包生成的爱丽丝四视图：正面、四分之三侧、侧面、背面" width="1400" height="788" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>① 豆包生的四视图</b><span>先定长相和裙摆比例</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-blender.jpg" data-shot>
+              <img src="assets/case/rose-blender.jpg" alt="Blender 中的爱丽丝模型：骨架已绑定，模型信息显示 823035 顶点、274345 三角面" width="941" height="680" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>② 进 Blender 绑骨</b><span>82 万顶点，先减面再调姿势</span></figcaption>
+          </figure>
+        </div>
+        <p class="case-note">再往后就是 Tripo 出粗模 → 减面 → 贴图降到 2K → 拖进 Godot。玫瑰、茶椅、喷泉、真理时钟、蘑菇、茶杯茶碟、扑克牌头 NPC 二十来件资产全是这条路，单件最高到过 <strong>560 万顶点</strong>（喷泉）、<strong>194 万三角面</strong>（茶椅）。AI 给不了的是判断：玫瑰花瓣该多厚、椅子腿该多细、茶杯离桌沿多远才不像悬空。</p>
         <figure class="case-shot">
           <a class="shot-frame" href="assets/case/rose-assets.jpg" data-shot>
             <img src="assets/case/rose-assets.jpg" alt="四格拼图：Tripo 里的茶椅与资产记录墙、混元里的喷泉与钟和蘑菇、单朵玫瑰模型、扑克牌头 NPC 三视图" width="1600" height="1000" loading="lazy" decoding="async" />
