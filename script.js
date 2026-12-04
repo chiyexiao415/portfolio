@@ -1129,7 +1129,7 @@ const DATA = {
     html: `
       <p class="case-detail-kicker">个人项目 · Godot 4 / Blender / 图生 3D</p>
       <h3 class="case-detail-title">一个人把《爱丽丝》里的玻璃花房做出来</h3>
-      <p class="case-detail-lead">题材来自红桃皇后那句「砍掉她的头」。原著里花园是罚人的地方，玫瑰刷不红就要挨刀。我想把这儿做成一座玻璃穹顶罩住的花园，玫瑰从地缝里往外涌。我自己打了很多年游戏，玩着玩着就想知道这种能走进去的场景到底是怎么做出来的，干脆自己试一次。建模没碰过，引擎也没碰过，素材靠免费额度，时间靠晚上挤。</p>
+      <p class="case-detail-lead">题材来自红桃皇后那句「砍掉她的头」。原著里花园是罚人的地方，玫瑰刷不红就要挨刀。我想把这儿做成一座玻璃穹顶罩住的花园，玫瑰从地缝里往外涌。我自己打了很多年游戏，玩着玩着就想知道这种能走进去的场景到底是怎么做出来的，干脆自己试一次。</p>
 
       <section class="case-node" aria-labelledby="rose-cover-title">
         <header class="case-node-head">
