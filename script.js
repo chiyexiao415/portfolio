@@ -1131,12 +1131,29 @@ const DATA = {
       <h3 class="case-detail-title">一个人把《爱丽丝》里的玻璃花房做出来</h3>
       <p class="case-detail-lead">题材来自红桃皇后那句「砍掉她的头」：把她的花园做成一座玻璃穹顶，玫瑰从地缝里涌出来。我自己打了很多年游戏，玩着玩着就想知道一个能走进去的场景到底是怎么被做出来的，索性自己试一次。问题也挺实在：建模没碰过，引擎得从零学，素材全靠免费额度，时间是挤晚上挤出来的。</p>
 
-      <section class="case-node" aria-labelledby="rose-plan-title">
+      <section class="case-node" aria-labelledby="rose-cover-title">
         <header class="case-node-head">
-          <span class="focus-kicker">起点 / 最初的架构</span>
+          <span class="focus-kicker">00 / 成品</span>
           <div>
-            <h4 id="rose-plan-title">先把空间定下来，再谈好不好看</h4>
-            <p>这三张是最早的白模，那时还没有玫瑰、没有材质，只有几何体。第一张俯视整座穹顶：中间喷泉、一圈环形高台、外圈一道道花池，用来确认尺度够不够撑起「花园」。第二张是站在地面往里看的视角，测门的开口高度和柱子间距，看视线会不会被挡。第三张加进了花海的雏形——一片彩色球体，只用来数密度，判断走起来会不会空。</p>
+            <h4 id="rose-cover-title">先看现在能玩到什么</h4>
+            <p>花园里能自由走动、转视角，走近 NPC 会触发对话，茶区可以坐下看一圈玫瑰花海，走到边界会提示。开场是一张章节页，结尾有收束和重开。下面这一路，是从中间那三个灰盒子开始的。</p>
+          </div>
+        </header>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/rose-cover.jpg" data-shot>
+            <img src="assets/case/rose-cover.jpg" alt="游戏内实机画面：玫瑰主路、路灯、花海、远处喷泉与任务面板" width="1280" height="722" loading="eager" fetchpriority="high" decoding="async" />
+          </a>
+          <figcaption><b>花园主路实机画面</b><span>游戏里直接截的，左上角是任务面板</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="case-node" aria-labelledby="rose-grey-title">
+        <header class="case-node-head">
+          <span class="case-node-date">01</span>
+          <div>
+            <h4 id="rose-grey-title">先搭白模，把比例定死</h4>
+            <p>最开始就是这样三张灰图，没有玫瑰、没有材质，只有几何体。第一张俯视整座穹顶：中间喷泉、一圈环形高台、外圈一道道花池，用来量花园直径和柱子数量。第二张站在地面往里看，测门的开口高度、柱子间距，确认视线不会被挡。第三张加进一片彩色球体当花海，只用来数密度——走一圈，看会不会空。</p>
+            <p>这一步只解决三件事：从门口进来视线落在哪、花园多大走起来不空、茶区该占多少面积。穹顶最后定在 40 米直径、16.6 米高、34 根肋，对着行走速度改了三版。比例定不下来，后面所有装饰都是白做。</p>
           </div>
         </header>
         <div class="case-media is-narrow">
@@ -1153,40 +1170,13 @@ const DATA = {
             </figcaption>
           </figure>
         </div>
-      </section>
-
-      <section class="case-node" aria-labelledby="rose-cover-title">
-        <header class="case-node-head">
-          <span class="focus-kicker">00 / 成品</span>
-          <div>
-            <h4 id="rose-cover-title">先看现在能玩到什么</h4>
-            <p>花园里能自由走动、转视角，走近 NPC 会触发对话，茶区可以坐下看一圈玫瑰花海，走到边界会提示。开场是一张章节页，结尾有收束和重开。</p>
-          </div>
-        </header>
-        <figure class="case-shot">
-          <a class="shot-frame" href="assets/case/rose-cover.jpg" data-shot>
-            <img src="assets/case/rose-cover.jpg" alt="游戏内实机画面：玫瑰主路、路灯、花海、远处喷泉与任务面板" width="1280" height="722" loading="eager" fetchpriority="high" decoding="async" />
-          </a>
-          <figcaption><b>花园主路实机画面</b><span>游戏里直接截的，左上角是任务面板</span></figcaption>
-        </figure>
-      </section>
-
-      <section class="case-node" aria-labelledby="rose-grey-title">
-        <header class="case-node-head">
-          <span class="case-node-date">01</span>
-          <div>
-            <h4 id="rose-grey-title">先搭白模，把比例定死</h4>
-            <p>第一版全是灰盒：一个穹顶、一圈柱子、四把椅子、一张桌子，全用方块和圆柱拼。这一步只解决三件事——从门口进来视线落在哪、花园直径多大走起来不空、茶区该占多少面积。比例定不下来，后面所有装饰都是白做。穹顶最后是 40 米直径、16.6 米高、34 根肋，因为对着行走速度调了三版才觉得走起来不空。</p>
-          </div>
-        </header>
         <figure class="case-shot">
           <a class="shot-frame" href="assets/case/rose-broken.jpg" data-shot>
             <img src="assets/case/rose-broken.jpg" alt="早期版本截图：树变成圆球拼贴、钟塔显示异常" width="1268" height="906" loading="lazy" decoding="async" />
           </a>
-          <figcaption><b>早期版本翻车现场</b><span>模型没打进包里，树退化成程序生成的球，钟也错了</span></figcaption>
+          <figcaption><b>再往后一点，翻车现场</b><span>导出时模型没打进包里，树退化成程序生成的球，钟也错了</span></figcaption>
         </figure>
       </section>
-
       <section class="case-node" aria-labelledby="rose-assets-title">
         <header class="case-node-head">
           <span class="case-node-date">02</span>
