@@ -1311,12 +1311,12 @@ const DATA = {
               <source src="assets/case/rose-garden-walkthrough.mp4" type="video/mp4" />
               你的浏览器不支持视频播放，可<a href="assets/case/rose-garden-walkthrough.mp4">下载 mp4</a>。
             </video>
-            <figcaption><b>68 秒全流程</b><span>开局 F1 切低/中/高画质 → WASD 走动、Shift 快走 → 接任务、三段对话 → 任务完成提示 → 结尾页</span></figcaption>
+            <figcaption><b>68 秒全流程（带声音）</b><span>开局 F1 切低/中/高画质 → WASD 走动、Shift 快走 → 接任务、三段对话 → 任务完成提示 → 结尾页，BGM 是我自己配进游戏里的</span></figcaption>
           </figure>
         </div>
       </section>
 
-      <p class="case-detail-text case-related">说明一下体量：这是一个单人做的小 demo，能走、能聊、能坐下、有开场和结尾，就这样。深一点的系统（存档、第二条支线、手机端）没往里塞，我更想先把一个场景做完整。</p>
+      <p class="case-detail-text case-related">这个 demo 的量：一座 40 米直径的玻璃穹顶、二十来件自己做的资产、三个能聊的 NPC、一张能坐下的茶桌，加开场章节页和结尾页。大纲、白模、建模、脚本、BGM 全是我一个人弄的。</p>
 
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
     `,
