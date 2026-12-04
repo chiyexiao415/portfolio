@@ -1318,7 +1318,7 @@ const DATA = {
         </div>
       </section>
 
-      <p class="case-detail-text case-related">还没做完的：手机端适配、存档、第二条支线。等这版作品集收尾之后再补。</p>
+      <p class="case-detail-text case-related">说明一下体量：这是一个单人做的小 demo，能走、能聊、能坐下、有开场和结尾，就这样。深一点的系统（存档、第二条支线、手机端）没往里塞，我更想先把一个场景做完整。</p>
 
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
     `,
