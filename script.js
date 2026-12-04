@@ -1233,7 +1233,7 @@ const DATA = {
           <span class="case-node-date">04</span>
           <div>
             <h4 id="rose-param-title">把「感觉不对」拆成能改的参数</h4>
-            <p>这段花的时间最多，也最像我平时干的活。我的习惯是把「不对劲」写成一条能改的参数，而不是「这里再好看一点」。</p>
+            <p>调这个花园花的时间比建模还多。我干活有个习惯：觉得哪里不对，就去代码里找那个能改的数，而不是说一句「再好看点」。</p>
           </div>
         </header>
         <div class="case-table-wrap">
@@ -1248,7 +1248,7 @@ const DATA = {
             </tbody>
           </table>
         </div>
-        <p class="case-note">表格看着琐碎，但每次改都是这个流程：先说感觉，再找一个能填的数。</p>
+        <p class="case-note">上面每一条，最开始都只是一句吐槽，最后都变成了一个具体的数。</p>
       </section>
 
       <section class="case-node" aria-labelledby="rose-talk-title">
