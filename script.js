@@ -1129,7 +1129,7 @@ const DATA = {
     html: `
       <p class="case-detail-kicker">个人项目 · Godot 4 / Blender / 图生 3D</p>
       <h3 class="case-detail-title">一个人把《爱丽丝》里的玻璃花房做出来</h3>
-      <p class="case-detail-lead">题材来自红桃皇后那句「砍掉她的头」：把她的花园做成一座玻璃穹顶，玫瑰从地缝里涌出来。在网易做营销实习的时候，我每天写的是文案、对接达人和看数据，这些能证明我会做内容，但证明不了我懂一个东西是怎么被做出来的。所以想自己完整走一遍。限制也很明确——白天上班只能晚上做、不会建模、没有预算、引擎从零学。</p>
+      <p class="case-detail-lead">题材来自红桃皇后那句「砍掉她的头」：把她的花园做成一座玻璃穹顶，玫瑰从地缝里涌出来。我自己打了很多年游戏，玩着玩着就想知道一个能走进去的场景到底是怎么被做出来的，索性自己试一次。限制也很明确——白天上班只能晚上做、不会建模、没有预算、引擎从零学。</p>
 
       <section class="case-node" aria-labelledby="rose-plan-title">
         <header class="case-node-head">
