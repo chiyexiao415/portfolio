@@ -1246,10 +1246,24 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">04</span>
           <div>
-            <h4 id="rose-talk-title">同一处对话，第二次进去会说别的</h4>
-            <p>第一次走近，她挡在路中间，说「你挡着我了！」，继续往前挤会被顶回来；第二次再过去，她让开半步，台词换成另一套，顺便提示往哪边走。技术上不复杂——一个状态标记加一张分支台词表，但玩家能感觉到这个世界记得自己做过什么。</p>
+            <h4 id="rose-talk-title">同一个人，第二次找他说话不一样</h4>
+            <p>花园里的 NPC 不是站在那儿复读。第一次走近牌园丁·红桃三，他正刷着漆，开口就是「哎你别站那儿，我刚上的漆！我还差十七株就涂完了」，下面给三句回答选，任务面板从 0/3 走到 1/3。把这一圈聊完再回去，他的首句换成「你怎么又来了？她马上就来了，我不能再说了，我可不想像昨天那个人一样被拖走……」，选项也跟着换。技术上不复杂——一个状态标记加一张分支台词表，但差别玩家一眼能听出来。</p>
           </div>
         </header>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/rose-talk-diff.jpg" data-shot>
+            <img src="assets/case/rose-talk-diff.jpg" alt="牌园丁红桃三对话前后对比：交互完成前首句与完成后的首句不同" width="1505" height="1280" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>同一个 NPC 的两次首句</b><span>上：交互完成前；下：对话任务推进之后</span></figcaption>
+        </figure>
+        <div class="case-media is-narrow">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-talk-ui.jpg" data-shot>
+              <img src="assets/case/rose-talk-ui.jpg" alt="对话框样式：左侧名字签、一行台词、底部选择与离开提示" width="1277" height="718" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>对话框长什么样</b><span>名字签 + 一句台词，按 1/2/3 选回答，F 离开</span></figcaption>
+          </figure>
+        </div>
       </section>
 
       <section class="case-node" aria-labelledby="rose-open-title">
