@@ -1152,22 +1152,28 @@ const DATA = {
           <span class="case-node-date">01</span>
           <div>
             <h4 id="rose-grey-title">先搭白模，把比例定死</h4>
-            <p>最开始就是这样三张灰图，没有玫瑰、没有材质，只有几何体。第一张俯视整座穹顶：中间喷泉、一圈环形高台、外圈一道道花池，用来量花园直径和柱子数量。第二张站在地面往里看，测门的开口高度、柱子间距，确认视线不会被挡。第三张加进一片彩色球体当花海，只用来数密度——走一圈，看会不会空。</p>
+            <p>最开始就是这样三张灰图，没有玫瑰、没有材质，只有几何体。左：俯视整座穹顶，中间喷泉、一圈环形高台、外圈一道道花池，用来量花园直径和柱子数量。中：站在地面往里看，测门的开口高度、柱子间距，确认视线不会被挡。右：塞进一片彩色球体当花海，只用来数密度——走一圈，看会不会空。</p>
             <p>这一步只解决三件事：从门口进来视线落在哪、花园多大走起来不空、茶区该占多少面积。穹顶最后定在 40 米直径、16.6 米高、34 根肋，对着行走速度改了三版。比例定不下来，后面所有装饰都是白做。</p>
           </div>
         </header>
-        <div class="case-media is-small">
-          <figure class="case-shot is-scroll">
-            <div class="shot-box">
-              <div class="shot-frame" tabindex="0" role="region" aria-label="最早的白模长图，可上下滚动">
-                <img src="assets/case/rose-greybox.jpg" alt="三张早期白模截图拼接：穹顶俯视架构、穹顶内部视角、花海密度雏形" width="900" height="1686" loading="lazy" decoding="async" />
-              </div>
-              <span class="shot-hint">图内可上下滚动</span>
-            </div>
-            <figcaption>
-              <b>最早的三张白模</b><span>俯视架构 · 内部视角 · 花海雏形</span>
-              <a class="shot-open" href="assets/case/rose-greybox.jpg" target="_blank" rel="noopener">查看整张长图 ↗</a>
-            </figcaption>
+        <div class="case-media is-trio">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-grey1.jpg" data-shot>
+              <img src="assets/case/rose-grey1.jpg" alt="第一版白模俯视图：穹顶肋架、中心喷泉、环形高台与外圈花池" width="900" height="523" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>① 俯视架构</b><span>量直径、柱子数量</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-grey2.jpg" data-shot>
+              <img src="assets/case/rose-grey2.jpg" alt="第一版白模地面视角：门洞、地面放射线分区与贴边小花" width="900" height="604" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>② 站在地面往里看</b><span>门的开口、视线会不会被挡</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-grey3.jpg" data-shot>
+              <img src="assets/case/rose-grey3.jpg" alt="花海雏形：一片彩色球体与蘑菇，用来判断密度" width="900" height="531" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>③ 花海雏形</b><span>只用来数密度</span></figcaption>
           </figure>
         </div>
         <div class="case-media is-small">

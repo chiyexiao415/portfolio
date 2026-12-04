@@ -1789,6 +1789,7 @@ html[data-theme="light"] .case-detail-text { color: #4a4136; }
 .case-media.is-trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .case-media.is-narrow { max-width: 800px; }
 .case-media.is-small { max-width: 520px; }
+.case-media.is-mini { max-width: 400px; }
 .case-media.is-small .shot-frame { max-height: 420px; }
 .case-video { background: #07090c; }
 .case-video video { display: block; width: 100%; height: auto; background: #000; }
