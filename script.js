@@ -1156,7 +1156,7 @@ const DATA = {
             <p>这一步只解决三件事：从门口进来视线落在哪、花园多大走起来不空、茶区该占多少面积。穹顶最后定在 40 米直径、16.6 米高、34 根肋，对着行走速度改了三版。比例定不下来，后面所有装饰都是白做。</p>
           </div>
         </header>
-        <div class="case-media is-narrow">
+        <div class="case-media is-small">
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <div class="shot-frame" tabindex="0" role="region" aria-label="最早的白模长图，可上下滚动">
@@ -1170,19 +1170,21 @@ const DATA = {
             </figcaption>
           </figure>
         </div>
-        <figure class="case-shot">
-          <a class="shot-frame" href="assets/case/rose-broken.jpg" data-shot>
-            <img src="assets/case/rose-broken.jpg" alt="早期版本截图：树变成圆球拼贴、钟塔显示异常" width="1268" height="906" loading="lazy" decoding="async" />
-          </a>
-          <figcaption><b>再往后一点，翻车现场</b><span>导出时模型没打进包里，树退化成程序生成的球，钟也错了</span></figcaption>
-        </figure>
+        <div class="case-media is-small">
+<figure class="case-shot">
+        <a class="shot-frame" href="assets/case/rose-broken.jpg" data-shot>
+          <img src="assets/case/rose-broken.jpg" alt="早期版本截图：树变成圆球拼贴、钟塔显示异常" width="1268" height="906" loading="lazy" decoding="async" />
+        </a>
+        <figcaption><b>再往后一点，翻车现场</b><span>导出时模型没打进包里，树退化成程序生成的球，钟也错了</span></figcaption>
+      </figure>
+        </div>
       </section>
       <section class="case-node" aria-labelledby="rose-assets-title">
         <header class="case-node-head">
           <span class="case-node-date">02</span>
           <div>
             <h4 id="rose-assets-title">从一张四视图到能走的人物</h4>
-            <p>我不太会画画，所以画面从头到尾是「先让 AI 出图，再把它变成模型」。拿爱丽丝举例：豆包生四视图（正面 / 45 度 / 侧面 / 背面），四张脸得对上同一个人才敢往下走；四视图丢进 Tripo 图生 3D 出粗模，白袍褶子、发丝那一层都是 AI 生出来的；再到 Blender 里绑骨、减面、把 A-pose 摆正、改好朝向；最后导进 Godot 当玩家角色。模型信息面板里，她一共 69 个对象、82 万顶点、27 万三角面——不减面跑不动。</p>
+            <p>我不太会画画，所以画面从头到尾是「先让 AI 出图，再把它变成模型」。拿爱丽丝举例：豆包生四视图（正面 / 45 度 / 侧面 / 背面），四张脸得对上同一个人才敢往下走；四视图丢进 Tripo 图生 3D 出粗模，白袍褶子、发丝那一层都是 AI 生出来的；Tripo 出模时顺手把骨架也绑了，再到 Blender 里减面、把 A-pose 摆正、改好朝向；最后导进 Godot 当玩家角色。模型信息面板里，她一共 69 个对象、82 万顶点、27 万三角面——不减面跑不动。</p>
             <p>光影和镜头是另一条线，基本靠跟 Claude、GPT 一句句对：紫光偏色、SSAO 太脏、雾太浓、相机弹簧臂穿墙，这些我自己说不出术语，就把截图丢过去问「这个感觉像什么参数」，再回 level.gd 里改数值试。整个 level.gd 五千多行，脚本报错也是这么一行行读出来的。</p>
           </div>
         </header>
@@ -1195,18 +1197,20 @@ const DATA = {
           </figure>
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/rose-blender.jpg" data-shot>
-              <img src="assets/case/rose-blender.jpg" alt="Blender 中的爱丽丝模型：骨架已绑定，模型信息显示 823035 顶点、274345 三角面" width="941" height="680" loading="lazy" decoding="async" />
+              <img src="assets/case/rose-blender.jpg" alt="Tripo 中的爱丽丝模型与自动绑好的骨架，模型信息显示 823035 顶点、274345 三角面" width="941" height="680" loading="lazy" decoding="async" />
             </a>
-            <figcaption><b>② 进 Blender 绑骨</b><span>82 万顶点，先减面再调姿势</span></figcaption>
+            <figcaption><b>② Tripo 出模就带骨架</b><span>82 万顶点，减面后再调姿势</span></figcaption>
           </figure>
         </div>
         <p class="case-note">再往后就是 Tripo 出粗模 → 减面 → 贴图降到 2K → 拖进 Godot。玫瑰、茶椅、喷泉、真理时钟、蘑菇、茶杯茶碟、扑克牌头 NPC 二十来件资产全是这条路，单件最高到过 <strong>560 万顶点</strong>（喷泉）、<strong>194 万三角面</strong>（茶椅）。AI 给不了的是判断：玫瑰花瓣该多厚、椅子腿该多细、茶杯离桌沿多远才不像悬空。</p>
-        <figure class="case-shot">
-          <a class="shot-frame" href="assets/case/rose-assets.jpg" data-shot>
-            <img src="assets/case/rose-assets.jpg" alt="四格拼图：Tripo 里的茶椅与资产记录墙、混元里的喷泉与钟和蘑菇、单朵玫瑰模型、扑克牌头 NPC 三视图" width="1600" height="1000" loading="lazy" decoding="async" />
-          </a>
-          <figcaption><b>建模记录与成品对照</b><span>上：茶椅、喷泉；下：玫瑰、扑克牌头 NPC</span></figcaption>
-        </figure>
+        <div class="case-media is-narrow">
+<figure class="case-shot">
+        <a class="shot-frame" href="assets/case/rose-assets.jpg" data-shot>
+          <img src="assets/case/rose-assets.jpg" alt="四格拼图：Tripo 里的茶椅与资产记录墙、混元里的喷泉与钟和蘑菇、单朵玫瑰模型、扑克牌头 NPC 三视图" width="1600" height="1000" loading="lazy" decoding="async" />
+        </a>
+        <figcaption><b>建模记录与成品对照</b><span>上：茶椅、喷泉；下：玫瑰、扑克牌头 NPC</span></figcaption>
+      </figure>
+        </div>
       </section>
 
       <section class="case-node" aria-labelledby="rose-param-title">
@@ -1236,23 +1240,27 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">04</span>
           <div>
-            <h4 id="rose-talk-title">同一个人，第二次找他说话不一样</h4>
-            <p>花园里的 NPC 不是站在那儿复读。第一次走近牌园丁·红桃三，他正刷着漆，开口就是「哎你别站那儿，我刚上的漆！我还差十七株就涂完了」，下面给三句回答选，任务面板从 0/3 走到 1/3。把这一圈聊完再回去，他的首句换成「你怎么又来了？她马上就来了，我不能再说了，我可不想像昨天那个人一样被拖走……」，选项也跟着换。技术上不复杂——一个状态标记加一张分支台词表，但差别玩家一眼能听出来。</p>
+            <h4 id="rose-talk-title">每个能聊的 NPC，前后两套话</h4>
+            <p>花园里能对话的 NPC 不止一个，每个人都是两套台词：任务没做完时是一套，做完回来再聊是另一套。这里只截了牌园丁·红桃三当例子——第一次他正刷着漆，开口就是「哎你别站那儿，我刚上的漆！我还差十七株就涂完了」，下面给三句回答选，任务面板从 0/3 走到 1/3；这一圈聊完再回去，他换成「你怎么又来了？她马上就来了，我不能再说了，我可不想像昨天那个人一样被拖走……」，选项也跟着换。</p>
+            <p>这么做一半是为了让对话说得通：一个刚骂过你的人，下一句又热情打招呼，玩家立刻就出戏了。一半是我自己喜欢——以前玩到那种会记得你做过什么的游戏，回头跟 NPC 说话发现台词变了，当时挺震的，就想在自己的场景里也放一点。</p>
+            <p class="case-note">顺带一个彩蛋：中间那座真理时钟出自很喜欢的一部小说，那句台词是照着原句改的——「真理时钟尊重一切真理，你只能选择成为真理，或击溃真理」。</p>
           </div>
         </header>
-        <figure class="case-shot">
-          <a class="shot-frame" href="assets/case/rose-talk-diff.jpg" data-shot>
-            <img src="assets/case/rose-talk-diff.jpg" alt="牌园丁红桃三对话前后对比：交互完成前首句与完成后的首句不同" width="1505" height="1280" loading="lazy" decoding="async" />
+        <div class="case-media is-small">
+<figure class="case-shot">
+        <a class="shot-frame" href="assets/case/rose-talk-diff.jpg" data-shot>
+          <img src="assets/case/rose-talk-diff.jpg" alt="牌园丁红桃三对话前后对比：交互完成前首句与完成后的首句不同" width="1505" height="1280" loading="lazy" decoding="async" />
+        </a>
+        <figcaption><b>同一个 NPC 的两次首句</b><span>上：交互完成前；下：对话任务推进之后</span></figcaption>
+      </figure>
+        </div>
+        <div class="case-media is-small">
+<figure class="case-shot">
+          <a class="shot-frame" href="assets/case/rose-talk-ui.jpg" data-shot>
+            <img src="assets/case/rose-talk-ui.jpg" alt="对话框样式：左侧名字签、一行台词、底部选择与离开提示" width="1277" height="718" loading="lazy" decoding="async" />
           </a>
-          <figcaption><b>同一个 NPC 的两次首句</b><span>上：交互完成前；下：对话任务推进之后</span></figcaption>
+          <figcaption><b>对话框长什么样</b><span>名字签 + 一句台词，按 1/2/3 选回答，F 离开</span></figcaption>
         </figure>
-        <div class="case-media is-narrow">
-          <figure class="case-shot">
-            <a class="shot-frame" href="assets/case/rose-talk-ui.jpg" data-shot>
-              <img src="assets/case/rose-talk-ui.jpg" alt="对话框样式：左侧名字签、一行台词、底部选择与离开提示" width="1277" height="718" loading="lazy" decoding="async" />
-            </a>
-            <figcaption><b>对话框长什么样</b><span>名字签 + 一句台词，按 1/2/3 选回答，F 离开</span></figcaption>
-          </figure>
         </div>
       </section>
 
@@ -1264,12 +1272,20 @@ const DATA = {
             <p>没要引擎默认的启动图，自己画了一张黑底金字的章节页：「本章地点 · 红桃皇后的玫瑰花房」，下面一条金色细线加英文副标题。结尾也不是直接关窗口：黑场、一句收束的话、延迟几秒才允许按 F 重开，避免一激动把结局按过去。</p>
           </div>
         </header>
-        <figure class="case-shot">
-          <a class="shot-frame" href="assets/case/rose-splash.jpg" data-shot>
-            <img src="assets/case/rose-splash.jpg" alt="游戏启动章节页：黑底金字，写着本章地点 红桃皇后的玫瑰花房" width="1400" height="788" loading="lazy" decoding="async" />
-          </a>
-          <figcaption><b>入场章节页</b><span>自己画的，配了中文章节行</span></figcaption>
-        </figure>
+        <div class="case-media is-pair">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-splash.jpg" data-shot>
+              <img src="assets/case/rose-splash.jpg" alt="游戏启动章节页：黑底金字，写着本章地点 红桃皇后的玫瑰花房" width="1400" height="788" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>入场章节页</b><span>自己画的，配了中文章节行</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-ending.jpg" data-shot>
+              <img src="assets/case/rose-ending.jpg" alt="结尾页：黑底写着感谢你的试玩、陈宇萱，下方提示按 F 重新体验" width="1277" height="717" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>结尾页</b><span>黑场几秒后才允许按 F 重开</span></figcaption>
+          </figure>
+        </div>
       </section>
 
       <section class="case-node" aria-labelledby="rose-result-title">
@@ -1284,6 +1300,15 @@ const DATA = {
           <span><b>145MB</b>Windows 可玩包</span>
           <span><b>3</b>档画质可切</span>
           <span><b>689MB → 145MB</b>打包体积</span>
+        </div>
+        <div class="case-media is-narrow">
+          <figure class="case-shot case-video">
+            <video controls preload="none" playsinline poster="assets/case/rose-walk-poster.jpg" width="1152" height="646">
+              <source src="assets/case/rose-garden-walkthrough.mp4" type="video/mp4" />
+              你的浏览器不支持视频播放，可<a href="assets/case/rose-garden-walkthrough.mp4">下载 mp4</a>。
+            </video>
+            <figcaption><b>68 秒全流程</b><span>开局 F1 切低/中/高画质 → WASD 走动、Shift 快走 → 接任务、三段对话 → 任务完成提示 → 结尾页</span></figcaption>
+          </figure>
         </div>
       </section>
 

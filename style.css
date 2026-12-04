@@ -1786,7 +1786,12 @@ html[data-theme="light"] .case-detail-text { color: #4a4136; }
 
 .case-media { display: grid; gap: 16px; }
 .case-media.is-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.case-media.is-trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .case-media.is-narrow { max-width: 800px; }
+.case-media.is-small { max-width: 520px; }
+.case-media.is-small .shot-frame { max-height: 420px; }
+.case-video { background: #07090c; }
+.case-video video { display: block; width: 100%; height: auto; background: #000; }
 .case-media + .case-media { margin-top: 16px; }
 /* 同一行的两张图高度对齐，说明落在卡片底部 */
 .case-media.is-pair .case-shot { display: flex; flex-direction: column; }
@@ -2181,6 +2186,7 @@ html[data-theme="light"] .focus-panel.is-live {
 
 @media (max-width: 880px) {
   .case-media.is-pair { grid-template-columns: 1fr; }
+  .case-media.is-trio { grid-template-columns: 1fr; }
   .case-node-head { grid-template-columns: 1fr; gap: 6px; }
   .case-shot.is-scroll .shot-frame { max-height: 430px; }
 }
