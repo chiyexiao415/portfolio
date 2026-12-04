@@ -1131,6 +1131,30 @@ const DATA = {
       <h3 class="case-detail-title">一个人把《爱丽丝》里的玻璃花房做出来</h3>
       <p class="case-detail-lead">题材来自红桃皇后那句「砍掉她的头」：把她的花园做成一座玻璃穹顶，玫瑰从地缝里涌出来。在网易做营销实习的时候，我每天写的是文案、对接达人和看数据，这些能证明我会做内容，但证明不了我懂一个东西是怎么被做出来的。所以想自己完整走一遍。限制也很明确——白天上班只能晚上做、不会建模、没有预算、引擎从零学。</p>
 
+      <section class="case-node" aria-labelledby="rose-plan-title">
+        <header class="case-node-head">
+          <span class="focus-kicker">起点 / 最初的架构</span>
+          <div>
+            <h4 id="rose-plan-title">先把空间定下来，再谈好不好看</h4>
+            <p>这三张是最早的白模，那时还没有玫瑰、没有材质，只有几何体。第一张俯视整座穹顶：中间喷泉、一圈环形高台、外圈一道道花池，用来确认尺度够不够撑起「花园」。第二张是站在地面往里看的视角，测门的开口高度和柱子间距，看视线会不会被挡。第三张加进了花海的雏形——一片彩色球体，只用来数密度，判断走起来会不会空。</p>
+          </div>
+        </header>
+        <div class="case-media is-narrow">
+          <figure class="case-shot is-scroll">
+            <div class="shot-box">
+              <div class="shot-frame" tabindex="0" role="region" aria-label="最早的白模长图，可上下滚动">
+                <img src="assets/case/rose-greybox.jpg" alt="三张早期白模截图拼接：穹顶俯视架构、穹顶内部视角、花海密度雏形" width="900" height="1686" loading="lazy" decoding="async" />
+              </div>
+              <span class="shot-hint">图内可上下滚动</span>
+            </div>
+            <figcaption>
+              <b>最早的三张白模</b><span>俯视架构 · 内部视角 · 花海雏形</span>
+              <a class="shot-open" href="assets/case/rose-greybox.jpg" target="_blank" rel="noopener">查看整张长图 ↗</a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
       <section class="case-node" aria-labelledby="rose-cover-title">
         <header class="case-node-head">
           <span class="focus-kicker">00 / 成品</span>
