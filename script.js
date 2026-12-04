@@ -1147,21 +1147,30 @@ const DATA = {
         </figure>
       </section>
 
-      <section class="case-node" aria-labelledby="rose-grey-title">
+      <section class="case-node" aria-labelledby="rose-outline-title">
         <header class="case-node-head">
           <span class="case-node-date">01</span>
           <div>
-            <h4 id="rose-grey-title">先写大纲，再搭白模</h4>
-            <p>第一件事不是开引擎，是写文档：想做什么、故事分几幕、花园分几个区、每样东西多大、四周怎么排。三页纸写完，才敢动建模——穹顶直径、茶桌高度、椅子离桌心多远，都是先在这里定下来的数，后面改的是数值，不是方向。</p>
-            <div class="case-media is-narrow">
-              <figure class="case-shot">
-                <a class="shot-frame" href="assets/case/rose-outline.jpg" data-shot>
-                  <img src="assets/case/rose-outline.jpg" alt="初版策划大纲三页：想做什么、故事大纲、场景分区、玩法落地、时间安排" width="1500" height="685" loading="lazy" decoding="async" />
-                </a>
-                <figcaption><b>初版策划大纲（三页）</b><span>故事 → 场景分区与尺寸 → 玩法落地 → 四周排期</span></figcaption>
-              </figure>
-            </div>
-            <p>然后才是这三张灰图，没有玫瑰、没有材质，只有几何体。左：俯视整座穹顶，中间喷泉、一圈环形高台、外圈一道道花池，用来量花园直径和柱子数量。中：站在地面往里看，测门的开口高度、柱子间距，确认视线不会被挡。右：塞进一片彩色球体当花海，只用来数密度——走一圈，看会不会空。</p>
+            <h4 id="rose-outline-title">先写大纲：故事、分区、每样东西多大</h4>
+            <p>第一件事不是开引擎，是写文档：想做什么、故事分几幕、花园分几个区、每样东西多大、四周怎么排。三页纸写完，才敢动建模。穹顶直径、茶桌高度、椅子离桌心多远，都是先在这里定下来的数，后面改的是数值，不是方向。</p>
+          </div>
+        </header>
+        <div class="case-media is-narrow">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/rose-outline.jpg" data-shot>
+              <img src="assets/case/rose-outline.jpg" alt="初版策划大纲三页：想做什么、故事大纲、场景分区、玩法落地、时间安排" width="1500" height="685" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>初版策划大纲（三页）</b><span>故事 → 场景分区与尺寸 → 玩法落地 → 四周排期</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-node" aria-labelledby="rose-grey-title">
+        <header class="case-node-head">
+          <span class="case-node-date">02</span>
+          <div>
+            <h4 id="rose-grey-title">再搭白模，把比例定死</h4>
+            <p>大纲之后才是这三张灰图，没有玫瑰、没有材质，只有几何体。左：俯视整座穹顶，中间喷泉、一圈环形高台、外圈一道道花池，用来量花园直径和柱子数量。中：站在地面往里看，测门的开口高度、柱子间距，确认视线不会被挡。右：塞进一片彩色球体当花海，只用来数密度——走一圈，看会不会空。</p>
             <p>这一步只解决三件事：从门口进来视线落在哪、花园多大走起来不空、茶区该占多少面积。穹顶最后定在 40 米直径、16.6 米高、34 根肋，对着行走速度改了三版。比例定不下来，后面所有装饰都是白做。</p>
           </div>
         </header>
@@ -1185,18 +1194,9 @@ const DATA = {
             <figcaption><b>③ 花海雏形</b><span>只用来数密度</span></figcaption>
           </figure>
         </div>
-                <div class="case-media is-narrow">
-          <figure class="case-shot">
-            <a class="shot-frame" href="assets/case/rose-fails.jpg" data-shot>
-              <img src="assets/case/rose-fails.jpg" alt="左：树和钟的导出翻车；右：爱丽丝坐姿四个错误版本" width="1136" height="520" loading="lazy" decoding="async" />
-            </a>
-            <figcaption><b>左：模型没进包，树成了球；右：坐下改了四版</b><span>站到椅子上、屁股悬空、嵌进椅背、卡在桌沿和椅背之间</span></figcaption>
-          </figure>
-        </div>
-      </section>
       <section class="case-node" aria-labelledby="rose-assets-title">
         <header class="case-node-head">
-          <span class="case-node-date">02</span>
+          <span class="case-node-date">03</span>
           <div>
             <h4 id="rose-assets-title">从一张四视图到能走的人物</h4>
             <p>画面是先让 AI 出图，再把它变成模型。拿爱丽丝举例：豆包生四视图（正面 / 45 度 / 侧面 / 背面），四张脸得对上同一个人才敢往下走；四视图丢进 Tripo 图生 3D 出粗模，白袍褶子、发丝那一层都是 AI 生出来的；Tripo 出模时顺手把骨架也绑了，再到 Blender 里减面、把 A-pose 摆正、改好朝向；最后导进 Godot 当玩家角色。</p>
@@ -1230,7 +1230,7 @@ const DATA = {
 
       <section class="case-node" aria-labelledby="rose-param-title">
         <header class="case-node-head">
-          <span class="case-node-date">03</span>
+          <span class="case-node-date">04</span>
           <div>
             <h4 id="rose-param-title">把「感觉不对」拆成能改的参数</h4>
             <p>这是我花时间最多、也最像产品工作的一段。我的习惯是把问题写成一条能执行的参数，而不是「这里再好看一点」。</p>
@@ -1253,7 +1253,7 @@ const DATA = {
 
       <section class="case-node" aria-labelledby="rose-talk-title">
         <header class="case-node-head">
-          <span class="case-node-date">04</span>
+          <span class="case-node-date">05</span>
           <div>
             <h4 id="rose-talk-title">每个能聊的 NPC，前后两套话</h4>
             <p>花园里能对话的 NPC 不止一个，每个人都是两套台词：任务没做完时是一套，做完回来再聊是另一套。这里只截了牌园丁·红桃三当例子——第一次他正刷着漆，开口就是「哎你别站那儿，我刚上的漆！我还差十七株就涂完了」，下面给三句回答选，任务面板从 0/3 走到 1/3；这一圈聊完再回去，他换成「你怎么又来了？她马上就来了，我不能再说了，我可不想像昨天那个人一样被拖走……」，选项也跟着换。</p>
@@ -1279,7 +1279,7 @@ const DATA = {
 
       <section class="case-node" aria-labelledby="rose-open-title">
         <header class="case-node-head">
-          <span class="case-node-date">05</span>
+          <span class="case-node-date">06</span>
           <div>
             <h4 id="rose-open-title">开场和结尾单独做了，没套模板</h4>
             <p>没要引擎默认的启动图，自己画了一张黑底金字的章节页：「本章地点 · 红桃皇后的玫瑰花房」，下面一条金色细线加英文副标题。结尾也不是直接关窗口：黑场、一句收束的话、延迟几秒才允许按 F 重开，避免一激动把结局按过去。</p>
@@ -1303,7 +1303,7 @@ const DATA = {
 
       <section class="case-node" aria-labelledby="rose-result-title">
         <header class="case-node-head">
-          <span class="case-node-date">06</span>
+          <span class="case-node-date">07</span>
           <div>
             <h4 id="rose-result-title">结果：别人拿到能直接玩</h4>
             <p>Windows 145MB、Mac 165MB 两个包，双击就能进。场景资源 1100+ 个，主脚本五千多行，全部自己写。朋友反馈电脑带不动之后，加了 <strong>F1 三档画质</strong>：低档关阴影、关 SSAO、关辉光、渲染 70%，中档保留阴影和 2x 抗锯齿，高档保持原样，选择会记住。打包体积也从最初 689MB 压到 145MB。</p>
