@@ -3245,3 +3245,51 @@ html[data-theme="light"] .case-flow li::before {
   line-height: 1.7;
   color: var(--dim);
 }
+
+/* 镜像分栏：链路在左，图文在右 */
+.case-split--rev .case-split-copy { order: 2; }
+.case-split--rev .case-flow { order: 1; }
+
+/* 横向链路：一条线串到头，编号在上面 */
+.case-flow.is-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0 18px;
+  margin: 26px 0 8px;
+  padding: 26px 0 0;
+}
+.case-flow.is-row::before {
+  left: 0;
+  right: 0;
+  top: 6px;
+  bottom: auto;
+  width: auto;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent), rgba(120, 200, 220, .2) 70%, transparent);
+}
+.case-flow.is-row li { padding: 0 0 6px; }
+.case-flow.is-row li::before {
+  left: 0;
+  top: -24px;
+  width: 8px;
+  height: 8px;
+}
+.case-flow.is-row .flow-no {
+  font-size: 20px;
+  letter-spacing: .06em;
+  color: var(--dim);
+}
+.case-flow.is-row b { margin: 6px 0 4px; }
+@media (max-width: 860px) {
+  .case-flow.is-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 16px;
+    padding-top: 0;
+  }
+  .case-flow.is-row::before { display: none; }
+  .case-flow.is-row li { padding-left: 16px; border-left: 1px solid var(--line); }
+  .case-flow.is-row li::before { position: static; display: none; }
+}
+
+.case-split--rev { grid-template-columns: minmax(280px, .72fr) minmax(0, 1fr); }
+

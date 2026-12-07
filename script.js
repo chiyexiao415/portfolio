@@ -1196,6 +1196,8 @@ const DATA = {
       </section>
 
       <section class="case-node">
+        <div class="case-split case-split--rev">
+          <div class="case-split-copy">
         <header class="case-node-head">
           <span class="case-node-date">开播前</span>
           <div>
@@ -1204,6 +1206,32 @@ const DATA = {
             <p>把每一步的交付物、通过标准、每日同步内容和卡点处理写进测试 SOP，下次开播前可以照着检查。</p>
           </div>
         </header>
+          </div>
+
+          <ol class="case-flow" aria-label="双十一直播执行链路">
+            <li>
+              <span class="flow-no" aria-hidden="true">01</span>
+              <b>选品</b>
+              <p>端手游 <strong>100+</strong> 件商品，逐款核对道具、价格、库存和限购。</p>
+            </li>
+            <li>
+              <span class="flow-no" aria-hidden="true">02</span>
+              <b>上架测试</b>
+              <p>先跑通一笔下单到道具到账，再逐款确认上架结果。</p>
+            </li>
+            <li>
+              <span class="flow-no" aria-hidden="true">03</span>
+              <b>开播执行</b>
+              <p>按排口播顺序和上架节奏，价格、库存异常现场兜底。</p>
+            </li>
+            <li>
+              <span class="flow-no" aria-hidden="true">04</span>
+              <b>播后复盘</b>
+              <p>中奖名单、礼物寄出、数据汇总，问题写进下次的清单。</p>
+            </li>
+          </ol>
+        </div>
+
         <div class="case-media is-pair">
           <figure class="case-shot is-scroll">
             <div class="shot-box">
@@ -1801,6 +1829,34 @@ const DATA = {
         <span><b>95%</b>有效保留率</span>
         <span><b>7h→4.9h</b>单批处理时长</span>
       </div>
+
+      <ol class="case-flow is-row" aria-label="数据清洗链路">
+        <li>
+          <span class="flow-no" aria-hidden="true">01</span>
+          <b>抓取</b>
+          <p>公开渠道拿地理、人口、消费三类原始数据。</p>
+        </li>
+        <li>
+          <span class="flow-no" aria-hidden="true">02</span>
+          <b>匹配核查</b>
+          <p>按项目编号和省市区分组，差异行逐条看是抓错还是库旧。</p>
+        </li>
+        <li>
+          <span class="flow-no" aria-hidden="true">03</span>
+          <b>抽检复核</b>
+          <p>每批 12%、不少于 200 条，差错率压在 0.8% 以内。</p>
+        </li>
+        <li>
+          <span class="flow-no" aria-hidden="true">04</span>
+          <b>去重补缺</b>
+          <p>重复项剔除，能补的缺失字段补回，冲突值单独标出。</p>
+        </li>
+        <li>
+          <span class="flow-no" aria-hidden="true">05</span>
+          <b>交付与 SOP</b>
+          <p>字段口径写进描述列，整条流程写成后面照着做的 SOP。</p>
+        </li>
+      </ol>
 
       <section class="case-node focus-panel is-version" aria-labelledby="clean-check">
         <header class="case-node-head">
