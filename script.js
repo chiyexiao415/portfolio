@@ -679,9 +679,55 @@ const DATA = {
         </div>
       </section>
 
+      <section class="case-node focus-panel is-version" aria-labelledby="daily-news">
+        <header class="case-node-head">
+          <span class="focus-kicker">03 / 官网新闻</span>
+          <div>
+            <h4 id="daily-news">新闻内容</h4>
+          </div>
+        </header>
+        <div class="news-switch">
+          <div class="news-list" role="tablist" aria-label="新闻稿切换">
+            <button class="news-item is-active" type="button" role="tab" aria-selected="true" data-news="0" data-title="11.27 抖音官号直播 重点回顾" data-href="https://dt.163.com/news/official/2026/11/30/21520_1321538.html">
+              <span class="news-date">11.30</span>
+              <b>直播重点回顾</b>
+              <span class="news-desc">直播讲完，隔天整理成稿</span>
+            </button>
+            <button class="news-item" type="button" role="tab" aria-selected="false" data-news="1" data-title="岁末资料片「万国霸业」更新首曝" data-href="https://dtws.163.com/news/2026/11/02/11739_1318412.html">
+              <span class="news-date">11.02</span>
+              <b>资料片更新首曝</b>
+              <span class="news-desc">版本改了什么，一次说清</span>
+            </button>
+            <button class="news-item" type="button" role="tab" aria-selected="false" data-news="2" data-title="「万国霸业」年末资料片玩法全解析" data-href="https://dtws.163.com/news/2026/11/06/11739_1318987.html">
+              <span class="news-date">11.06</span>
+              <b>玩法全解析</b>
+              <span class="news-desc">首曝之后，把玩法拆开</span>
+            </button>
+          </div>
+          <figure class="news-stage">
+            <div class="news-bar">
+              <b class="news-title">11.27 抖音官号直播 重点回顾</b>
+              <a class="news-open" href="https://dt.163.com/news/official/2026/11/30/21520_1321538.html" target="_blank" rel="noopener">新窗口打开 ↗</a>
+            </div>
+            <div class="news-frame">
+              <div class="news-slide is-active" data-news="0">
+                <img src="assets/case/news-1.jpg" width="1000" height="1272" alt="《大唐无双》手游新闻页：11.27 抖音官号直播重点回顾" decoding="async" />
+              </div>
+              <div class="news-slide" data-news="1">
+                <img src="assets/case/news-2.jpg" width="1000" height="2902" alt="《大唐无双》端游新闻页：岁末资料片「万国霸业」更新首曝" decoding="async" />
+              </div>
+              <div class="news-slide" data-news="2">
+                <img src="assets/case/news-3.jpg" width="1000" height="2967" alt="《大唐无双》端游新闻页：「万国霸业」年末资料片玩法全解析" decoding="async" />
+              </div>
+            </div>
+            <figcaption class="news-foot">点击左侧切换 · 框内滚动阅读</figcaption>
+          </figure>
+        </div>
+      </section>
+
       <section class="case-node focus-panel is-live" aria-labelledby="daily-data">
         <header class="case-node-head">
-          <span class="focus-kicker">03 / 半年数据</span>
+          <span class="focus-kicker">04 / 半年数据</span>
           <div>
             <h4 id="daily-data">半年下来，官号粉丝涨了 <strong>12%</strong></h4>
             <p>把六个月的数据放在一起看：端手游两个官号合计播放与曝光 <strong>17w+</strong>，粉丝从 <strong>4.75 万</strong> 涨到 <strong>5.33 万</strong>，净增 <strong>5,800+</strong>，整体增幅 <strong>+12%</strong>。分渠道看，端游涨得更快，半年 <strong>+24%</strong>；手游是 <strong>+4.1%</strong>。</p>
@@ -2033,6 +2079,26 @@ lightbox.addEventListener("click", (event) => {
   if (event.target !== lightboxImg) closeLightbox();
 });
 viewBody.addEventListener("click", (e) => {
+  const newsItem = e.target.closest(".news-item");
+  if (newsItem) {
+    const root = newsItem.closest(".news-switch");
+    const idx = newsItem.dataset.news;
+    root.querySelectorAll(".news-item").forEach((b) => {
+      const on = b === newsItem;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    root.querySelectorAll(".news-slide").forEach((sl) => {
+      sl.classList.toggle("is-active", sl.dataset.news === idx);
+    });
+    const t = root.querySelector(".news-title");
+    if (t) t.textContent = newsItem.dataset.title;
+    const o = root.querySelector(".news-open");
+    if (o) o.href = newsItem.dataset.href;
+    const f = root.querySelector(".news-frame");
+    if (f) f.scrollTop = 0;
+    return;
+  }
   const go = e.target.closest("[data-goto]");
   if (go) {
     if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
