@@ -1885,6 +1885,43 @@ html[data-theme="light"] .case-detail-text { color: #4a4136; }
   background: rgba(110, 240, 201, .35);
 }
 
+/* 公众号：左侧排版长图 + 右侧三张封面竖排 */
+.cover-stack {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.case-cover {
+  border: 1px solid var(--line);
+  background: rgba(13, 19, 26, .55);
+}
+.case-cover .cover-frame {
+  display: block;
+  overflow: hidden;
+}
+.case-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .4s ease;
+}
+.case-cover .cover-frame:hover img { transform: scale(1.02); }
+.case-cover figcaption {
+  padding: 8px 11px;
+  border-top: 1px solid var(--line);
+  font: 500 11px/1.5 ui-monospace, Consolas, monospace;
+  letter-spacing: .08em;
+  color: var(--dim);
+}
+.case-node.focus-panel .case-cover {
+  background: var(--focus-card);
+  border-color: var(--focus-line);
+}
+.case-node.focus-panel .case-cover figcaption {
+  border-top-color: var(--focus-line);
+  color: var(--focus-copy);
+}
+
 .shot-hint {
   position: absolute;
   right: 12px;

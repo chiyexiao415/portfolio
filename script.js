@@ -647,12 +647,61 @@ const DATA = {
         </div>
       </section>
 
-      <h4 class="case-subhead">公众号图文</h4>
-      <p class="case-detail-text">按活动节点出选题，撰稿、配图和平面设计都自己跟进。</p>
+      <section class="case-node focus-panel is-version" aria-labelledby="daily-wechat">
+        <header class="case-node-head">
+          <span class="focus-kicker">03 / 公众号图文</span>
+          <div>
+            <h4 id="daily-wechat">官网讲改了什么，公众号讲现在能拿到什么</h4>
+            <p>同一个资料片是两套写法。官网新闻交代版本里改了什么，公众号的读者更关心现在能白拿什么。十周年这篇我把上线时间「<strong>12 月 17 日</strong>」直接写进标题，开头先给三件确定的事——<strong>30 多件</strong>往期时装免费自选、最高 <strong>2,880 元宝</strong>、新外观首购 <strong>3.3 折</strong>，再一段一段往下讲：新场景、20v20 跨服团战、S4 守城，最后落到「12 月 17 日见」。</p>
+            <p>排版走账号的固定模板：顶部关注引导、分段色块标题、大图、文末二维码。我只改内容层，不动版式——位置固定，读者每次打开都知道上哪找奖励。</p>
+          </div>
+        </header>
+        <div class="case-media is-pair">
+          <figure class="case-shot is-scroll">
+            <div class="shot-box">
+              <div class="shot-frame" tabindex="0" role="region" aria-label="十周年资料片公众号图文排版，可上下滚动">
+                <img src="assets/case/gzh-anniv.jpg" alt="《大唐无双》手游十周年资料片公众号图文排版：上线时间、免费外观、新场景与跨服团战" width="640" height="5872" loading="lazy" decoding="async" />
+              </div>
+              <span class="shot-hint">在框内向下滚动 ↕</span>
+            </div>
+            <figcaption>
+              <b>公众号排版 · 十周年资料片推文</b><span>整篇 5,900 px · 截图为其中一段</span>
+              <a class="shot-open" href="assets/case/gzh-anniv.jpg" target="_blank" rel="noopener">查看整篇 ↗</a>
+            </figcaption>
+          </figure>
+          <div class="cover-stack">
+            <figure class="case-cover">
+              <a class="cover-frame" href="assets/case/cover-classic.jpg" data-shot>
+                <img src="assets/previews/cover-classic.webp?v=gzh4" data-original-src="assets/case/cover-classic.jpg" alt="经典服更新公告封面：水墨岩壁前的白发角色与金字更新公告" width="500" height="212" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>经典服 · 更新公告</figcaption>
+            </figure>
+            <figure class="case-cover">
+              <a class="cover-frame" href="assets/case/cover-gold.jpg" data-shot>
+                <img src="assets/previews/cover-gold.webp?v=gzh4" data-original-src="assets/case/cover-gold.jpg" alt="黄金战服更新公告封面：深空紫蓝背景下的青发角色" width="500" height="212" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>黄金战服 · 更新公告</figcaption>
+            </figure>
+            <figure class="case-cover">
+              <a class="cover-frame" href="assets/case/cover-mobile.jpg" data-shot>
+                <img src="assets/previews/cover-mobile.webp?v=gzh4" data-original-src="assets/case/cover-mobile.jpg" alt="手游节日版本更新公告封面：万圣节夜色与南瓜灯" width="500" height="212" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>手游 · 节日版本更新公告</figcaption>
+            </figure>
+          </div>
+        </div>
+        <p class="case-detail-text">封面按线分开：经典服是水墨岩壁配金，黄金战服换成深空紫蓝，手游节日版本走万圣节的暖色。同样是「更新公告」四个字，三张摆在一起不看字也知道是哪条线。</p>
+        <div class="case-stats">
+          <span><b>12 月 17 日</b>资料片上线</span>
+          <span><b>30+ 件</b>往期外观自选</span>
+          <span><b>20v20</b>跨服团战</span>
+          <span><b>3.3 折</b>新外观首购</span>
+        </div>
+      </section>
 
       <section class="case-node focus-panel is-live" aria-labelledby="daily-data">
         <header class="case-node-head">
-          <span class="focus-kicker">03 / 半年数据</span>
+          <span class="focus-kicker">04 / 半年数据</span>
           <div>
             <h4 id="daily-data">半年下来，官号粉丝涨了 <strong>12%</strong></h4>
             <p>把六个月的数据放在一起看：端手游两个官号合计播放与曝光 <strong>17w+</strong>，粉丝从 <strong>4.75 万</strong> 涨到 <strong>5.33 万</strong>，净增 <strong>5,800+</strong>，整体增幅 <strong>+12%</strong>。分渠道看，端游涨得更快，半年 <strong>+24%</strong>；手游是 <strong>+4.1%</strong>。</p>
