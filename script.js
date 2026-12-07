@@ -1091,6 +1091,46 @@ const DATA = {
         </div>
       </section>
 
+      <section class="case-node case-split" aria-labelledby="koc-offline">
+        <div class="case-split-copy">
+          <header class="case-node-head">
+            <time class="case-node-date" datetime="2026-11-22">11.22</time>
+            <div>
+              <h4 id="koc-offline">把达人请到现场，链路只有五步</h4>
+              <p>达人线下赛和 5V5 总决赛用同一个场馆，节奏更碎：名单、行程、到位、发稿、结算都压在两三天里跑完。我把每一步要确认的东西提前列成清单，现场只按清单走。</p>
+            </div>
+          </header>
+          <p class="case-split-note">名单、行程、素材、结算各自认一个人，现场出问题能立刻对上是谁的事。</p>
+        </div>
+        <ol class="case-flow" aria-label="达人线下赛链路">
+          <li>
+            <span class="flow-no" aria-hidden="true">01</span>
+            <b>定名单</b>
+            <p>从达人库和历史合作里挑，按粉丝量、内容风格、过往配合度分档。</p>
+          </li>
+          <li>
+            <span class="flow-no" aria-hidden="true">02</span>
+            <b>发邀约</b>
+            <p>确认档期、行程和到场人数，把证件与联系方式一次收齐。</p>
+          </li>
+          <li>
+            <span class="flow-no" aria-hidden="true">03</span>
+            <b>到场对接</b>
+            <p>签到、发物料、定拍摄点位，提前说清当天要发什么。</p>
+          </li>
+          <li>
+            <span class="flow-no" aria-hidden="true">04</span>
+            <b>现场产出</b>
+            <p>素材当天切条，达人按约定的条数和时间点发布。</p>
+          </li>
+          <li>
+            <span class="flow-no" aria-hidden="true">05</span>
+            <b>回收复盘</b>
+            <p>内容归档、数据汇总、按条结算，合适的留进下次名单。</p>
+          </li>
+        </ol>
+      </section>
+
       <h4 class="case-subhead">新服配套物料</h4>
       <div class="case-docs">
         <a class="case-doc" href="assets/case/cover-commander.png" data-shot>

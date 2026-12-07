@@ -3169,3 +3169,79 @@ html[data-theme="light"] .focus-panel.is-live {
   --focus-end: #f2e2d3;
   --focus-card: #fffbf5;
 }
+
+/* 分栏：左侧文案，右侧竖向链路 */
+.case-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, .82fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+.case-split-copy .case-node-head {
+  grid-template-columns: 84px minmax(0, 1fr);
+}
+.case-flow {
+  position: relative;
+  margin: 0;
+  padding: 2px 0 0 30px;
+  list-style: none;
+  counter-reset: flow;
+}
+.case-flow::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 10px;
+  width: 1px;
+  background: linear-gradient(180deg, var(--accent), rgba(120, 200, 220, .18) 70%, transparent);
+}
+.case-flow li {
+  position: relative;
+  padding: 0 0 20px;
+}
+.case-flow li:last-child { padding-bottom: 0; }
+.case-flow li::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 6px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px rgba(111, 240, 201, .12);
+}
+html[data-theme="light"] .case-flow li::before {
+  box-shadow: 0 0 0 3px rgba(13, 111, 92, .12);
+}
+.case-flow .flow-no {
+  display: block;
+  font: 600 10.5px/1 ui-monospace, Consolas, monospace;
+  letter-spacing: .16em;
+  color: var(--dim);
+}
+.case-flow b {
+  display: block;
+  margin: 3px 0 3px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+.case-flow p {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--dim);
+}
+@media (max-width: 900px) {
+  .case-split { grid-template-columns: 1fr; gap: 22px; }
+}
+
+.case-split-note {
+  margin-top: 22px;
+  padding: 12px 0 0 14px;
+  border-left: 1px solid var(--line-strong);
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--dim);
+}
