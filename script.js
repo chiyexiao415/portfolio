@@ -628,6 +628,58 @@ const DATA = {
           <span><b>1.5h</b>单条制作（原 3h）</span>
           <span><b>2</b>套风格模板</span>
         </div>
+
+        <div class="video-wall">
+          <figure class="video-card">
+            <video class="video-player" controls playsinline preload="none" poster="assets/previews/champ-road.webp" width="854" height="480">
+              <source src="assets/video/champ-road.mp4" type="video/mp4" />
+              你的浏览器不支持视频播放。
+            </video>
+            <figcaption>
+              <span class="focus-step" aria-hidden="true">01</span>
+              <b>冠军路程</b><span>手游潜龙争霸赛冠军队 · 0:31 · 先定关键帧，再图生视频</span>
+            </figcaption>
+          </figure>
+          <figure class="video-card">
+            <video class="video-player" controls playsinline preload="none" poster="assets/previews/qianlong-open.webp" width="854" height="480">
+              <source src="assets/video/qianlong-open.mp4" type="video/mp4" />
+              你的浏览器不支持视频播放。
+            </video>
+            <figcaption>
+              <span class="focus-step" aria-hidden="true">02</span>
+              <b>潜龙争霸赛 · 开赛</b><span>线下赛开场 · 0:38 · 只留赛事关键节点</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="video-wall is-mixed">
+          <figure class="video-card is-portrait">
+            <video class="video-player" controls playsinline preload="none" poster="assets/previews/yaobaobao.webp" width="480" height="854">
+              <source src="assets/video/yaobaobao.mp4" type="video/mp4" />
+              你的浏览器不支持视频播放。
+            </video>
+            <figcaption>
+              <span class="focus-step" aria-hidden="true">03</span>
+              <b>要抱抱 · 百花蛊</b><span>竖版日常 · 0:15 · 跟热点，唯美向</span>
+            </figcaption>
+          </figure>
+          <div class="video-side">
+            <figure class="video-card">
+              <video class="video-player" controls playsinline preload="none" poster="assets/previews/baihua.webp" width="854" height="480">
+                <source src="assets/video/baihua.mp4" type="video/mp4" />
+                你的浏览器不支持视频播放。
+              </video>
+              <figcaption>
+                <span class="focus-step" aria-hidden="true">04</span>
+                <b>百花医男</b><span>横版日常 · 0:08 · 情绪向，慢镜头</span>
+              </figcaption>
+            </figure>
+            <p class="video-note">视频做了很多，这里只放 4 条代表性的：前两条聚焦赛事关键内容，后两条是跟热点做的日常唯美向。点开才加载，不占页面。</p>
+            <div class="video-tags">
+              <span>分镜脚本</span><span>定关键帧</span><span>图生视频</span><span>配音与字幕</span>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section class="case-node focus-panel is-version" aria-labelledby="daily-wechat">
