@@ -652,8 +652,7 @@ const DATA = {
           <span class="focus-kicker">03 / 公众号图文</span>
           <div>
             <h4 id="daily-wechat">官网讲改了什么，公众号讲现在能拿到什么</h4>
-            <p>同一个资料片是两套写法。官网新闻交代版本里改了什么，公众号的读者更关心现在能白拿什么。十周年这篇我把上线时间「<strong>12 月 17 日</strong>」直接写进标题，开头先给三件确定的事——<strong>30 多件</strong>往期时装免费自选、最高 <strong>2,880 元宝</strong>、新外观首购 <strong>3.3 折</strong>，再一段一段往下讲：新场景、20v20 跨服团战、S4 守城，最后落到「12 月 17 日见」。</p>
-            <p>排版走账号的固定模板：顶部关注引导、分段色块标题、大图、文末二维码。我只改内容层，不动版式——位置固定，读者每次打开都知道上哪找奖励。</p>
+            <p>官网交代版本改了什么，公众号只讲现在能白拿什么。上线时间写进标题，开头一次给完：<strong>30 多件</strong>往期时装免费自选、<strong>2,880 元宝</strong>、新外观首购 <strong>3.3 折</strong>。</p>
           </div>
         </header>
         <div class="case-media is-pair">
@@ -672,25 +671,25 @@ const DATA = {
           <div class="cover-stack">
             <figure class="case-cover">
               <a class="cover-frame" href="assets/case/cover-classic.jpg" data-shot>
-                <img src="assets/previews/cover-classic.webp?v=gzh4" data-original-src="assets/case/cover-classic.jpg" alt="经典服更新公告封面：水墨岩壁前的白发角色与金字更新公告" width="500" height="212" loading="lazy" decoding="async" />
+                <img src="assets/previews/cover-classic.webp?v=gzh4" data-original-src="assets/case/cover-classic.jpg" alt="手游经典服更新公告封面：水墨岩壁前的白发角色与金字更新公告" width="500" height="212" loading="lazy" decoding="async" />
               </a>
-              <figcaption>经典服 · 更新公告</figcaption>
+              <figcaption>手游 · 经典服公告</figcaption>
             </figure>
             <figure class="case-cover">
               <a class="cover-frame" href="assets/case/cover-gold.jpg" data-shot>
-                <img src="assets/previews/cover-gold.webp?v=gzh4" data-original-src="assets/case/cover-gold.jpg" alt="黄金战服更新公告封面：深空紫蓝背景下的青发角色" width="500" height="212" loading="lazy" decoding="async" />
+                <img src="assets/previews/cover-gold.webp?v=gzh4" data-original-src="assets/case/cover-gold.jpg" alt="手游黄金战服更新公告封面：深空紫蓝背景下的青发角色" width="500" height="212" loading="lazy" decoding="async" />
               </a>
-              <figcaption>黄金战服 · 更新公告</figcaption>
+              <figcaption>手游 · 黄金战服公告</figcaption>
             </figure>
             <figure class="case-cover">
               <a class="cover-frame" href="assets/case/cover-mobile.jpg" data-shot>
                 <img src="assets/previews/cover-mobile.webp?v=gzh4" data-original-src="assets/case/cover-mobile.jpg" alt="手游节日版本更新公告封面：万圣节夜色与南瓜灯" width="500" height="212" loading="lazy" decoding="async" />
               </a>
-              <figcaption>手游 · 节日版本更新公告</figcaption>
+              <figcaption>手游 · 节日版本公告</figcaption>
             </figure>
           </div>
         </div>
-        <p class="case-detail-text">封面按线分开：经典服是水墨岩壁配金，黄金战服换成深空紫蓝，手游节日版本走万圣节的暖色。同样是「更新公告」四个字，三张摆在一起不看字也知道是哪条线。</p>
+        <p class="case-detail-text">三张是同一个手游、三个服的公告，按服换色：经典服水墨配金，黄金战服深空紫蓝，节日版本万圣暖调。</p>
         <div class="case-stats">
           <span><b>12 月 17 日</b>资料片上线</span>
           <span><b>30+ 件</b>往期外观自选</span>
