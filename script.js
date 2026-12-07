@@ -725,9 +725,56 @@ const DATA = {
         </div>
       </section>
 
+      <section class="case-node focus-panel is-version" aria-labelledby="daily-visual">
+        <header class="case-node-head">
+          <span class="focus-kicker">04 / 视觉物料</span>
+          <div>
+            <h4 id="daily-visual">视觉物料</h4>
+          </div>
+        </header>
+        <div class="vision-grid">
+            <figure class="vision-item">
+              <a class="vision-frame" href="assets/case/vision-1.jpg" data-shot>
+                <img src="assets/previews/vision-1.webp" data-original-src="assets/case/vision-1.jpg" width="1600" height="900" alt="十周年主视觉：「十载无双踏歌行」资料片头图" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>十周年主视觉：「十载无双踏歌行」资料片头图</figcaption>
+            </figure>
+            <figure class="vision-item">
+              <a class="vision-frame" href="assets/case/vision-2.jpg" data-shot>
+                <img src="assets/previews/vision-2.webp" data-original-src="assets/case/vision-2.jpg" width="1600" height="900" alt="双十一主视觉：直播福利节 · 双十一限定" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>双十一主视觉：直播福利节 · 双十一限定</figcaption>
+            </figure>
+            <figure class="vision-item">
+              <a class="vision-frame" href="assets/case/vision-3.jpg" data-shot>
+                <img src="assets/previews/vision-3.webp" data-original-src="assets/case/vision-3.jpg" width="1357" height="764" alt="专服 H5 主视觉：新区预约页头图" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>专服 H5 主视觉：新区预约页头图</figcaption>
+            </figure>
+            <figure class="vision-item">
+              <a class="vision-frame" href="assets/case/vision-4.jpg" data-shot>
+                <img src="assets/previews/vision-4.webp" data-original-src="assets/case/vision-4.jpg" width="1600" height="900" alt="资料片 KV：「万国霸业」11.13 上线" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>资料片 KV：「万国霸业」11.13 上线</figcaption>
+            </figure>
+            <figure class="vision-item">
+              <a class="vision-frame" href="assets/case/vision-5.jpg" data-shot>
+                <img src="assets/previews/vision-5.webp" data-original-src="assets/case/vision-5.jpg" width="1000" height="425" alt="直播预告横版：11.27 抖音官号直播" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>直播预告横版：11.27 抖音官号直播</figcaption>
+            </figure>
+            <figure class="vision-item">
+              <a class="vision-frame" href="assets/case/vision-6.jpg" data-shot>
+                <img src="assets/previews/vision-6.webp" data-original-src="assets/case/vision-6.jpg" width="1000" height="425" alt="带货封面：好物 2 折起 · 零门槛抽大奖" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>带货封面：好物 2 折起 · 零门槛抽大奖</figcaption>
+            </figure>
+        </div>
+      </section>
+
       <section class="case-node focus-panel is-live" aria-labelledby="daily-data">
         <header class="case-node-head">
-          <span class="focus-kicker">04 / 半年数据</span>
+          <span class="focus-kicker">05 / 半年数据</span>
           <div>
             <h4 id="daily-data">半年下来，官号粉丝涨了 <strong>12%</strong></h4>
             <p>把六个月的数据放在一起看：端手游两个官号合计播放与曝光 <strong>17w+</strong>，粉丝从 <strong>4.75 万</strong> 涨到 <strong>5.33 万</strong>，净增 <strong>5,800+</strong>，整体增幅 <strong>+12%</strong>。分渠道看，端游涨得更快，半年 <strong>+24%</strong>；手游是 <strong>+4.1%</strong>。</p>
