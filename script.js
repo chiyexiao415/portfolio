@@ -606,7 +606,7 @@ const DATA = {
 
       <p class="case-detail-kicker">网易互娱《大唐无双》· 日常官号运营</p>
       <h3 class="case-detail-title">官网、公众号、抖音，每天都要出新东西</h3>
-      <p class="case-detail-lead">日常内容的量比项目稿大得多，节奏也快。写稿和做视频这两块最重复，我把它们各拆成一条固定流程：模型出草稿，我定方向和口径，最后人工核对。结果是新闻稿单篇 <strong>48 小时 → 12 小时</strong>，视频单条 <strong>3 小时 → 1.5 小时</strong>。公众号图文按活动节点单独做。</p>
+      <p class="case-detail-lead">日常内容跟项目稿不是一回事：一天要出好几条，写稿和做视频最费时间，也最容易重复。这两块我各固定了一套流程——模型先出草稿，方向我定，最后人工再过一遍。新闻稿从一篇 <strong>48 小时压到 12 小时</strong>，视频从 <strong>3 小时压到 1.5 小时</strong>。公众号的图文按活动节点另外排。</p>
 
       <div class="case-stats">
         <span><b>48h → 12h</b>单篇新闻稿</span>
@@ -619,14 +619,29 @@ const DATA = {
           <span class="focus-kicker">01 / 抖音官号视频</span>
           <div>
             <h4 id="daily-video">先定帧，再做图生视频</h4>
-            <p>官号视频要日更，画面里出现的活动、时间、奖励都不能错。直接文生视频是抽卡，十条里能用一两条；我把顺序反过来——先让模型出大纲和分镜，我审完改定关键帧，再拿定稿的图去做图生视频。画面先定住，动起来才不会跑偏。</p>
-            <p>风格按业务线分开：端游赛事走 PVP，硬光、高对比、快剪，封面要有冲突感；手游日常走情绪，柔光、低饱和、慢镜头，封面看氛围不看信息量。两套逻辑分别写进提示词模板，换项目不用从头摸索。</p>
+            <p>官号要日更，画面里出现的活动时间、奖励、角色一个都不能错。直接让模型文生视频，十条能用的也就一两条，剩下全靠重开。我把顺序倒过来：先让它出大纲和分镜，我删掉不对的，再逐张改关键帧，定稿了才拿去做图生视频。画面先准，再谈动。</p>
+            <p>风格分两条线。端游赛事要狠，硬光、高对比、快剪，封面第一眼得有冲突；手游日常要软，柔光、低饱和、慢一点，封面看氛围，信息少点也没关系。两套提示词分开存着，换项目改几个词就能接着用。</p>
           </div>
         </header>
         <div class="case-stats">
           <span><b>95%</b>成片合格率</span>
           <span><b>1.5h</b>单条制作（原 3h）</span>
           <span><b>2</b>套风格模板</span>
+        </div>
+
+        <div class="kf-row">
+          <figure class="kf-card">
+            <a class="shot-frame" href="assets/case/keyframe-1.jpg" data-shot>
+              <img src="assets/previews/keyframe-1.webp" data-original-src="assets/case/keyframe-1.jpg" alt="潜龙争霸赛收官首帧：五名角色站在舞台中央，画面写着喜茶小队登顶" width="1152" height="648" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>首帧 01 · 潜龙收官</b><span>先把夺冠画面定住，再拿这张图去生视频</span></figcaption>
+          </figure>
+          <figure class="kf-card">
+            <a class="shot-frame" href="assets/case/keyframe-2.jpg" data-shot>
+              <img src="assets/previews/keyframe-2.webp" data-original-src="assets/case/keyframe-2.jpg" alt="悬空战场首帧：锁链吊起的石台上多人交战，紫色雷电劈下" width="1152" height="648" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><b>首帧 02 · 悬空战场</b><span>同一个流程出的图，构图先定，动效后加</span></figcaption>
+          </figure>
         </div>
 
         <div class="video-wall">
