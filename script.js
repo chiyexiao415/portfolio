@@ -614,26 +614,9 @@ const DATA = {
         <span><b>1 天内</b>热点稿从选题到发布</span>
       </div>
 
-      <section class="case-node focus-panel is-live" aria-labelledby="daily-copy">
-        <header class="case-node-head">
-          <span class="focus-kicker">01 / 官网新闻</span>
-          <div>
-            <h4 id="daily-copy">骨架交给模型，判断留给人</h4>
-            <p>日常新闻稿的时间大多花在信息核对和格式搬运上，真正写的部分不多。我先让模型从更新日志、策划案里抽出信息骨架——改动点、时间、数值、活动规则，保证不漏；再按过往新闻的语气和结构重写一遍。标题和导语我自己改，这两处决定有没有人点进来。</p>
-            <p>人名、时间、金额一律回原文逐条核对，不让模型代劳。发布环节借 AI 辅助直接编辑、存进官网，按历史新闻格式自动排版，省掉反复调格式。</p>
-            <p>热点跟进也走这条线：窗口常常只有一两天，素材让 AI 先出，从看到热点到发出稿子能压到 <strong>1 天</strong> 内，不用等排期排到热度过去。</p>
-          </div>
-        </header>
-        <div class="case-stats">
-          <span><b>12h</b>单篇成稿（原 48h）</span>
-          <span><b>50+ 篇</b>热点稿</span>
-          <span><b>100 万+</b>热点内容曝光</span>
-        </div>
-      </section>
-
       <section class="case-node focus-panel is-version" aria-labelledby="daily-video">
         <header class="case-node-head">
-          <span class="focus-kicker">02 / 抖音官号视频</span>
+          <span class="focus-kicker">01 / 抖音官号视频</span>
           <div>
             <h4 id="daily-video">先定帧，再做图生视频</h4>
             <p>官号视频要日更，画面里出现的活动、时间、奖励都不能错。直接文生视频是抽卡，十条里能用一两条；我把顺序反过来——先让模型出大纲和分镜，我审完改定关键帧，再拿定稿的图去做图生视频。画面先定住，动起来才不会跑偏。</p>
@@ -649,10 +632,9 @@ const DATA = {
 
       <section class="case-node focus-panel is-version" aria-labelledby="daily-wechat">
         <header class="case-node-head">
-          <span class="focus-kicker">03 / 公众号图文</span>
+          <span class="focus-kicker">02 / 图文与封面</span>
           <div>
-            <h4 id="daily-wechat">官网讲改了什么，公众号讲现在能拿到什么</h4>
-            <p>官网交代版本改了什么，公众号只讲现在能白拿什么。上线时间写进标题，开头一次给完：<strong>30 多件</strong>往期时装免费自选、<strong>2,880 元宝</strong>、新外观首购 <strong>3.3 折</strong>。</p>
+            <h4 id="daily-wechat">公众号与封面</h4>
           </div>
         </header>
         <div class="case-media is-pair">
@@ -689,7 +671,6 @@ const DATA = {
             </figure>
           </div>
         </div>
-        <p class="case-detail-text">三张是同一个手游、三个服的公告，按服换色：经典服水墨配金，黄金战服深空紫蓝，节日版本万圣暖调。</p>
         <div class="case-stats">
           <span><b>12 月 17 日</b>资料片上线</span>
           <span><b>30+ 件</b>往期外观自选</span>
@@ -700,7 +681,7 @@ const DATA = {
 
       <section class="case-node focus-panel is-live" aria-labelledby="daily-data">
         <header class="case-node-head">
-          <span class="focus-kicker">04 / 半年数据</span>
+          <span class="focus-kicker">03 / 半年数据</span>
           <div>
             <h4 id="daily-data">半年下来，官号粉丝涨了 <strong>12%</strong></h4>
             <p>把六个月的数据放在一起看：端手游两个官号合计播放与曝光 <strong>17w+</strong>，粉丝从 <strong>4.75 万</strong> 涨到 <strong>5.33 万</strong>，净增 <strong>5,800+</strong>，整体增幅 <strong>+12%</strong>。分渠道看，端游涨得更快，半年 <strong>+24%</strong>；手游是 <strong>+4.1%</strong>。</p>
