@@ -3091,3 +3091,81 @@ html[data-theme="light"] .case-longfig figcaption b { color: #241f1a; }
 @media (max-width: 640px) {
   .vision-grid { grid-template-columns: 1fr; }
 }
+
+/* =========================================================
+   背景质感：暖底 + 双光晕 + 细网格 + 颗粒
+   ========================================================= */
+
+/* 深色：暖中性底，青绿主光 + 琥珀副光 */
+body::before {
+  background:
+    radial-gradient(1180px 720px at 82% -14%, rgba(111, 240, 201, .13), transparent 62%),
+    radial-gradient(980px 660px at -4% 106%, rgba(255, 168, 110, .09), transparent 64%),
+    radial-gradient(150% 130% at 50% 40%, #0c1014 34%, #06080b 100%);
+}
+body::after {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+    linear-gradient(rgba(150, 205, 225, .022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(150, 205, 225, .022) 1px, transparent 1px);
+  background-size: 180px 180px, 44px 44px, 44px 44px;
+  mask-image: radial-gradient(ellipse 78% 68% at 50% 42%, rgba(0, 0, 0, .95), transparent 92%);
+}
+
+/* 详情页：同一套底，别用纯色盖住 */
+.view {
+  background:
+    radial-gradient(1100px 640px at 86% -10%, rgba(111, 240, 201, .12), transparent 60%),
+    radial-gradient(920px 600px at 0% 106%, rgba(255, 168, 110, .075), transparent 62%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E"),
+    linear-gradient(rgba(150, 205, 225, .02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(150, 205, 225, .02) 1px, transparent 1px),
+    radial-gradient(150% 130% at 50% 36%, #0c1116 34%, #070a0d 100%);
+  background-size: auto, auto, 180px 180px, 44px 44px, 44px 44px, auto;
+}
+
+/* 亮色：米纸底 + 青绿与陶土光晕 */
+html[data-theme="light"] body::before {
+  background:
+    radial-gradient(1100px 680px at 84% -12%, rgba(13, 111, 92, .11), transparent 62%),
+    radial-gradient(900px 620px at -2% 104%, rgba(184, 88, 44, .09), transparent 64%),
+    radial-gradient(150% 120% at 50% 40%, transparent 56%, rgba(52, 40, 28, .14) 100%),
+    linear-gradient(180deg, #f9f4ec, #ece3d4);
+}
+html[data-theme="light"] body::after {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E"),
+    linear-gradient(rgba(60, 48, 36, .03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(60, 48, 36, .03) 1px, transparent 1px);
+  background-size: 180px 180px, 44px 44px, 44px 44px;
+  mask-image: radial-gradient(ellipse 78% 68% at 50% 42%, rgba(0, 0, 0, .9), transparent 92%);
+}
+html[data-theme="light"] .view {
+  background:
+    radial-gradient(1100px 640px at 86% -10%, rgba(13, 111, 92, .10), transparent 62%),
+    radial-gradient(920px 600px at 0% 104%, rgba(184, 88, 44, .08), transparent 64%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E"),
+    linear-gradient(rgba(60, 48, 36, .028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(60, 48, 36, .028) 1px, transparent 1px),
+    linear-gradient(180deg, #f8f2e8, #eae1d1);
+  background-size: auto, auto, 180px 180px, 44px 44px, 44px 44px, auto;
+}
+html[data-theme="light"] .view-topbar { background: rgba(248, 243, 234, .78); }
+
+/* 面板与背景统一：暖纸上的卡偏米白，暗底卡降饱和，加一点纵深 */
+.case-node.focus-panel { box-shadow: 0 26px 64px -46px rgba(0, 0, 0, .6); }
+.focus-panel.is-version { --focus-base: #131e25; --focus-end: #192b35; }
+html[data-theme="light"] .case-node.focus-panel {
+  box-shadow: 0 22px 54px -42px rgba(60, 48, 36, .42);
+}
+html[data-theme="light"] .focus-panel.is-version {
+  --focus-base: #f4f2ea;
+  --focus-end: #e6ede9;
+  --focus-line: #a9c0b9;
+  --focus-card: #fcfbf6;
+}
+html[data-theme="light"] .focus-panel.is-live {
+  --focus-base: #fbf2e8;
+  --focus-end: #f2e2d3;
+  --focus-card: #fffbf5;
+}
