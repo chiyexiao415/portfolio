@@ -1040,67 +1040,42 @@ const DATA = {
         </div>
       </section>
 
-      <section class="case-node">
-        <header class="case-node-head">
-          <time class="case-node-date" datetime="2026-11-22">11.22</time>
-          <div>
-            <h4>线下总决赛</h4>
-            <p>5V5 总决赛在广州网易园区举行。我跟进场馆主视觉、对阵大屏，以及赛后展示胜利队伍和冠军的 KV。</p>
-          </div>
-        </header>
-        <div style="max-width: 680px; margin-bottom: 20px; --photo-height: clamp(175px, 35vw, 260px);">
-          <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin-bottom: 10px;">
-            <h5 id="finale-photos-title" class="case-tag">总决赛现场 · 3 张</h5>
-            <span class="case-detail-text" style="font-size: 12px;">← 左右滑动 → · 点图放大</span>
-          </div>
-          <div role="region" aria-labelledby="finale-photos-title" tabindex="0" style="display: flex; gap: 12px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent;">
-            <figure class="case-shot" style="flex: 0 0 82%; max-width: 460px; scroll-snap-align: start;">
-              <a class="shot-frame" href="assets/case/finale-stage.jpg" data-shot>
-                <img src="assets/previews/finale-stage.webp" data-original-src="assets/case/finale-stage.jpg" alt="潜龙争霸赛总决赛舞台全景与大屏主视觉" width="1000" height="563" loading="lazy" decoding="async" style="height: var(--photo-height); object-fit: contain; background: #0b1117;" />
-              </a>
-              <figcaption><b>01 / 03</b><span>舞台全景</span></figcaption>
-            </figure>
-            <figure class="case-shot" style="flex: 0 0 82%; max-width: 460px; scroll-snap-align: start;">
-              <a class="shot-frame" href="assets/case/finale-trophy.jpg" data-shot>
-                <img src="assets/previews/finale-trophy.webp" data-original-src="assets/case/finale-trophy.jpg" alt="潜龙争霸赛现场奖杯特写" width="1000" height="1333" loading="lazy" decoding="async" style="height: var(--photo-height); object-fit: contain; background: #0b1117;" />
-              </a>
-              <figcaption><b>02 / 03</b><span>奖杯特写</span></figcaption>
-            </figure>
-            <figure class="case-shot" style="flex: 0 0 82%; max-width: 460px; scroll-snap-align: start;">
-              <a class="shot-frame" href="assets/case/finale-champion.jpg" data-shot>
-                <img src="assets/previews/finale-champion.webp" data-original-src="assets/case/finale-champion.jpg" alt="总决赛冠军揭晓时的大屏和舞台烟雾效果" width="1000" height="750" loading="lazy" decoding="async" style="height: var(--photo-height); object-fit: contain; background: #0b1117;" />
-              </a>
-              <figcaption><b>03 / 03</b><span>冠军揭晓</span></figcaption>
-            </figure>
-          </div>
-        </div>
-        <div class="case-media is-narrow" style="max-width: min(680px, 90%);">
-          <figure class="case-shot is-scroll">
-            <div class="shot-box">
-              <div class="shot-frame" tabindex="0" role="region" aria-label="线下场馆与主视觉，可上下滚动" style="max-height: clamp(380px, 46vw, 480px);">
-                <img src="assets/previews/offline.webp" data-original-src="assets/case/offline.jpg" alt="潜龙争霸赛线下总决赛场馆与主视觉" width="1000" height="1687" loading="lazy" decoding="async" />
-              </div>
-              <span class="shot-hint">图内可上下滚动</span>
-            </div>
-            <figcaption>
-              <b>线下总决赛物料</b>
-              <span>场馆主视觉、对阵大屏、冠军与胜利 KV</span>
-              <a class="shot-open" href="assets/case/offline.jpg" target="_blank" rel="noopener">原图 ↗</a>
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="case-node case-split" aria-labelledby="koc-offline">
+      <section class="case-node" aria-labelledby="finale-title">
+        <div class="case-split">
         <div class="case-split-copy">
           <header class="case-node-head">
             <time class="case-node-date" datetime="2026-11-22">11.22</time>
             <div>
-              <h4 id="koc-offline">把达人请到现场，链路只有五步</h4>
-              <p>达人线下赛和 5V5 总决赛用同一个场馆，节奏更碎：名单、行程、到位、发稿、结算都压在两三天里跑完。我把每一步要确认的东西提前列成清单，现场只按清单走。</p>
+              <h4 id="finale-title">线下总决赛与达人场</h4>
+              <p>5V5 总决赛在广州网易园区举行，我跟进场馆主视觉、对阵大屏和赛后 KV。达人线下赛用同一个场馆，节奏更碎：名单、行程、到位、发稿、结算都压在两三天里跑完。</p>
             </div>
           </header>
-          <p class="case-split-note">名单、行程、素材、结算各自认一个人，现场出问题能立刻对上是谁的事。</p>
+          <div style="--photo-height: clamp(140px, 22vw, 190px); margin-bottom: 18px;">
+            <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin-bottom: 8px;">
+              <h5 id="finale-photos-title" class="case-tag">总决赛现场 · 3 张</h5>
+              <span class="case-detail-text" style="font-size: 11.5px;">← 左右滑动 → · 点图放大</span>
+            </div>
+            <div role="region" aria-labelledby="finale-photos-title" tabindex="0" style="display: flex; gap: 10px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding-bottom: 6px; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent;">
+              <figure class="case-shot" style="flex: 0 0 78%; max-width: 420px; scroll-snap-align: start;">
+                <a class="shot-frame" href="assets/case/finale-stage.jpg" data-shot>
+                  <img src="assets/previews/finale-stage.webp" data-original-src="assets/case/finale-stage.jpg" alt="潜龙争霸赛总决赛舞台全景与大屏主视觉" width="1000" height="563" loading="lazy" decoding="async" style="height: var(--photo-height); object-fit: contain; background: #0b1117;" />
+                </a>
+                <figcaption><b>01 / 03</b><span>舞台全景</span></figcaption>
+              </figure>
+              <figure class="case-shot" style="flex: 0 0 78%; max-width: 420px; scroll-snap-align: start;">
+                <a class="shot-frame" href="assets/case/finale-trophy.jpg" data-shot>
+                  <img src="assets/previews/finale-trophy.webp" data-original-src="assets/case/finale-trophy.jpg" alt="潜龙争霸赛现场奖杯特写" width="1000" height="1333" loading="lazy" decoding="async" style="height: var(--photo-height); object-fit: contain; background: #0b1117;" />
+                </a>
+                <figcaption><b>02 / 03</b><span>奖杯特写</span></figcaption>
+              </figure>
+              <figure class="case-shot" style="flex: 0 0 78%; max-width: 420px; scroll-snap-align: start;">
+                <a class="shot-frame" href="assets/case/finale-champion.jpg" data-shot>
+                  <img src="assets/previews/finale-champion.webp" data-original-src="assets/case/finale-champion.jpg" alt="总决赛冠军揭晓时的大屏和舞台烟雾效果" width="1000" height="750" loading="lazy" decoding="async" style="height: var(--photo-height); object-fit: contain; background: #0b1117;" />
+                </a>
+                <figcaption><b>03 / 03</b><span>冠军揭晓</span></figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
         <ol class="case-flow" aria-label="达人线下赛链路">
           <li>
@@ -1129,6 +1104,20 @@ const DATA = {
             <p>内容归档、数据汇总、按条结算，合适的留进下次名单。</p>
           </li>
         </ol>
+        </div>
+        <figure class="case-shot is-scroll">
+            <div class="shot-box">
+              <div class="shot-frame" tabindex="0" role="region" aria-label="线下场馆与主视觉，可上下滚动" style="max-height: clamp(240px, 30vw, 330px);">
+                <img src="assets/previews/offline.webp" data-original-src="assets/case/offline.jpg" alt="潜龙争霸赛线下总决赛场馆与主视觉" width="1000" height="1687" loading="lazy" decoding="async" />
+              </div>
+              <span class="shot-hint">图内可上下滚动</span>
+            </div>
+            <figcaption>
+              <b>线下总决赛物料</b>
+              <span>场馆主视觉、对阵大屏、冠军与胜利 KV</span>
+              <a class="shot-open" href="assets/case/offline.jpg" target="_blank" rel="noopener">原图 ↗</a>
+            </figcaption>
+        </figure>
       </section>
 
       <h4 class="case-subhead">新服配套物料</h4>
