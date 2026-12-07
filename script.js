@@ -757,13 +757,13 @@ const DATA = {
               </a>
               <figcaption>资料片 KV：「万国霸业」11.13 上线</figcaption>
             </figure>
-            <figure class="vision-item">
+            <figure class="vision-item is-left">
               <a class="vision-frame" href="assets/case/vision-5.jpg" data-shot>
                 <img src="assets/previews/vision-5.webp" data-original-src="assets/case/vision-5.jpg" width="1000" height="425" alt="直播预告横版：11.27 抖音官号直播" loading="lazy" decoding="async" />
               </a>
               <figcaption>直播预告横版：11.27 抖音官号直播</figcaption>
             </figure>
-            <figure class="vision-item">
+            <figure class="vision-item is-left">
               <a class="vision-frame" href="assets/case/vision-6.jpg" data-shot>
                 <img src="assets/previews/vision-6.webp" data-original-src="assets/case/vision-6.jpg" width="1000" height="425" alt="带货封面：好物 2 折起 · 零门槛抽大奖" loading="lazy" decoding="async" />
               </a>
