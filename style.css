@@ -120,22 +120,22 @@ body::after {
   justify-content: space-between;
   align-items: center;
   font-family: ui-monospace, Consolas, monospace;
-  font-size: 11px;
-  letter-spacing: .16em;
+  font-size: 11.5px;
+  letter-spacing: .2em;
   color: var(--dim);
-  padding-bottom: 14px;
+  padding-bottom: 16px;
   border-bottom: 1px solid var(--line);
 }
 .hud-left { display: flex; align-items: center; gap: 12px; }
 .dot {
   width: 6px; height: 6px; border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 10px var(--accent);
+  box-shadow: 0 0 10px var(--accent), 0 0 0 3px color-mix(in srgb, var(--accent) 16%, transparent);
   animation: pulse 2.4s infinite;
 }
 @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.35} }
-.hud-name { color: var(--text); }
-.hud-status { color: var(--accent); }
+.hud-name { color: var(--text); font-weight: 600; letter-spacing: .22em; }
+.hud-status { color: var(--accent); letter-spacing: .18em; }
 .hud-right { display: flex; align-items: center; gap: 16px; }
 .theme-toggle {
   background: transparent;
@@ -206,9 +206,9 @@ html[data-theme="light"] .menu-item { border-bottom-color: rgba(60, 48, 36, .08)
 html[data-theme="light"] .view {
   background:
     radial-gradient(1100px 700px at 78% -8%, rgba(120, 170, 150, .18), transparent 60%),
-    linear-gradient(180deg, #e9e0d0, #dbd1c0);
+    linear-gradient(180deg, #f0eade, #e6ded1);
 }
-html[data-theme="light"] .view-topbar { background: rgba(232, 223, 208, .92); }
+html[data-theme="light"] .view-topbar { background: rgba(240, 234, 222, .9); }
 html[data-theme="light"] #viewClose,
 html[data-theme="light"] .theme-toggle { color: #5c5347; }
 html[data-theme="light"] .view-idx { color: rgba(60, 48, 36, .2); }
@@ -373,11 +373,22 @@ html[data-theme="light"] .view-head h2 { letter-spacing: .1em; }
 /* 菜单 */
 .menu { min-width: 0; }
 .menu-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
   font-family: ui-monospace, Consolas, monospace;
-  font-size: 10px;
-  letter-spacing: .28em;
+  font-size: 11.5px;
+  letter-spacing: .3em;
   color: var(--dim);
-  margin-bottom: 20px;
+  margin-bottom: 22px;
+}
+.menu-label::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  background: var(--accent);
+  transform: rotate(45deg);
+  opacity: .75;
 }
 .menu-label span { opacity: .5; letter-spacing: .1em; }
 #menuList { list-style: none; }
@@ -408,10 +419,10 @@ html[data-theme="light"] .view-head h2 { letter-spacing: .1em; }
 .menu-detail { display: none; }
 .menu-item .en {
   font-family: ui-monospace, Consolas, monospace;
-  font-size: 10px;
-  letter-spacing: .22em;
+  font-size: 11px;
+  letter-spacing: .18em;
   color: var(--dim);
-  opacity: .55;
+  opacity: .72;
 }
 .menu-item::before {
   content: "";
@@ -500,12 +511,22 @@ html[data-theme="light"] .view-head h2 { letter-spacing: .1em; }
 }
 .hero-eyebrow {
   font-family: ui-monospace, Consolas, monospace;
-  font-size: 10px;
-  letter-spacing: .28em;
+  font-size: 11.5px;
+  letter-spacing: .3em;
   color: var(--dim);
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 .hero-eyebrow span { opacity: .5; }
+.hero-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 1px;
+  margin-right: 10px;
+  vertical-align: 4px;
+  background: currentColor;
+  opacity: .38;
+}
 .hero h1 {
   font-size: clamp(44px, 6vw, 76px);
   font-weight: 500;
@@ -645,13 +666,29 @@ html[data-theme="light"] .view-head h2 { letter-spacing: .1em; }
 }
 
 .hint {
-  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   font-family: ui-monospace, Consolas, monospace;
-  font-size: 10px;
-  letter-spacing: .24em;
-  color: rgba(125, 143, 160, 0.7);
-  padding-top: 10px;
+  font-size: 11.5px;
+  letter-spacing: .12em;
+  color: var(--dim);
+  padding-top: 12px;
 }
+.hint kbd {
+  font: inherit;
+  font-size: 10.5px;
+  letter-spacing: .08em;
+  padding: 2px 6px 3px;
+  margin: 0 5px 0 8px;
+  border: 1px solid var(--line);
+  border-bottom-color: color-mix(in srgb, var(--text) 26%, transparent);
+  border-radius: 3px;
+  color: var(--text);
+  background: color-mix(in srgb, var(--text) 7%, transparent);
+}
+.hint i { font-style: normal; opacity: .35; margin: 0 4px; }
+html[data-theme="dark"] .hint kbd { border-bottom-color: rgba(255, 255, 255, .22); }
 
 /* ---------- 内容页（整页） ---------- */
 .view {
@@ -695,8 +732,8 @@ html[data-theme="light"] .view-head h2 { letter-spacing: .1em; }
 #viewClose:hover { color: var(--accent); border-color: var(--line-strong); }
 .view-crumb {
   font-family: ui-monospace, Consolas, monospace;
-  font-size: 10px;
-  letter-spacing: .22em;
+  font-size: 11.5px;
+  letter-spacing: .2em;
   color: var(--dim);
 }
 .view-crumb span { opacity: .4; margin: 0 4px; }
@@ -798,7 +835,7 @@ html[data-theme="light"] .view-head h2 { letter-spacing: .1em; }
   left: 0; top: 0;
   width: 2px; height: 0;
   background: var(--accent);
-  box-shadow: 0 0 10px var(--accent);
+  box-shadow: 0 0 10px var(--accent), 0 0 0 3px color-mix(in srgb, var(--accent) 16%, transparent);
   transition: height .35s ease;
 }
 .quest-card:hover { border-color: var(--line-strong); transform: translateX(4px); }
@@ -3130,13 +3167,13 @@ html[data-theme="light"] body::before {
     radial-gradient(1100px 680px at 84% -12%, rgba(13, 111, 92, .11), transparent 62%),
     radial-gradient(900px 620px at -2% 104%, rgba(184, 88, 44, .09), transparent 64%),
     radial-gradient(150% 120% at 50% 40%, transparent 56%, rgba(52, 40, 28, .14) 100%),
-    linear-gradient(180deg, #f9f4ec, #ece3d4);
+    linear-gradient(180deg, #faf5ed, #e9dfcd);
 }
 html[data-theme="light"] body::after {
   background-image:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E"),
-    linear-gradient(rgba(60, 48, 36, .03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(60, 48, 36, .03) 1px, transparent 1px);
+    linear-gradient(rgba(60, 48, 36, .055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(60, 48, 36, .055) 1px, transparent 1px);
   background-size: 180px 180px, 44px 44px, 44px 44px;
   mask-image: radial-gradient(ellipse 78% 68% at 50% 42%, rgba(0, 0, 0, .9), transparent 92%);
 }
@@ -3147,10 +3184,10 @@ html[data-theme="light"] .view {
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E"),
     linear-gradient(rgba(60, 48, 36, .028) 1px, transparent 1px),
     linear-gradient(90deg, rgba(60, 48, 36, .028) 1px, transparent 1px),
-    linear-gradient(180deg, #efe7d7, #dcd0bc);
+    linear-gradient(180deg, #f8f2e8, #eae1d1);
   background-size: auto, auto, 180px 180px, 44px 44px, 44px 44px, auto;
 }
-html[data-theme="light"] .view-topbar { background: rgba(238, 230, 216, .82); }
+html[data-theme="light"] .view-topbar { background: rgba(248, 243, 234, .78); }
 
 /* 面板与背景统一：暖纸上的卡偏米白，暗底卡降饱和，加一点纵深 */
 .case-node.focus-panel { box-shadow: 0 26px 64px -46px rgba(0, 0, 0, .6); }
@@ -3514,3 +3551,14 @@ html[data-theme="light"] .case-flow li::before {
   .ledger-figures { grid-column: 2; margin-top: 14px; }
 }
 
+
+/* 主界面纸底：光晕 + 纸纹 + 暗角，不铺网格 */
+html[data-theme="light"] #app {
+  background:
+    radial-gradient(1000px 620px at 84% -10%, rgba(13, 111, 92, .085), transparent 62%),
+    radial-gradient(820px 560px at 0% 106%, rgba(184, 88, 44, .06), transparent 66%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+    radial-gradient(135% 105% at 52% 38%, transparent 56%, rgba(52, 40, 28, .11) 100%),
+    linear-gradient(180deg, #faf5ee, #eae1d1);
+  background-size: auto, auto, 180px 180px, auto, auto;
+}

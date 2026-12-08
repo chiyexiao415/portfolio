@@ -13,7 +13,7 @@
   })();
 </script>
 <title>陈宇萱 · PLAYER FILE</title>
-<link rel="stylesheet" href="style.css?v=rose-garden58" />
+<link rel="stylesheet" href="style.css?v=rose-garden59" />
 </head>
 <body>
 
@@ -108,7 +108,7 @@
     </div>
   </section>
 
-  <footer class="hint">↑↓ 选择 · ENTER 进入 · ESC 返回</footer>
+  <footer class="hint"><kbd>↑↓</kbd> 选择<i>·</i><kbd>ENTER</kbd> 进入<i>·</i><kbd>ESC</kbd> 返回</footer>
 </main>
 
 <!-- 内容页面 -->
@@ -163,7 +163,7 @@
   (() => {
     const refresh = new URLSearchParams(location.search).get("v");
     const siteScript = document.createElement("script");
-    const hostedScript = `script.js?v=rose-garden58${refresh ? `&refresh=${encodeURIComponent(refresh)}` : ""}`;
+    const hostedScript = `script.js?v=rose-garden59${refresh ? `&refresh=${encodeURIComponent(refresh)}` : ""}`;
     siteScript.src = location.protocol === "file:" ? "script.js" : hostedScript;
     document.body.append(siteScript);
   })();
