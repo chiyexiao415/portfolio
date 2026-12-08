@@ -1546,9 +1546,42 @@ const DATA = {
         </div>
       </section>
 
-      <section class="case-node" aria-labelledby="rose-result-title">
+      <section class="case-node" aria-labelledby="rose-code-title">
         <header class="case-node-head">
           <span class="case-node-date">07</span>
+          <div>
+            <h4 id="rose-code-title">这五千行里，挑一段能看懂的</h4>
+            <p>网页版和手机上打开时，虚拟摇杆不是我在场景里一个个摆的，是脚本判断完自己挂上去的。先看是不是网页版、机器有没有触屏，桌面上打开就直接 return，这段根本不跑；过了这关再去场景树里找玩家节点，找不到就翻子节点，碰到 CharacterBody3D 就当玩家；最后把摇杆脚本 new 出来挂进去，再把玩家交给它。</p>
+          </div>
+        </header>
+
+        <figure class="code-card">
+          <figcaption class="code-head"><b>level.gd</b><span>func _build_touch() · 只有触屏端会走到这里</span></figcaption>
+          <pre class="code-body"><code><span class="tk-k">func</span> _build_touch() -&gt; <span class="tk-k">void</span>:
+	<span class="tk-k">var</span> is_web := <span class="tk-b">OS</span>.has_feature(<span class="tk-s">"web"</span>)
+	<span class="tk-k">var</span> has_touch := <span class="tk-b">DisplayServer</span>.is_touchscreen_available()
+	<span class="tk-k">var</span> forced := <span class="tk-k">false</span>
+	<span class="tk-k">if</span> is_web <span class="tk-k">and</span> <span class="tk-b">Engine</span>.has_singleton(<span class="tk-s">"JavaScriptBridge"</span>):
+		<span class="tk-k">pass</span>
+	<span class="tk-k">if</span> <span class="tk-k">not</span> (is_web <span class="tk-k">and</span> (has_touch <span class="tk-k">or</span> forced)):
+		<span class="tk-k">return</span>
+	<span class="tk-k">var</span> p := get_tree().get_first_node_in_group(<span class="tk-s">"player"</span>)
+	<span class="tk-k">if</span> p == <span class="tk-k">null</span>:
+		<span class="tk-k">for</span> c <span class="tk-k">in</span> get_children():
+			<span class="tk-k">if</span> c <span class="tk-k">is</span> <span class="tk-b">CharacterBody3D</span>:
+				p = c
+	<span class="tk-k">if</span> p == <span class="tk-k">null</span>:
+		<span class="tk-k">return</span>
+	<span class="tk-k">var</span> ui = load(<span class="tk-s">"res://scripts/touch_ui.gd"</span>).new()
+	add_child(ui)
+	ui.setup(p)</code></pre>
+        </figure>
+        <p class="case-note">挑这段是因为它最能说明问题：一个功能要不要开，先看运行环境，再看设备能力，最后才去场景里找人，而不是一股脑全跑一遍。</p>
+      </section>
+
+      <section class="case-node" aria-labelledby="rose-result-title">
+        <header class="case-node-head">
+          <span class="case-node-date">08</span>
           <div>
             <h4 id="rose-result-title">结果：别人拿到能直接玩</h4>
             <p>Windows 145MB、Mac 165MB，双击就能玩。场景资源 1100 多个，主脚本五千多行，都是自己写的。朋友说电脑带不动，就加了 <strong>F1 三档画质</strong>：低档关阴影、关 SSAO、关辉光、渲染 70%，中档留阴影和 2x 抗锯齿，高档不动。选择会记住，下次进来还是上次那档。打包从 689MB 压到 145MB。</p>
