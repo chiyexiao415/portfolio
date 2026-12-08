@@ -2661,25 +2661,37 @@ document.addEventListener("play", (e) => {
     v.dataset.volSet = "1";
   }
 }, true);
-
-/* ============ 首屏那条线：从横线拐到右侧第一个入口 ============ */
+/* ============ 首屏那条线：从横线拐上去，指着鼠标停的那一条 ============ */
 (() => {
   const appEl = document.getElementById("app");
   const stageEl = document.querySelector(".stage");
   if (!appEl || !stageEl) return;
   const ruleEl = stageEl.querySelector(".hero-rule");
-  const firstEl = stageEl.querySelector(".menu-item");
-  let svg = null;
+  const menuEl = stageEl.querySelector(".menu");
+  const items = Array.from(stageEl.querySelectorAll(".menu-item"));
+  if (!ruleEl || !items.length) return;
 
-  function draw() {
-    const on = appEl.classList.contains("dock-layout");
-    if (!on || !ruleEl || !firstEl) {
-      if (svg) { svg.remove(); svg = null; }
+  const box = document.createElement("div");
+  box.className = "hero-path";
+  box.setAttribute("aria-hidden", "true");
+  box.innerHTML = '<span class="hp-arm"></span><span class="hp-riser"></span><span class="hp-tip"></span>';
+  stageEl.appendChild(box);
+  const arm = box.querySelector(".hp-arm");
+  const riser = box.querySelector(".hp-riser");
+  const tip = box.querySelector(".hp-tip");
+
+  const fallback = () => stageEl.querySelector(".menu-item.active") || items[0];
+
+  function placeTo(item) {
+    if (!item) return;
+    if (!appEl.classList.contains("dock-layout")) {
+      box.style.display = "none";
       return;
     }
+    box.style.display = "";
     const s = stageEl.getBoundingClientRect();
     const r = ruleEl.getBoundingClientRect();
-    const f = firstEl.getBoundingClientRect();
+    const f = item.getBoundingClientRect();
     if (!s.width || !r.height) return;
 
     const x1 = r.right - s.left;
@@ -2689,27 +2701,34 @@ document.addEventListener("play", (e) => {
     const y2 = f.top - s.top + f.height / 2;
     const x2 = f.left - s.left - 3;
 
-    if (!svg) {
-      svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-      svg.setAttribute("class", "hero-path");
-      svg.setAttribute("aria-hidden", "true");
-      stageEl.appendChild(svg);
-    }
-    const w = Math.round(s.width);
-    const h = Math.round(s.height);
-    svg.setAttribute("width", w);
-    svg.setAttribute("height", h);
-    svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
-    svg.innerHTML =
-      `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}H${xm.toFixed(1)}V${y2.toFixed(1)}H${x2.toFixed(1)}" fill="none" stroke="currentColor" stroke-width="1" />` +
-      `<rect x="${(x2 - 2.8).toFixed(1)}" y="${(y2 - 2.8).toFixed(1)}" width="5.6" height="5.6" transform="rotate(45 ${x2.toFixed(1)} ${y2.toFixed(1)})" fill="none" stroke="currentColor" stroke-width="1" />`;
+    arm.style.left = x1 + "px";
+    arm.style.top = y1 + "px";
+    arm.style.width = Math.max(0, xm - x1) + "px";
+
+    riser.style.left = xm + "px";
+    riser.style.top = y2 + "px";
+    riser.style.height = Math.max(0, y1 - y2) + "px";
+
+    tip.style.left = xm + "px";
+    tip.style.top = y2 + "px";
+    tip.style.width = Math.max(0, x2 - xm) + "px";
   }
 
-  window.addEventListener("resize", draw);
-  window.addEventListener("load", draw);
-  if (window.ResizeObserver) new ResizeObserver(draw).observe(stageEl);
-  draw();
-  setTimeout(draw, 260);
-  setTimeout(draw, 900);
-  setTimeout(draw, 1800);
+  items.forEach((it) => {
+    it.addEventListener("mouseenter", () => placeTo(it));
+    it.addEventListener("focus", () => placeTo(it));
+  });
+  if (menuEl) menuEl.addEventListener("mouseleave", () => placeTo(fallback()));
+
+  let raf = 0;
+  const redraw = () => {
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(() => placeTo(fallback()));
+  };
+  window.addEventListener("resize", redraw);
+  window.addEventListener("load", redraw);
+  if (window.ResizeObserver) new ResizeObserver(redraw).observe(stageEl);
+  redraw();
+  setTimeout(redraw, 300);
+  setTimeout(redraw, 1200);
 })();
