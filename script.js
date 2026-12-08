@@ -606,7 +606,7 @@ const DATA = {
 
       <p class="case-detail-kicker">网易互娱《大唐无双》· 日常官号运营</p>
       <h3 class="case-detail-title">官网、公众号、抖音，每天都要出新东西</h3>
-      <p class="case-detail-lead">日常内容跟项目稿不是一回事：一天要出好几条，写稿和做视频最费时间，也最容易重复。这两块我各固定了一套流程——模型先出草稿，方向我定，最后人工再过一遍。新闻稿从一篇 <strong>48 小时压到 12 小时</strong>，视频从 <strong>3 小时压到 1.5 小时</strong>。公众号的图文按活动节点另外排。</p>
+      <p class="case-detail-lead">日常内容跟项目稿不是一回事：官网新闻稿、抖音视频、公众号图文三块轮着来，一天要出好几条，写稿和做视频最费时间，也最容易重复。这两块我各固定了一套流程——模型先出草稿，方向我定，最后人工再过一遍。新闻稿从一篇 <strong>48 小时压到 12 小时</strong>，视频从 <strong>3 小时压到 1.5 小时</strong>。</p>
 
       <div class="case-stats">
         <span><b>48h → 12h</b>单篇新闻稿</span>
@@ -618,9 +618,9 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">01 / 抖音官号视频</span>
           <div>
-            <h4 id="daily-video">先定帧，再做图生视频</h4>
-            <p>官号要日更，画面里出现的活动时间、奖励、角色一个都不能错。直接让模型文生视频，十条能用的也就一两条，剩下全靠重开。我把顺序倒过来：先让它出大纲和分镜，我删掉不对的，再逐张改关键帧，定稿了才拿去做图生视频。画面先准，再谈动。</p>
-            <p>风格分两条线。端游赛事要狠，硬光、高对比、快剪，封面第一眼得有冲突；手游日常要软，柔光、低饱和、慢一点，封面看氛围，信息少点也没关系。两套提示词分开存着，换项目改几个词就能接着用。</p>
+            <h4 id="daily-video">先出图，再让它动</h4>
+            <p>官号视频日更，画面里的活动时间、奖励、角色不能错。直接文生视频，十次里能用的没两次，剩下全得重来。我把顺序倒过来：先让它出大纲和分镜，我改掉不对的，再一张一张定关键帧，定稿了才拿去做图生视频。错一张只重画一张，不用整条重来。</p>
+            <p>赛事和日常是两套做法。赛事视频要热闹，硬光、快剪，封面第一眼得有冲突；日常那种软一点，柔光、慢镜头，封面看氛围，字少也没事。提示词我按这两套分开存，换个项目改几个词就能用。</p>
           </div>
         </header>
         <div class="case-stats">
@@ -750,7 +750,9 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">03 / 官网新闻</span>
           <div>
-            <h4 id="daily-news">新闻内容</h4>
+            <h4 id="daily-news">新闻稿：先出骨架，再往里填</h4>
+            <p>官网的版本公告、活动预告、直播回顾都走这条线。以前一篇稿子从接需求到发出去要两天：翻上一版对照、找活动规则、等美术给图、来回改。现在我先让模型按固定结构出一版骨架——标题、导语、时间地点、玩法分点、怎么参与，然后拿真实规则一条条改掉，写完再念一遍，不像人话的地方重写。单篇从 <strong>48 小时压到 12 小时</strong>。</p>
+            <p>同一个活动，端游和手游两个站点各发一版，标题和首段得分开写，直接套会看出来。下面三篇是最近的例子，点左边日期换：<strong>11.30</strong> 直播重点回顾、<strong>11.02</strong> 资料片更新首曝、<strong>11.06</strong> 玩法全解析。</p>
           </div>
         </header>
         <div class="news-switch">
@@ -843,14 +845,14 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">05 / 半年数据</span>
           <div>
-            <h4 id="daily-data">半年下来，官号粉丝涨了 <strong>12%</strong></h4>
-            <p>把六个月的数据放在一起看：端手游两个官号合计播放与曝光 <strong>17w+</strong>，粉丝从 <strong>4.75 万</strong> 涨到 <strong>5.33 万</strong>，净增 <strong>5,800+</strong>，整体增幅 <strong>+12%</strong>。分渠道看，端游涨得更快，半年 <strong>+24%</strong>；手游是 <strong>+4.1%</strong>。</p>
-            <p>其中 AI 素材产出 <strong>39 条</strong>，累计播放 <strong>15w+</strong>，单条平均 <strong>3,800+</strong>，互动率 <strong>0.82%</strong>，端游渠道贡献了 <strong>96%</strong> 的播放。均值（约 <strong>4,200</strong>）明显高于中位数（约 <strong>3,300</strong>），说明总量是被少数几条爆款拉起来的，多数作品落在三千上下。</p>
+            <h4 id="daily-data">运营期间，官号粉丝涨了 <strong>12%</strong></h4>
+            <p>把运营期间的数据放在一起看：端手游两个官号合计播放与曝光 <strong>17w+</strong>，粉丝从 <strong>4.75 万</strong> 涨到 <strong>5.33 万</strong>，净增 <strong>5,800+</strong>，整体增幅 <strong>+12%</strong>。分渠道看，端游涨得更快，同期 <strong>+24%</strong>；手游是 <strong>+4.1%</strong>。</p>
+            <p>其中 AI 素材产出 <strong>39 条</strong>，累计播放 <strong>15w+</strong>，单条平均 <strong>3,800+</strong>，互动率 <strong>0.82%</strong>，端游渠道贡献了 <strong>96%</strong> 的播放。</p>
           </div>
         </header>
         <div class="case-stats">
           <span><b>+12%</b>官号粉丝整体增幅</span>
-          <span><b>17w+</b>半年播放与曝光</span>
+          <span><b>17w+</b>运营期间播放与曝光</span>
           <span><b>5,800+</b>粉丝净增</span>
           <span><b>39 条</b>AI 素材 · <b>15w+</b>播放</span>
         </div>
