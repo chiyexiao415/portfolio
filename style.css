@@ -3569,10 +3569,12 @@ html[data-theme="light"] #app {
 .work-entry {
   position: relative;
   padding: 24px 26px 26px;
+  border: 1px solid #e3dccd;
+  border-left: 3px solid var(--section-accent);
   background:
-    linear-gradient(142deg, color-mix(in srgb, var(--section-accent) 15%, transparent), transparent 58%),
-    color-mix(in srgb, var(--section-accent) 4%, var(--work-surface));
-  box-shadow: 0 0 0 5px color-mix(in srgb, var(--section-accent) 5%, transparent);
+    linear-gradient(142deg, color-mix(in srgb, var(--section-accent) 6%, transparent), transparent 55%),
+    color-mix(in srgb, var(--section-accent) 2%, var(--work-surface));
+  box-shadow: none;
 }
 .work-entry:nth-child(2n) { margin-top: 46px; }
 .work-entry::after {
@@ -3582,13 +3584,14 @@ html[data-theme="light"] #app {
   bottom: 2px;
   font: 600 46px/1 ui-monospace, Consolas, monospace;
   letter-spacing: -.04em;
-  color: color-mix(in srgb, var(--section-accent) 14%, transparent);
+  color: color-mix(in srgb, var(--section-accent) 22%, transparent);
   pointer-events: none;
 }
 a.work-entry:hover {
+  border-color: var(--section-accent);
   background:
-    linear-gradient(142deg, color-mix(in srgb, var(--section-accent) 22%, transparent), transparent 58%),
-    color-mix(in srgb, var(--section-accent) 7%, var(--work-surface));
+    linear-gradient(142deg, color-mix(in srgb, var(--section-accent) 10%, transparent), transparent 55%),
+    color-mix(in srgb, var(--section-accent) 4%, var(--work-surface));
 }
 @media (max-width: 900px) {
   .work-index { grid-template-columns: minmax(0, 1fr); }
