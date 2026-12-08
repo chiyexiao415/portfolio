@@ -3659,3 +3659,48 @@ html[data-theme="light"] #view .focus-panel.is-live {
     linear-gradient(140deg, color-mix(in srgb, var(--section-accent) 16%, transparent), transparent 60%),
     color-mix(in srgb, var(--section-accent) 7%, transparent);
 }
+
+/* ---------- 收回到单色：颜色不再一卡一色，只靠版式和字重分层 ---------- */
+.work-entry {
+  --section-accent: var(--accent);
+  background: var(--work-surface);
+  border: 1px solid #e4ddce;
+  border-left: 3px solid #1f4a41;
+  box-shadow: none;
+}
+a.work-entry:hover { border-color: #cfc7b5; border-left-color: var(--accent); background: #fffefb; }
+.work-entry .work-kicker { color: #4d6a60; }
+.work-entry::after { color: rgba(31, 74, 65, .09); }
+
+/* 案例页的框也收成同一支中性色，只保留顶部一条浅线 */
+html[data-theme="light"] #view .case-shot,
+html[data-theme="light"] #view .case-doc,
+html[data-theme="light"] #view .kf-card .shot-frame {
+  border: 1px solid #e0d9c9;
+  border-top: 3px solid #cfd6d0;
+  box-shadow: none;
+}
+html[data-theme="light"] #view .case-shot:nth-child(2n),
+html[data-theme="light"] #view .case-doc:nth-child(2n) {
+  border-color: #e0d9c9;
+  border-top-color: #cfd6d0;
+  box-shadow: none;
+}
+html[data-theme="light"] #view .case-shot figcaption,
+html[data-theme="light"] #view .case-shot:nth-child(2n) figcaption {
+  background: none;
+  border-top-color: #e6dfd0;
+}
+html[data-theme="light"] #view .case-milestone,
+html[data-theme="light"] #view .case-milestone:nth-child(2n) {
+  background: #fffdf8;
+  border: 1px solid #e4ddce;
+  border-top: 3px solid #cfd6d0;
+}
+html[data-theme="light"] #view .focus-panel,
+html[data-theme="light"] #view .focus-panel.is-live {
+  background: linear-gradient(160deg, #f4f2ec 0%, #fbf9f5 55%, #efede6 100%);
+  border: 1px solid #dcd5c5;
+  border-top: 3px solid #c3cdc7;
+  box-shadow: none;
+}
