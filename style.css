@@ -3563,8 +3563,8 @@ html[data-theme="light"] #app {
   background-size: auto, auto, 180px 180px, auto, auto;
 }
 
-/* ---------- 大框换色：一块一色 + 淡渐变 + 外沿光边 ---------- */
-/* 作品入口：2×2 错位，四块四色，右下压一枚淡数字 */
+/* ---------- 大框换色：一块一色 + 渐变 + 外沿光边（全用实色，不依赖变量） ---------- */
+/* 作品入口：2×2 错位，四块四色 */
 .work-index { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
 .work-entry {
   position: relative;
@@ -3596,32 +3596,53 @@ a.work-entry:hover {
   .work-entry::after { display: none; }
 }
 
-/* 框体：四个色轮着来，相邻两块一定不同色 */
-:is(.case-shot, .case-doc, .kf-card, .code-card) { --m-line: #6f9aac; --m-soft: #e9f1f4; }
-:is(.case-shot, .case-doc, .kf-card, .code-card):nth-child(4n+2) { --m-line: #b0765a; --m-soft: #f7ece5; }
-:is(.case-shot, .case-doc, .kf-card, .code-card):nth-child(4n+3) { --m-line: #8a749e; --m-soft: #efeaf5; }
-:is(.case-shot, .case-doc, .kf-card, .code-card):nth-child(4n) { --m-line: #b07e8c; --m-soft: #f6ebee; }
+/* 里程碑：青 / 陶土 两块轮着来，顶部一条色，底色淡渐变 */
+html[data-theme="light"] #view .case-milestone {
+  background: linear-gradient(160deg, #eaf1f4 0%, #fbfaf7 58%);
+  border: 1px solid #c6d7dd;
+  border-top: 3px solid #6f9aac;
+}
+html[data-theme="light"] #view .case-milestone:nth-child(2n) {
+  background: linear-gradient(160deg, #f8eee6 0%, #fbfaf7 58%);
+  border-color: #dcc4b3;
+  border-top-color: #b0765a;
+}
 
-html[data-theme="light"] #view :is(.case-shot, .case-doc, .kf-card, .code-card) {
-  border: 1px solid var(--m-line);
-  box-shadow: 0 16px 34px -32px rgba(52, 40, 28, .45);
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-html[data-theme="light"] #view .case-shot { border-top: 3px solid var(--m-line); }
-html[data-theme="light"] #view .case-shot figcaption {
-  background: linear-gradient(90deg, var(--m-soft), transparent 74%);
-  border-top: 1px solid var(--m-line);
-}
-html[data-theme="light"] #view :is(.case-shot, .case-doc, .kf-card, .code-card):hover {
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--m-line) 22%, transparent), 0 20px 38px -30px rgba(52, 40, 28, .5);
-}
+/* 相框：青 / 陶土 轮着来，顶部 3px 色条 + 图注同色 */
+html[data-theme="light"] #view .case-shot,
+html[data-theme="light"] #view .case-doc,
 html[data-theme="light"] #view .kf-card .shot-frame {
-  border: 1px solid var(--m-line);
-  border-top: 3px solid var(--m-line);
+  border: 1px solid #c6d7dd;
+  border-top: 3px solid #6f9aac;
+  box-shadow: 0 0 0 5px rgba(111, 154, 172, .07);
 }
-html[data-theme="light"] #view .case-milestone { border-left: 3px solid var(--m-line); }
+html[data-theme="light"] #view .case-shot:nth-child(2n),
+html[data-theme="light"] #view .case-doc:nth-child(2n) {
+  border-color: #dcc4b3;
+  border-top-color: #b0765a;
+  box-shadow: 0 0 0 5px rgba(176, 118, 90, .07);
+}
+html[data-theme="light"] #view .case-shot figcaption {
+  background: linear-gradient(90deg, #eaf1f4, rgba(255, 255, 255, 0) 72%);
+  border-top-color: #c6d7dd;
+}
+html[data-theme="light"] #view .case-shot:nth-child(2n) figcaption {
+  background: linear-gradient(90deg, #f8eee6, rgba(255, 255, 255, 0) 72%);
+  border-top-color: #dcc4b3;
+}
+
+/* 案例主面板：斜向渐变 + 顶部色条 + 外沿光边 */
 html[data-theme="light"] #view .focus-panel {
-  box-shadow: 0 0 0 5px color-mix(in srgb, var(--focus-accent) 7%, transparent), 0 22px 44px -40px color-mix(in srgb, var(--focus-accent) 65%, transparent);
+  background: linear-gradient(132deg, #e6eef1 0%, #f8fbf9 48%, #e4edf0 100%);
+  border: 1px solid #b4ccd4;
+  border-top: 3px solid #6f9aac;
+  box-shadow: 0 0 0 6px rgba(111, 154, 172, .10), 0 26px 52px -44px rgba(35, 80, 95, .55);
+}
+html[data-theme="light"] #view .focus-panel.is-live {
+  background: linear-gradient(132deg, #f7e9df 0%, #fdf7f1 48%, #f6e3d6 100%);
+  border-color: #d9b6a1;
+  border-top-color: #a9623f;
+  box-shadow: 0 0 0 6px rgba(169, 98, 63, .10), 0 26px 52px -44px rgba(120, 60, 30, .5);
 }
 
 /* 台账两行跟着自己的色走 */
