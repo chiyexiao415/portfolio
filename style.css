@@ -3562,3 +3562,76 @@ html[data-theme="light"] #app {
     linear-gradient(180deg, #faf5ee, #eae1d1);
   background-size: auto, auto, 180px 180px, auto, auto;
 }
+
+/* ---------- 大框换色：一块一色 + 淡渐变 + 外沿光边 ---------- */
+/* 作品入口：2×2 错位，四块四色，右下压一枚淡数字 */
+.work-index { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+.work-entry {
+  position: relative;
+  padding: 24px 26px 26px;
+  background:
+    linear-gradient(142deg, color-mix(in srgb, var(--section-accent) 15%, transparent), transparent 58%),
+    color-mix(in srgb, var(--section-accent) 4%, var(--work-surface));
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--section-accent) 5%, transparent);
+}
+.work-entry:nth-child(2n) { margin-top: 46px; }
+.work-entry::after {
+  content: attr(data-idx);
+  position: absolute;
+  right: 18px;
+  bottom: 2px;
+  font: 600 46px/1 ui-monospace, Consolas, monospace;
+  letter-spacing: -.04em;
+  color: color-mix(in srgb, var(--section-accent) 14%, transparent);
+  pointer-events: none;
+}
+a.work-entry:hover {
+  background:
+    linear-gradient(142deg, color-mix(in srgb, var(--section-accent) 22%, transparent), transparent 58%),
+    color-mix(in srgb, var(--section-accent) 7%, var(--work-surface));
+}
+@media (max-width: 900px) {
+  .work-index { grid-template-columns: minmax(0, 1fr); }
+  .work-entry:nth-child(2n) { margin-top: 0; }
+  .work-entry::after { display: none; }
+}
+
+/* 框体：四个色轮着来，相邻两块一定不同色 */
+:is(.case-shot, .case-doc, .kf-card, .code-card) { --m-line: #6f9aac; --m-soft: #e9f1f4; }
+:is(.case-shot, .case-doc, .kf-card, .code-card):nth-child(4n+2) { --m-line: #b0765a; --m-soft: #f7ece5; }
+:is(.case-shot, .case-doc, .kf-card, .code-card):nth-child(4n+3) { --m-line: #8a749e; --m-soft: #efeaf5; }
+:is(.case-shot, .case-doc, .kf-card, .code-card):nth-child(4n) { --m-line: #b07e8c; --m-soft: #f6ebee; }
+
+html[data-theme="light"] #view :is(.case-shot, .case-doc, .kf-card, .code-card) {
+  border: 1px solid var(--m-line);
+  box-shadow: 0 16px 34px -32px rgba(52, 40, 28, .45);
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+html[data-theme="light"] #view .case-shot { border-top: 3px solid var(--m-line); }
+html[data-theme="light"] #view .case-shot figcaption {
+  background: linear-gradient(90deg, var(--m-soft), transparent 74%);
+  border-top: 1px solid var(--m-line);
+}
+html[data-theme="light"] #view :is(.case-shot, .case-doc, .kf-card, .code-card):hover {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--m-line) 22%, transparent), 0 20px 38px -30px rgba(52, 40, 28, .5);
+}
+html[data-theme="light"] #view .kf-card .shot-frame {
+  border: 1px solid var(--m-line);
+  border-top: 3px solid var(--m-line);
+}
+html[data-theme="light"] #view .case-milestone { border-left: 3px solid var(--m-line); }
+html[data-theme="light"] #view .focus-panel {
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--focus-accent) 7%, transparent), 0 22px 44px -40px color-mix(in srgb, var(--focus-accent) 65%, transparent);
+}
+
+/* 台账两行跟着自己的色走 */
+.ledger-row {
+  background:
+    linear-gradient(140deg, color-mix(in srgb, var(--section-accent) 11%, transparent), transparent 60%),
+    color-mix(in srgb, var(--section-accent) 4%, transparent);
+}
+.ledger-row:hover {
+  background:
+    linear-gradient(140deg, color-mix(in srgb, var(--section-accent) 16%, transparent), transparent 60%),
+    color-mix(in srgb, var(--section-accent) 7%, transparent);
+}

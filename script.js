@@ -471,8 +471,8 @@ const DATA = {
     html: `
       <p class="works-intro">从官方内容、达人合作、个人创作、数据运营到独立开发，按我做过的项目整理。</p>
 
-      <nav class="work-index tone-ember" aria-label="作品分类">
-        <a class="work-entry" href="#officialContent" data-goto="officialContent">
+      <nav class="work-index" aria-label="作品分类">
+        <a class="work-entry tone-blue" data-idx="01" href="#officialContent" data-goto="officialContent">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 01 / OFFICIAL CHANNELS</span>
             <h3>官方内容与社媒运营</h3>
@@ -485,7 +485,7 @@ const DATA = {
             <span class="work-action">4 个项目 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a class="work-entry" href="#creatorWork" data-goto="creatorWork">
+        <a class="work-entry tone-violet" data-idx="02" href="#creatorWork" data-goto="creatorWork">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 02 / KOL &amp; SOCIAL</span>
             <h3>达人合作与创作运营</h3>
@@ -498,7 +498,7 @@ const DATA = {
             <span class="work-action">2 个部分 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a class="work-entry" href="#dataWork" data-goto="dataWork">
+        <a class="work-entry tone-ember" data-idx="03" href="#dataWork" data-goto="dataWork">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 03 / DATA OPERATIONS</span>
             <h3>数据运营</h3>
@@ -511,7 +511,7 @@ const DATA = {
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a class="work-entry" href="#caseRoseGarden" data-goto="caseRoseGarden">
+        <a class="work-entry tone-rose" data-idx="04" href="#caseRoseGarden" data-goto="caseRoseGarden">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 04 / INDEPENDENT BUILD</span>
             <h3>独立开发 · 3D 游戏 Demo</h3>
