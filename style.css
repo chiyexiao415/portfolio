@@ -3405,3 +3405,41 @@ html[data-theme="light"] .case-flow li::before {
 .code-body .tk-k { color: #ff9a86; }
 .code-body .tk-s { color: #a4d9a0; }
 .code-body .tk-b { color: #8fc9ea; }
+
+/* 两个入口的错位双栏：中间一条虚线，两侧竖排批注 */
+.duo { position: relative; }
+.duo::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 4px;
+  bottom: 10px;
+  width: 1px;
+  background: repeating-linear-gradient(180deg, var(--line-strong) 0 4px, transparent 4px 10px);
+  opacity: .55;
+  pointer-events: none;
+}
+.duo-tag {
+  position: absolute;
+  writing-mode: vertical-rl;
+  font: 500 10.5px/1.5 ui-monospace, Consolas, monospace;
+  letter-spacing: .34em;
+  color: var(--dim);
+  opacity: .85;
+  pointer-events: none;
+}
+.duo-tag.is-a { right: calc(50% + 16px); top: 0; }
+.duo-tag.is-b { left: calc(50% + 16px); top: 62px; }
+.project-grid.is-duo {
+  align-items: start;
+  gap: 0 clamp(60px, 8vw, 104px);
+}
+.project-grid.is-duo > *:nth-child(2) { margin-top: 54px; }
+.project-grid.is-duo .project-card:nth-child(2) .project-preview { object-position: center 32%; }
+@media (max-width: 900px) {
+  .project-grid.is-duo { gap: 16px; }
+  .project-grid.is-duo > *:nth-child(2) { margin-top: 0; }
+  .duo::before,
+  .duo-tag { display: none; }
+}
+

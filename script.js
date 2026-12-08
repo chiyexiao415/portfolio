@@ -871,13 +871,17 @@ const DATA = {
     html: `
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
       <p class="works-intro">在《大唐无双》做达人招募和内容审核，也独立运营抖音 cos 账号。</p>
-      <div class="project-grid">
+      <div class="duo">
+        <span class="duo-tag is-a" aria-hidden="true">对外 · 达人合作</span>
+        <span class="duo-tag is-b" aria-hidden="true">对内 · 十年爱好</span>
+        <div class="project-grid is-duo">
         <a class="project-card tone-violet" href="#caseStarPlan" data-goto="caseStarPlan">
-          <div class="project-card-heading">
+          <div class="project-card-heading has-preview">
             <div>
               <span class="work-kicker">大唐无双 · 抖音创作者合作</span>
               <h3>从达人招募到投稿审核</h3>
             </div>
+            <img class="project-preview" src="assets/previews/koc-kv.webp" data-original-src="assets/case/koc-kv.jpg" alt="" width="750" height="500" loading="lazy" decoding="async" />
           </div>
           <p>参与周年庆新区的达人招募，写招募文案并跟进设计成稿；往期也做过创作者投稿抽审。</p>
           <div class="case-stats">
@@ -887,9 +891,12 @@ const DATA = {
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
         </a>
         <a class="project-card tone-ember" href="#casePersonalAccount" data-goto="casePersonalAccount">
-          <div class="project-card-heading">
-            <span class="work-kicker">个人 · 抖音</span>
-            <h3>cos 账号运营</h3>
+          <div class="project-card-heading has-preview">
+            <div>
+              <span class="work-kicker">个人 · 抖音</span>
+              <h3>cos 账号运营</h3>
+            </div>
+            <img class="project-preview" src="assets/previews/personal-asuka-hero.webp" data-original-src="assets/case/personal-asuka-hero.jpg" alt="" width="800" height="450" loading="lazy" decoding="async" />
           </div>
           <p>Cos 是我坚持了十年的爱好。这里放一些账号记录、拍照前的构思，还有我喜欢的角色和画面。</p>
           <div class="case-stats">
@@ -899,6 +906,7 @@ const DATA = {
           </div>
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
         </a>
+        </div>
       </div>
     `,
   },
