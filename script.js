@@ -2662,3 +2662,54 @@ document.addEventListener("play", (e) => {
   }
 }, true);
 
+/* ============ 首屏那条线：从横线拐到右侧第一个入口 ============ */
+(() => {
+  const appEl = document.getElementById("app");
+  const stageEl = document.querySelector(".stage");
+  if (!appEl || !stageEl) return;
+  const ruleEl = stageEl.querySelector(".hero-rule");
+  const firstEl = stageEl.querySelector(".menu-item");
+  let svg = null;
+
+  function draw() {
+    const on = appEl.classList.contains("dock-layout");
+    if (!on || !ruleEl || !firstEl) {
+      if (svg) { svg.remove(); svg = null; }
+      return;
+    }
+    const s = stageEl.getBoundingClientRect();
+    const r = ruleEl.getBoundingClientRect();
+    const f = firstEl.getBoundingClientRect();
+    if (!s.width || !r.height) return;
+
+    const x1 = r.right - s.left;
+    const y1 = r.top - s.top + r.height / 2;
+    const gap = f.left - r.right;
+    const xm = x1 + Math.min(60, Math.max(22, gap * 0.46));
+    const y2 = f.top - s.top + f.height / 2;
+    const x2 = f.left - s.left - 3;
+
+    if (!svg) {
+      svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("class", "hero-path");
+      svg.setAttribute("aria-hidden", "true");
+      stageEl.appendChild(svg);
+    }
+    const w = Math.round(s.width);
+    const h = Math.round(s.height);
+    svg.setAttribute("width", w);
+    svg.setAttribute("height", h);
+    svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+    svg.innerHTML =
+      `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}H${xm.toFixed(1)}V${y2.toFixed(1)}H${x2.toFixed(1)}" fill="none" stroke="currentColor" stroke-width="1" />` +
+      `<rect x="${(x2 - 2.8).toFixed(1)}" y="${(y2 - 2.8).toFixed(1)}" width="5.6" height="5.6" transform="rotate(45 ${x2.toFixed(1)} ${y2.toFixed(1)})" fill="none" stroke="currentColor" stroke-width="1" />`;
+  }
+
+  window.addEventListener("resize", draw);
+  window.addEventListener("load", draw);
+  if (window.ResizeObserver) new ResizeObserver(draw).observe(stageEl);
+  draw();
+  setTimeout(draw, 260);
+  setTimeout(draw, 900);
+  setTimeout(draw, 1800);
+})();

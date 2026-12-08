@@ -3405,3 +3405,18 @@ html[data-theme="light"] .case-flow li::before {
 .code-body .tk-k { color: #ff9a86; }
 .code-body .tk-s { color: #a4d9a0; }
 .code-body .tk-b { color: #8fc9ea; }
+
+/* 首屏引导线：横线 → 竖线 → 指向第一个入口 */
+.stage { position: relative; }
+.hero-path {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  color: var(--line-strong);
+  opacity: .7;
+  z-index: 0;
+}
+#app.dock-layout .hero,
+#app.dock-layout .menu { position: relative; z-index: 1; }
+@media (max-width: 980px) { .hero-path { display: none; } }
