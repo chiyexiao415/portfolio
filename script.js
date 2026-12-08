@@ -577,9 +577,12 @@ const DATA = {
             </a>
 
             <a class="project-card" href="#officialDaily" data-goto="officialDaily">
-              <div class="project-card-heading">
-                <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">III</span>日常内容</span>
-                <h4>日常官号内容</h4>
+              <div class="project-card-heading has-preview">
+                <div>
+                  <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">III</span>日常内容</span>
+                  <h4>日常官号内容</h4>
+                </div>
+                <img class="project-preview" src="assets/previews/thumb-daily.webp" data-original-src="assets/case/thumb-daily.jpg" alt="" width="1400" height="788" loading="lazy" decoding="async" />
               </div>
               <p>官网新闻、公众号撰稿与平面设计、抖音官号视频，按发布渠道整理。</p>
               <span class="work-action">查看内容分类 <span aria-hidden="true">↗</span></span>
