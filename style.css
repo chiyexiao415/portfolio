@@ -3449,9 +3449,9 @@ html[data-theme="light"] .case-flow li::before {
   display: grid;
   grid-template-columns: 54px minmax(0, 1fr) minmax(230px, .58fr);
   gap: 22px;
-  padding: 9px 4px;
+  padding: 9px 20px 11px;
   border-bottom: 1px solid var(--line);
-  font: 500 10px/1.4 ui-monospace, Consolas, monospace;
+  font: 500 10.5px/1.4 ui-monospace, Consolas, monospace;
   letter-spacing: .26em;
   color: var(--dim);
 }
@@ -3462,11 +3462,13 @@ html[data-theme="light"] .case-flow li::before {
   grid-template-columns: 54px minmax(0, 1fr) minmax(230px, .58fr);
   gap: 22px;
   align-items: start;
-  padding: 22px 4px 24px;
-  border-bottom: 1px solid var(--line);
+  padding: 30px 20px 32px;
+  margin-bottom: 12px;
+  border-radius: 3px;
+  background: rgba(66, 50, 32, .075);
   transition: background .2s;
 }
-.ledger-row:hover { background: color-mix(in srgb, var(--section-accent) 5%, transparent); }
+.ledger-row:hover { background: rgba(66, 50, 32, .125); }
 .ledger-row h3, .ledger-row p, .ledger-row dt, .ledger-row dd, .ledger-row span { text-decoration: none; }
 .ledger-row h3 { color: var(--fg); }
 .ledger-row .work-kicker { color: var(--section-accent); }
@@ -3477,21 +3479,21 @@ html[data-theme="light"] .case-flow li::before {
   color: var(--section-accent);
 }
 .ledger-body h3 {
-  margin: 5px 0 9px;
-  font-size: clamp(18px, 2.2vw, 23px);
+  margin: 6px 0 10px;
+  font-size: clamp(20px, 2.4vw, 26px);
   font-weight: 600;
   line-height: 1.4;
 }
 .ledger-body p {
   margin: 0;
-  max-width: 54ch;
-  font-size: 13.5px;
-  line-height: 1.95;
-  color: #453d30;
+  max-width: 58ch;
+  font-size: 15.5px;
+  line-height: 1.85;
+  color: #3d3529;
 }
-.ledger-body .work-action { margin-top: 12px; }
-.ledger-figures { margin: 2px 0 0; display: grid; gap: 9px; }
-.ledger-figures div { display: flex; align-items: baseline; font-size: 12px; color: #5a5145; }
+.ledger-body .work-action { margin-top: 14px; }
+.ledger-figures { margin: 2px 0 0; display: grid; gap: 10px; }
+.ledger-figures div { display: flex; align-items: baseline; font-size: 13.2px; color: #4c4335; }
 .ledger-figures dt { display: flex; flex: 1; align-items: baseline; white-space: nowrap; }
 .ledger-figures dt::after {
   content: "";
@@ -3502,7 +3504,7 @@ html[data-theme="light"] .case-flow li::before {
 }
 .ledger-figures dd {
   margin: 0;
-  font: 600 13px/1.2 ui-monospace, Consolas, monospace;
+  font: 600 14.5px/1.2 ui-monospace, Consolas, monospace;
   color: var(--fg);
   white-space: nowrap;
 }
