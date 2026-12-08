@@ -917,36 +917,37 @@ const DATA = {
     html: `
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
       <p class="works-intro">整理能用来对账的数据，也把判断标准和复核步骤留下来，给下一批数据接着用。</p>
-      <div class="project-grid">
-        <a class="project-card tone-blue" href="#caseCodeData" data-goto="caseCodeData">
-          <div class="project-card-heading">
-            <div>
-              <span class="work-kicker">网易互娱 · 礼包码核销</span>
-              <h3>礼包码对账与结算审核</h3>
-            </div>
+      <div class="ledger">
+        <div class="ledger-head" aria-hidden="true">
+          <span>NO.</span><span>做了什么</span><span>规模</span>
+        </div>
+        <a class="ledger-row tone-blue" href="#caseCodeData" data-goto="caseCodeData">
+          <span class="ledger-no">01</span>
+          <div class="ledger-body">
+            <span class="work-kicker">网易互娱 · 礼包码核销</span>
+            <h3>礼包码对账与结算审核</h3>
+            <p>整理五批礼包码的激活记录，交付对账表和复核 SOP；还做了一个 AI Agent Skill，按当期规则复算达人结算。</p>
+            <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
           </div>
-          <p>整理五批礼包码的激活记录，交付对账表和复核 SOP；还做了一个 AI Agent Skill，按当期规则复算达人结算。</p>
-          <div class="case-stats">
-            <span><b>12,687</b>行激活记录</span>
-            <span><b>1,732</b>行标记待复核</span>
-            <span><b>1</b>个 AI Agent 审核 Skill</span>
-          </div>
-          <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
+          <dl class="ledger-figures">
+            <div><dt>激活记录</dt><dd>12,687 行</dd></div>
+            <div><dt>标记待复核</dt><dd>1,732 行</dd></div>
+            <div><dt>AI 审核 Skill</dt><dd>1 个</dd></div>
+          </dl>
         </a>
-        <a class="project-card tone-ember" href="#caseDataClean" data-goto="caseDataClean">
-          <div class="project-card-heading">
-            <div>
-              <span class="work-kicker">赢商网 · 商业选址数据</span>
-              <h3>爬虫匹配核查与数据清洗</h3>
-            </div>
+        <a class="ledger-row tone-ember" href="#caseDataClean" data-goto="caseDataClean">
+          <span class="ledger-no">02</span>
+          <div class="ledger-body">
+            <span class="work-kicker">赢商网 · 商业选址数据</span>
+            <h3>爬虫匹配核查与数据清洗</h3>
+            <p>逐条核查抓取数据与内部库是否对得上，按比例抽检再人工复核；去重、缺失值分级、异常值处置的口径写成 SOP。</p>
+            <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
           </div>
-          <p>逐条核查抓取数据与内部库是否对得上，按比例抽检再人工复核；去重、缺失值分级、异常值处置的口径写成 SOP。</p>
-          <div class="case-stats">
-            <span><b>6.8w+</b>条原始数据</span>
-            <span><b>95%</b>有效保留率</span>
-            <span><b>7h→4.9h</b>单批时长</span>
-          </div>
-          <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
+          <dl class="ledger-figures">
+            <div><dt>原始数据</dt><dd>6.8w+ 条</dd></div>
+            <div><dt>有效保留率</dt><dd>95%</dd></div>
+            <div><dt>单批处理时长</dt><dd>7h → 4.9h</dd></div>
+          </dl>
         </a>
       </div>
     `,
