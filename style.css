@@ -3817,3 +3817,58 @@ html[data-theme="light"] #app {
 }
 .work-kicker { font-size: 11px; letter-spacing: .2em; }
 .work-entry p { line-height: 1.7; }
+/* ---------- 首页深色预览：只作用于主界面，进入子页面恢复 ---------- */
+html #app.home-dark {
+  background:
+    radial-gradient(1100px 640px at 80% -12%, rgba(111, 240, 201, .10), transparent 60%),
+    radial-gradient(900px 600px at 8% 108%, rgba(255, 168, 110, .07), transparent 62%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E"),
+    radial-gradient(150% 120% at 50% 38%, transparent 52%, rgba(0, 0, 0, .34) 100%),
+    linear-gradient(165deg, #13181d 0%, #0c1014 55%, #07090c 100%);
+  color: #d7e3ec;
+}
+html #app.home-dark .hud {
+  color: #9fb2bd;
+  border-bottom-color: rgba(255, 255, 255, .12);
+}
+html #app.home-dark .hud-name { color: #e8f1f4; }
+html #app.home-dark .dot { background: #6ff0c9; box-shadow: 0 0 10px #6ff0c9, 0 0 0 3px rgba(111, 240, 201, .16); }
+html #app.home-dark .hud-status { color: #6ff0c9; }
+html #app.home-dark .theme-toggle { color: #9fb2bd; border-color: rgba(255, 255, 255, .16); }
+html #app.home-dark .theme-toggle:hover { color: #6ff0c9; border-color: rgba(111, 240, 201, .4); }
+
+html #app.home-dark .hero-eyebrow { color: #8fa6ad; }
+html #app.home-dark .hero h1 {
+  color: #f2f6f7;
+  text-shadow: 0 4px 40px rgba(0, 0, 0, .5);
+}
+html #app.home-dark .hero-tags span {
+  background: rgba(255, 255, 255, .06);
+  color: #cfdde2;
+  border: 1px solid rgba(255, 255, 255, .12);
+}
+html #app.home-dark .hero-orbit span { border-color: rgba(255, 255, 255, .10); }
+html #app.home-dark .hero-orbit span:nth-child(2) { border-color: rgba(111, 240, 201, .18); }
+
+html #app.home-dark .menu-label { color: #8fa6ad; }
+html #app.home-dark .menu-item {
+  border-bottom-color: rgba(255, 255, 255, .10);
+  color: #cfdde2;
+}
+html #app.home-dark .menu-item .num { color: #6ff0c9; }
+html #app.home-dark .menu-item .name { color: #e8f1f4; }
+html #app.home-dark .menu-item .menu-detail { color: #8fa6ad; }
+html #app.home-dark .menu-item .en { color: #7d93a0; }
+html #app.home-dark .menu-item:hover,
+html #app.home-dark .menu-item.active {
+  background: linear-gradient(90deg, rgba(111, 240, 201, .10), transparent 65%);
+}
+html #app.home-dark .menu-item:hover .name,
+html #app.home-dark .menu-item.active .name { color: #6ff0c9; }
+
+html #app.home-dark .hint { color: #7d93a0; }
+html #app.home-dark .hint kbd {
+  background: rgba(255, 255, 255, .06);
+  border-color: rgba(255, 255, 255, .16);
+  color: #cfdde2;
+}
