@@ -3762,3 +3762,34 @@ html[data-theme="light"] #view .focus-panel {
   border-radius: 8px;
   box-shadow: 0 22px 44px -36px rgba(40, 55, 48, .45);
 }
+/* 四张作品卡：同一支低饱和暖灰调，左上角一抹淡渐变，不再是纯白平涂 */
+.work-entry.tone-blue {
+  background: linear-gradient(150deg, #eef1ec 0%, #fffdf8 62%);
+  border-left-color: #6f8d84;
+}
+.work-entry.tone-blue .work-kicker { color: #5e7a72; }
+.work-entry.tone-blue::after { color: rgba(111, 141, 132, .13); }
+.work-entry.tone-violet {
+  background: linear-gradient(150deg, #f0ede8 0%, #fffdf8 62%);
+  border-left-color: #8a7a6e;
+}
+.work-entry.tone-violet .work-kicker { color: #77695c; }
+.work-entry.tone-violet::after { color: rgba(138, 122, 110, .13); }
+.work-entry.tone-ember {
+  background: linear-gradient(150deg, #f5ece3 0%, #fffdf8 62%);
+  border-left-color: #a8745a;
+}
+.work-entry.tone-ember .work-kicker { color: #96634a; }
+.work-entry.tone-ember::after { color: rgba(168, 116, 90, .13); }
+.work-entry.tone-rose {
+  background: linear-gradient(150deg, #f4eaec 0%, #fffdf8 62%);
+  border-left-color: #a4747e;
+}
+.work-entry.tone-rose .work-kicker { color: #96656f; }
+.work-entry.tone-rose::after { color: rgba(164, 116, 126, .13); }
+
+/* 二级案例入口卡片同步淡色水洗 */
+.project-card.tone-blue { background: linear-gradient(150deg, #eef1ec 0%, #fffdf8 62%); }
+.project-card.tone-violet { background: linear-gradient(150deg, #f0ede8 0%, #fffdf8 62%); }
+.project-card.tone-ember { background: linear-gradient(150deg, #f5ece3 0%, #fffdf8 62%); }
+.project-card.tone-rose { background: linear-gradient(150deg, #f4eaec 0%, #fffdf8 62%); }
