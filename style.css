@@ -3793,3 +3793,27 @@ html[data-theme="light"] #view .focus-panel {
 .project-card.tone-violet { background: linear-gradient(150deg, #f0ede8 0%, #fffdf8 62%); }
 .project-card.tone-ember { background: linear-gradient(150deg, #f5ece3 0%, #fffdf8 62%); }
 .project-card.tone-rose { background: linear-gradient(150deg, #f4eaec 0%, #fffdf8 62%); }
+/* ---------- 纯 CSS 质感：纸面明暗 + 颗粒 + 卡片分层，不靠背景图 ---------- */
+html[data-theme="light"] #app {
+  background:
+    radial-gradient(1000px 620px at 84% -10%, rgba(13, 111, 92, .10), transparent 62%),
+    radial-gradient(820px 560px at 0% 106%, rgba(184, 88, 44, .07), transparent 66%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.075'/%3E%3C/svg%3E"),
+    radial-gradient(135% 105% at 52% 38%, transparent 50%, rgba(52, 40, 28, .16) 100%),
+    linear-gradient(180deg, #fbf6ef 0%, #f3ece1 55%, #e7dccb 100%);
+}
+.work-entry {
+  background: #fffefa;
+  border: 1px solid #ddd3c0;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, .8) inset,
+    0 10px 22px -18px rgba(60, 45, 25, .4),
+    0 2px 6px -4px rgba(60, 45, 25, .18);
+}
+.work-entry h3 {
+  font-size: clamp(20px, 2.6vw, 25px);
+  font-weight: 600;
+  letter-spacing: .03em;
+}
+.work-kicker { font-size: 11px; letter-spacing: .2em; }
+.work-entry p { line-height: 1.7; }
