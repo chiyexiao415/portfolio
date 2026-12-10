@@ -2121,7 +2121,6 @@ const dockLayout = pageParams.get("layout") !== "classic";
 const initial = location.hash.slice(1);
 const hasInitialView = Object.hasOwn(DATA, initial);
 app.classList.toggle("dock-layout", dockLayout);
-app.classList.toggle("home-dark", !hasInitialView);
 
 const skipBoot = pageParams.has("noboot");
 function startBoot() {
@@ -2230,7 +2229,6 @@ function openView(key, index) {
   view.classList.toggle("case-view", isCase);
   view.classList.toggle("work-category-view", isWorkCategory || key === "officialDaily");
   view.classList.add("open");
-  app.classList.remove("home-dark");
   if (renderedView !== key || viewBody.querySelector("img[data-load-failed]")) {
     viewBody.innerHTML = d.html;
     renderedView = key;
@@ -2253,7 +2251,6 @@ viewUp.addEventListener("click", () => {
 
 function closeView() {
   view.classList.remove("open");
-  app.classList.add("home-dark");
   document.title = "陈宇萱 · PLAYER FILE";
   history.replaceState(null, "", location.pathname + location.search);
   setPetContext("home");
