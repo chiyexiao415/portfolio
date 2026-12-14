@@ -3834,18 +3834,5 @@ html[data-theme="light"] #app {
 .case-link-card .shot-open { margin-left: 0; margin-top: auto; }
 html[data-theme="light"] .case-link-card { background: rgba(255, 253, 249, .72); }
 html[data-theme="light"] .case-link-card p { color: #4a4136; }
-/* 新闻稿外链卡片（无截图时使用） */
+/* 新闻稿列表滚动 */
 .news-list { max-height: 520px; overflow-y: auto; scrollbar-width: thin; }
-.news-link-card {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  min-height: 100%;
-  padding: 28px 26px;
-  text-decoration: none;
-  color: #241f1a;
-  background: #fff;
-}
-.news-link-card b { font-size: 17px; font-weight: 600; line-height: 1.5; }
-.news-link-card p { font-size: 14px; line-height: 1.8; color: #584f42; }
-.news-link-card .shot-open { margin-top: auto; align-self: flex-start; }

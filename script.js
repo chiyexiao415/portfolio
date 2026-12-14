@@ -807,28 +807,13 @@ const DATA = {
                 <img src="assets/case/news-3.jpg" width="1000" height="2967" alt="《大唐无双》端游新闻页：「万国霸业」年末资料片玩法全解析" decoding="async" />
               </div>
               <div class="news-slide" data-news="3">
-                <a class="news-link-card" href="https://dt.163.com/news/official/2026/12/08/21520_1322281.html" target="_blank" rel="noopener">
-                  <span class="news-date">12.08 · 手游官网</span>
-                  <b>双十二直播特惠预热稿</b>
-                  <p>独立撰写，主推商品、折扣和道具用途逐款核对，官网发布。</p>
-                  <span class="shot-open">新窗口打开 ↗</span>
-                </a>
+                <img src="assets/case/news-4.jpg" width="1000" height="4566" alt="《大唐无双》手游新闻页：双十二直播特惠预热稿" decoding="async" />
               </div>
               <div class="news-slide" data-news="4">
-                <a class="news-link-card" href="https://dt.163.com/news/official/2026/12/10/21520_1322650.html" target="_blank" rel="noopener">
-                  <span class="news-date">12.10 · 手游官网</span>
-                  <b>十周年资料片「十载风华」预告</b>
-                  <p>把周年版本的外观福利、主题盲盒、将星新形态和跨服团战拆成清单。</p>
-                  <span class="shot-open">新窗口打开 ↗</span>
-                </a>
+                <img src="assets/case/news-5.jpg" width="1000" height="4095" alt="《大唐无双》手游新闻页：十周年资料片「十载风华」预告" decoding="async" />
               </div>
               <div class="news-slide" data-news="5">
-                <a class="news-link-card" href="https://dtws.163.com/news/2026/12/11/11739_1322722.html" target="_blank" rel="noopener">
-                  <span class="news-date">12.11 · 端游官网</span>
-                  <b>十六周年庆特服「神兵风云」</b>
-                  <p>特服养成主线、高手榜与神兵争霸赛，两条招募通道同步上线。</p>
-                  <span class="shot-open">新窗口打开 ↗</span>
-                </a>
+                <img src="assets/case/news-6.jpg" width="1000" height="3299" alt="《大唐无双》端游新闻页：十六周年庆特服「神兵风云」" decoding="async" />
               </div>
             </div>
             <figcaption class="news-foot">点击左侧切换 · 框内滚动阅读</figcaption>
