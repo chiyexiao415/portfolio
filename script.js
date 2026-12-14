@@ -476,11 +476,11 @@ const DATA = {
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 01 / OFFICIAL CHANNELS</span>
             <h3>官方内容与社媒运营</h3>
-            <p>资料片与赛事 · 双十一直播 · 互动 H5 · 日常内容</p>
+            <p>资料片与赛事 · 两场直播 · 互动 H5 · 日常内容</p>
             <div class="work-entry-stats">
               <span><b>100w+</b>赛事直播观看</span>
-              <span><b>50 万+</b>双十一观看</span>
-              <span><b>100+</b>端手游商品</span>
+              <span><b>100w+</b>两场直播观看</span>
+              <span><b>200+</b>端手游商品</span>
             </div>
             <span class="work-action">4 个项目 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
@@ -1233,8 +1233,8 @@ const DATA = {
       <p class="case-detail-lead">两场活动走同一套链路。我独立产出每场预热新闻稿，跟进商品清单、上架测试、线下现场执行和播后收尾；一套 SOP 跑完一场，下一场直接复用。</p>
       <div class="case-stats">
         <span><b>2 场</b>官方直播</span>
-        <span><b>50万+</b>双十一观看</span>
-        <span><b>100+</b>端手游商品</span>
+        <span><b>100w+</b>两场总观看</span>
+        <span><b>200+</b>端手游商品</span>
       </div>
 
       <section class="case-node focus-panel is-live" aria-labelledby="live-focus-title">
@@ -1295,7 +1295,7 @@ const DATA = {
           <span class="case-node-date">开播前</span>
           <div>
             <h4>整理商品库存，跟进上架测试</h4>
-            <p>两场直播累计整理 <strong>100+</strong> 件商品，核对道具、价格、库存和限购。跟进 QA 先跑通一笔下单到道具到账的流程，再逐款核对上架结果。</p>
+            <p>两场直播累计整理 <strong>200+</strong> 件商品，核对道具、价格、库存和限购。跟进 QA 先跑通一笔下单到道具到账的流程，再逐款核对上架结果。</p>
             <p>把每一步的交付物、通过标准、每日同步内容和卡点处理写进测试 SOP；双十一跑完一遍，双十二开播前直接照着检查。</p>
           </div>
         </header>
@@ -1305,7 +1305,7 @@ const DATA = {
             <li>
               <span class="flow-no" aria-hidden="true">01</span>
               <b>选品</b>
-              <p>端手游 <strong>100+</strong> 件商品，逐款核对道具、价格、库存和限购。</p>
+              <p>端手游 <strong>200+</strong> 件商品，逐款核对道具、价格、库存和限购。</p>
             </li>
             <li>
               <span class="flow-no" aria-hidden="true">02</span>
@@ -1362,7 +1362,7 @@ const DATA = {
           <article class="case-card">
             <span class="case-tag">直播中</span>
             <h4 class="case-subhead" style="margin: 8px 0;">同步跟进直播现场</h4>
-            <p>开播后同步跟进两场现场进度，双十一观看量 <strong>50 万+</strong>。</p>
+            <p>开播后同步跟进两场现场进度，两场总观看 <strong>100w+</strong>。</p>
           </article>
           <article class="case-card">
             <span class="case-tag">直播后</span>
