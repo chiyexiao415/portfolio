@@ -3817,3 +3817,20 @@ html[data-theme="light"] #app {
 }
 .work-kicker { font-size: 11px; letter-spacing: .2em; }
 .work-entry p { line-height: 1.7; }
+
+/* 外链新闻稿卡片 */
+.case-link-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 220px;
+  padding: 24px 24px 20px;
+  border: 1px solid var(--line);
+  background: rgba(13, 19, 26, .55);
+  text-decoration: none;
+}
+.case-link-card b { font-size: 17px; font-weight: 600; color: var(--text); }
+.case-link-card p { font-size: 14px; line-height: 1.8; color: #b7c6d2; }
+.case-link-card .shot-open { margin-left: 0; margin-top: auto; }
+html[data-theme="light"] .case-link-card { background: rgba(255, 253, 249, .72); }
+html[data-theme="light"] .case-link-card p { color: #4a4136; }

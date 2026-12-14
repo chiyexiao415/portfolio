@@ -438,7 +438,7 @@ const DATA = {
               <span><b>2000w+</b>抖音曝光</span>
             </div>
             <ul class="resume-list">
-              <li><b>双十一直播预热：</b>写预热稿、整理素材、制作商品图和 KV，跟进提审，发布到官网、公众号和网易大神。产出 50+ 张商品图、20+ 套 KV，覆盖 3 个平台。</li>
+              <li><b>两场直播预热：</b>写预热稿、整理素材、制作商品图和 KV，跟进提审，发布到官网、公众号和网易大神。产出 50+ 张商品图、20+ 套 KV，覆盖 3 个平台。</li>
               <li><b>5v5 赛事传播：</b>跟进线下预选赛、淘汰赛到总决赛，负责赛制落地、选手对接、赛程排期和现场预案，产出赛事规则图解和专题页预热。直播累计观看 100w+，增长 10%。</li>
               <li><b>达人对接与 KOC：</b>对接游戏直播博主、coser 等创作者，参与 KOC 活动框架与激励机制调整，跟进直播排期和礼包码结算。抖音总曝光 2000w+，参与量提升 15%，曝光提升 25%。</li>
             </ul>
@@ -568,11 +568,11 @@ const DATA = {
               <div class="project-card-heading has-preview">
                 <div>
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">II</span>直播宣推</span>
-                  <h4>双十一官方直播</h4>
+                  <h4>官方直播宣推 · 两场</h4>
                 </div>
                 <img class="project-preview" src="assets/previews/double11-kv.webp" data-original-src="assets/case/double11-kv.jpg" alt="" width="1000" height="563" loading="lazy" decoding="async" />
               </div>
-              <p>独立撰写手游直播预热新闻稿，跟进预告、开播准备和播后数据复盘。</p>
+              <p>独立撰写两场手游直播新闻稿，从选品清单、上架测试到线下现场跟进和播后复盘。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
             </a>
 
@@ -1224,16 +1224,16 @@ const DATA = {
   },
   caseDouble11: {
     en: "LIVESTREAM PROMOTION",
-    title: "双十一 · 官方直播",
+    title: "官方直播宣推",
     html: `
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
 
-      <p class="case-detail-kicker">网易互娱《大唐无双》· 2026 双十一</p>
-      <h3 class="case-detail-title">从直播预热到播后复盘</h3>
-      <p class="case-detail-lead">我独立撰写手游双十一新闻稿，也跟进端手游的商品与库存整理、上架测试和预告发布。开播时同步跟进现场，结束后继续跟进礼物寄出和数据汇总。</p>
+      <p class="case-detail-kicker">网易互娱《大唐无双》· 双十一 / 双十二</p>
+      <h3 class="case-detail-title">两场直播，同一套从线上到线下的流程</h3>
+      <p class="case-detail-lead">两场活动走同一套链路。我独立产出每场预热新闻稿，跟进商品清单、上架测试、线下现场执行和播后收尾；一套 SOP 跑完一场，下一场直接复用。</p>
       <div class="case-stats">
-        <span><b>50万+</b>直播观看</span>
-        <span><b>1</b>份可复用测试 SOP</span>
+        <span><b>2 场</b>官方直播</span>
+        <span><b>50万+</b>双十一观看</span>
         <span><b>100+</b>端手游商品</span>
       </div>
 
@@ -1241,8 +1241,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">预热 / LIVESTREAM PROMO</span>
           <div>
-            <h4 id="live-focus-title">独立撰写手游双十一预热稿</h4>
-            <p>对接产品确认游戏内玩法和道具规则，再<strong>独立写手游新闻稿</strong>。稿件先给开播时间和主推商品，再讲折扣、道具用途和游戏内同步活动；同时联系平面出主视觉与商品图，发布端游和手游的预告视频。</p>
+            <h4 id="live-focus-title">独立撰写两场直播预热稿</h4>
+            <p>对接产品确认游戏内玩法和道具规则，再<strong>独立写每场手游新闻稿</strong>。稿件先给开播信息和主推商品，再讲折扣、道具用途和游戏内同步活动；同时联系平面出主视觉与商品图，发布端游和手游的预告视频。</p>
           </div>
         </header>
         <div class="case-media is-pair" style="align-items: start;">
@@ -1274,6 +1274,18 @@ const DATA = {
             </figure>
           </div>
         </div>
+
+        <div class="case-media">
+          <figure class="case-shot">
+            <a class="shot-frame case-link-card" href="https://dt.163.com/news/official/2026/12/08/21520_1322281.html" target="_blank" rel="noopener">
+              <span class="case-tag">双十二 · 新闻稿</span>
+              <b>双十二直播特惠预热稿</b>
+              <p>独立撰写，主推商品、折扣和道具用途逐款核对，官网发布。</p>
+              <span class="shot-open">新窗口打开 ↗</span>
+            </a>
+            <figcaption><span class="focus-step" aria-hidden="true">04</span><b>双十二预热稿</b><span>官网新闻稿，外链查看</span></figcaption>
+          </figure>
+        </div>
       </section>
 
       <section class="case-node">
@@ -1283,13 +1295,13 @@ const DATA = {
           <span class="case-node-date">开播前</span>
           <div>
             <h4>整理商品库存，跟进上架测试</h4>
-            <p>端手游累计整理 <strong>100+</strong> 件商品，核对道具、价格、库存和限购。跟进 QA 先跑通一笔下单到道具到账的流程，再逐款核对上架结果。</p>
-            <p>把每一步的交付物、通过标准、每日同步内容和卡点处理写进测试 SOP，下次开播前可以照着检查。</p>
+            <p>两场直播累计整理 <strong>100+</strong> 件商品，核对道具、价格、库存和限购。跟进 QA 先跑通一笔下单到道具到账的流程，再逐款核对上架结果。</p>
+            <p>把每一步的交付物、通过标准、每日同步内容和卡点处理写进测试 SOP；双十一跑完一遍，双十二开播前直接照着检查。</p>
           </div>
         </header>
           </div>
 
-          <ol class="case-flow" aria-label="双十一直播执行链路">
+          <ol class="case-flow" aria-label="两场直播执行链路">
             <li>
               <span class="flow-no" aria-hidden="true">01</span>
               <b>选品</b>
@@ -1350,17 +1362,17 @@ const DATA = {
           <article class="case-card">
             <span class="case-tag">直播中</span>
             <h4 class="case-subhead" style="margin: 8px 0;">同步跟进直播现场</h4>
-            <p>开播后同步跟进现场进度。本次直播观看量 <strong>50 万+</strong>。</p>
+            <p>开播后同步跟进两场现场进度，双十一观看量 <strong>50 万+</strong>。</p>
           </article>
           <article class="case-card">
             <span class="case-tag">直播后</span>
             <h4 class="case-subhead" style="margin: 8px 0;">礼物寄出与数据复盘</h4>
-            <p>继续跟进直播礼物寄出，汇总直播数据、核算指标，整理本次直播复盘。</p>
+            <p>跟进礼物寄出，汇总两场直播数据、核算指标，问题写进下一场清单。</p>
           </article>
         </div>
         <div style="max-width: 470px; margin-top: 20px; --photo-height: clamp(190px, 55vw, 320px);">
           <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin-bottom: 10px;">
-            <h5 id="double11-photos-title" class="case-tag">双十一直播现场 · 2 张</h5>
+            <h5 id="double11-photos-title" class="case-tag">两场直播现场 · 3 张</h5>
             <span class="case-detail-text" style="font-size: 12px;">← 左右滑动 → · 点图放大</span>
           </div>
           <div role="region" aria-labelledby="double11-photos-title" tabindex="0" style="display: flex; gap: 12px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent;">
@@ -1368,13 +1380,19 @@ const DATA = {
               <a class="shot-frame" href="assets/case/double11-live-control.jpg" data-shot>
                 <img src="assets/previews/double11-live-control.webp" data-original-src="assets/case/double11-live-control.jpg" alt="双十一直播的导播工作区与布景，屏幕和纸面细节已遮挡" width="1000" height="1331" loading="lazy" decoding="async" style="height: var(--photo-height); object-fit: contain; background: #0b1117;" />
               </a>
-              <figcaption><b>01 / 02</b><span>导播工作区</span></figcaption>
+              <figcaption><b>01 / 03</b><span>双十一 · 导播工作区</span></figcaption>
             </figure>
             <figure class="case-shot" style="flex: 0 0 78%; max-width: 300px; scroll-snap-align: start;">
               <a class="shot-frame" href="assets/case/double11-live-stage.jpg" data-shot>
                 <img src="assets/previews/double11-live-stage.webp" data-original-src="assets/case/double11-live-stage.jpg" alt="从侧上方拍摄的双十一直播舞台和布景" width="1000" height="1331" loading="lazy" decoding="async" style="height: var(--photo-height); object-fit: contain; background: #0b1117;" />
               </a>
-              <figcaption><b>02 / 02</b><span>直播舞台</span></figcaption>
+              <figcaption><b>02 / 03</b><span>双十一 · 直播舞台</span></figcaption>
+            </figure>
+            <figure class="case-shot" style="flex: 0 0 78%; max-width: 300px; scroll-snap-align: start;">
+              <a class="shot-frame" href="assets/case/double12-studio.png" data-shot>
+                <img src="assets/case/double12-studio.png" alt="双十二直播棚内现场：机位、布景和桌台" width="1080" height="1437" loading="lazy" decoding="async" style="height: var(--photo-height); object-fit: contain; background: #0b1117;" />
+              </a>
+              <figcaption><b>03 / 03</b><span>双十二 · 棚内现场</span></figcaption>
             </figure>
           </div>
         </div>
