@@ -755,7 +755,7 @@ const DATA = {
           <div>
             <h4 id="daily-news">新闻稿：先出骨架，再往里填</h4>
             <p>官网的版本公告、活动预告、直播回顾都是我写。现在先让模型按固定结构出一版，我再对着活动规则逐条改，单篇从 <strong>48 小时压到 12 小时</strong>。</p>
-            <p>端游和手游两个站点各发一版，标题和首段分开写。下面三篇是最近的例子，点左边日期换。</p>
+            <p>端游和手游两个站点各发一版，标题和首段分开写。下面六篇是最近的例子，点左边日期换。</p>
           </div>
         </header>
         <div class="news-switch">
@@ -775,6 +775,21 @@ const DATA = {
               <b>玩法全解析</b>
               <span class="news-desc">首曝之后，把玩法拆开</span>
             </button>
+            <button class="news-item" type="button" role="tab" aria-selected="false" data-news="3" data-title="12.08 双十二直播特惠预热稿" data-href="https://dt.163.com/news/official/2026/12/08/21520_1322281.html">
+              <span class="news-date">12.08</span>
+              <b>双十二直播特惠稿</b>
+              <span class="news-desc">手游直播商品与折扣口径</span>
+            </button>
+            <button class="news-item" type="button" role="tab" aria-selected="false" data-news="4" data-title="12.10 十周年资料片「十载风华」预告" data-href="https://dt.163.com/news/official/2026/12/10/21520_1322650.html">
+              <span class="news-date">12.10</span>
+              <b>十周年资料片预告</b>
+              <span class="news-desc">手游周年版本与福利梳理</span>
+            </button>
+            <button class="news-item" type="button" role="tab" aria-selected="false" data-news="5" data-title="12.11 端游十六周年庆特服「神兵风云」" data-href="https://dtws.163.com/news/2026/12/11/11739_1322722.html">
+              <span class="news-date">12.11</span>
+              <b>周年庆特服招募</b>
+              <span class="news-desc">端游特服玩法与报名通道</span>
+            </button>
           </div>
           <figure class="news-stage">
             <div class="news-bar">
@@ -790,6 +805,30 @@ const DATA = {
               </div>
               <div class="news-slide" data-news="2">
                 <img src="assets/case/news-3.jpg" width="1000" height="2967" alt="《大唐无双》端游新闻页：「万国霸业」年末资料片玩法全解析" decoding="async" />
+              </div>
+              <div class="news-slide" data-news="3">
+                <a class="news-link-card" href="https://dt.163.com/news/official/2026/12/08/21520_1322281.html" target="_blank" rel="noopener">
+                  <span class="news-date">12.08 · 手游官网</span>
+                  <b>双十二直播特惠预热稿</b>
+                  <p>独立撰写，主推商品、折扣和道具用途逐款核对，官网发布。</p>
+                  <span class="shot-open">新窗口打开 ↗</span>
+                </a>
+              </div>
+              <div class="news-slide" data-news="4">
+                <a class="news-link-card" href="https://dt.163.com/news/official/2026/12/10/21520_1322650.html" target="_blank" rel="noopener">
+                  <span class="news-date">12.10 · 手游官网</span>
+                  <b>十周年资料片「十载风华」预告</b>
+                  <p>把周年版本的外观福利、主题盲盒、将星新形态和跨服团战拆成清单。</p>
+                  <span class="shot-open">新窗口打开 ↗</span>
+                </a>
+              </div>
+              <div class="news-slide" data-news="5">
+                <a class="news-link-card" href="https://dtws.163.com/news/2026/12/11/11739_1322722.html" target="_blank" rel="noopener">
+                  <span class="news-date">12.11 · 端游官网</span>
+                  <b>十六周年庆特服「神兵风云」</b>
+                  <p>特服养成主线、高手榜与神兵争霸赛，两条招募通道同步上线。</p>
+                  <span class="shot-open">新窗口打开 ↗</span>
+                </a>
               </div>
             </div>
             <figcaption class="news-foot">点击左侧切换 · 框内滚动阅读</figcaption>
