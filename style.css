@@ -3880,7 +3880,33 @@ html[data-theme="dark"] .sell-grid .vision-item figcaption {
 
 /* 落地页渐变面板：无展示图，标题说明 + 跳转按钮 */
 .case-media.is-hero { max-width: 820px; }
-.grad-panel { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.grad-panel {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px;
+}
+html[data-theme="light"] #view .focus-panel.grad-panel {
+  --focus-base: #d3e8ef;
+  --focus-end: #b7d7e3;
+  --focus-accent: #1f5d75;
+  --focus-line: #8fb9c6;
+  --focus-heading: #143847;
+  --focus-copy: #2f4f59;
+  background: radial-gradient(120% 90% at 16% 0%, rgba(255,255,255,.30), transparent 58%),
+    linear-gradient(135deg, #d3e8ef, #b7d7e3);
+  border-color: #8fb9c6;
+  border-top: 3px solid #1f5d75;
+}
+html[data-theme="dark"] #view .focus-panel.grad-panel {
+  --focus-base: #15303a;
+  --focus-end: #1d3c48;
+  --focus-accent: #b5ddeb;
+  --focus-line: #486672;
+  --focus-heading: #edf7fa;
+  --focus-copy: #cbd9df;
+  background: radial-gradient(120% 90% at 16% 0%, rgba(255,255,255,.10), transparent 58%),
+    linear-gradient(135deg, #15303a, #1d3c48);
+  border-color: #486672;
+  border-top-color: #b5ddeb;
+}
 .grad-panel-text { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; min-width: 0; }
 .grad-panel-text b { font-weight: 600; }
 .grad-panel-text span { color: var(--focus-copy); font-size: 13px; }
