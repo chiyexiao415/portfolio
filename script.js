@@ -1483,6 +1483,17 @@ const DATA = {
             </figcaption>
           </figure>
         </div>
+        <div class="case-media is-small">
+          <figure class="case-shot">
+            <a class="shot-frame case-link-card" href="https://mofang.163.com/activity/3PbHBm" target="_blank" rel="noopener">
+              <span class="case-tag">资料片网站</span>
+              <b>十载风华资料片站点</b>
+              <p>资料片上线站点，长图文、玩法更新与活动入口集合。</p>
+              <span class="shot-open">新窗口打开 ↗</span>
+            </a>
+            <figcaption><b>资料片网站</b><span>外链查看</span></figcaption>
+          </figure>
+        </div>
       </section>
 
       <section class="case-node" aria-labelledby="anni-block">
@@ -1519,24 +1530,15 @@ const DATA = {
             </figcaption>
           </figure>
         </div>
-        <div class="case-media is-pair">
-          <figure class="case-shot">
-            <a class="shot-frame case-link-card" href="https://mofang.163.com/activity/3PbHBm" target="_blank" rel="noopener">
-              <span class="case-tag">积木 H5</span>
-              <b>资料片预约抽奖活动</b>
-              <p>活动正式上线页面，转盘抽奖、预约人数与资料片爆料轮播。</p>
-              <span class="shot-open">新窗口打开 ↗</span>
-            </a>
-            <figcaption><b>宣发活动页</b><span>外链查看</span></figcaption>
-          </figure>
+        <div class="case-media is-small">
           <figure class="case-shot">
             <a class="shot-frame case-link-card" href="https://mofang.163.com/activity/3Pbbew" target="_blank" rel="noopener">
-              <span class="case-tag">测试环境</span>
-              <b>活动落地测试页</b>
-              <p>上线前验收用的测试版本，对照需求文档逐项检查。</p>
+              <span class="case-tag">正式落地</span>
+              <b>预约抽奖活动落地页</b>
+              <p>正式上线版本，对照需求文档与测试表逐项验收。</p>
               <span class="shot-open">新窗口打开 ↗</span>
             </a>
-            <figcaption><b>落地测试页</b><span>外链查看</span></figcaption>
+            <figcaption><b>活动落地页</b><span>外链查看</span></figcaption>
           </figure>
         </div>
       </section>
@@ -1564,31 +1566,11 @@ const DATA = {
           </figure>
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-              <img src="assets/case/anni-mobile.jpg" alt="移动端官网十周年资料片换肤首页" width="420" height="320" loading="lazy" decoding="async" />
+              <img src="assets/case/anni-mobile.jpg" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <b>移动端官网</b><span>十周年资料片主题换肤</span>
             </figcaption>
-          </figure>
-        </div>
-        <div class="case-media is-pair">
-          <figure class="case-shot">
-            <a class="shot-frame case-link-card" href="https://dt.163.com/" target="_blank" rel="noopener">
-              <span class="case-tag">官网 · PC</span>
-              <b>大唐无双官网首页</b>
-              <p>PC 端上线版本，十周年资料片主题换肤。</p>
-              <span class="shot-open">新窗口打开 ↗</span>
-            </a>
-            <figcaption><b>PC 官网</b><span>外链查看</span></figcaption>
-          </figure>
-          <figure class="case-shot">
-            <a class="shot-frame case-link-card" href="https://test.nie.163.com/test_html/dt/m/index.html" target="_blank" rel="noopener">
-              <span class="case-tag">官网 · 移动端</span>
-              <b>移动端官网测试页</b>
-              <p>移动端换肤测试版本，对照 PC 端主题核对版式。</p>
-              <span class="shot-open">新窗口打开 ↗</span>
-            </a>
-            <figcaption><b>移动官网</b><span>外链查看</span></figcaption>
           </figure>
         </div>
       </section>
