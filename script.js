@@ -594,7 +594,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg" data-original-src="assets/case/anni-thumb.jpg" alt="" width="3" height="2" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden85" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1529,13 +1529,13 @@ const DATA = {
         </div>
         <div class="case-media is-small">
           <figure class="case-shot">
-            <a class="shot-frame case-link-card" href="https://mofang.163.com/activity/3Pbbew" target="_blank" rel="noopener">
-              <span class="case-tag">正式落地</span>
-              <b>预约抽奖活动落地页</b>
-              <p>正式上线版本，对照需求文档与测试表逐项验收。</p>
-              <span class="shot-open">新窗口打开 ↗</span>
+            <a class="shot-frame" href="assets/case/anni-h5.jpg" data-shot>
+              <img src="assets/case/anni-h5.jpg" alt="预约抽奖活动落地页主界面：十载风华主题与各活动入口" width="900" height="482" loading="lazy" decoding="async" />
             </a>
-            <figcaption><b>活动落地页</b><span>外链查看</span></figcaption>
+            <figcaption>
+              <b>活动落地页</b><span>正式上线版本，对照需求文档与测试表验收</span>
+              <a class="shot-open" href="https://mofang.163.com/activity/3Pbbew" target="_blank" rel="noopener">新窗口打开 ↗</a>
+            </figcaption>
           </figure>
         </div>
       </section>
@@ -1564,7 +1564,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden83" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden85" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1593,37 +1593,69 @@ const DATA = {
 
       <section class="case-node" aria-labelledby="anni-articles">
         <header class="case-node-head">
-          <span class="case-node-date">稿件排布</span>
+          <span class="case-node-date">05 / 稿件排布</span>
           <div>
-            <h4 id="anni-articles">三平台各三篇：预热、解析、上线宣传</h4>
-            <p>同一个资料片，三个渠道的稿子按节点错开：预热先抛更新信息，解析把玩法拆开讲，上线宣传再回收福利和入口。</p>
+            <h4 id="anni-articles">三平台共创：预热、解析、上线宣传各一组</h4>
+            <p>同一个资料片，官网、公众号、网易大神三个渠道按节点错开发稿：预热先抛更新信息，解析把玩法拆开讲，上线宣传再回收福利和入口。</p>
           </div>
         </header>
-        <div class="case-media" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+        <div class="case-media is-narrow">
           <article class="case-card">
-            <span class="case-tag">官网</span>
+            <span class="case-tag">官网 / 公众号 / 网易大神 · 三平台共创</span>
             <ul class="resume-list">
               <li>资料片预热稿</li>
               <li>资料片解析稿</li>
               <li>正式落地宣传稿</li>
             </ul>
           </article>
-          <article class="case-card">
-            <span class="case-tag">公众号</span>
-            <ul class="resume-list">
-              <li>资料片预热稿</li>
-              <li>资料片解析稿</li>
-              <li>正式落地宣传稿</li>
-            </ul>
-          </article>
-          <article class="case-card">
-            <span class="case-tag">网易大神</span>
-            <ul class="resume-list">
-              <li>资料片预热稿</li>
-              <li>资料片解析稿</li>
-              <li>正式落地宣传稿</li>
-            </ul>
-          </article>
+        </div>
+      </section>
+
+      <section class="case-node" aria-labelledby="anni-sell">
+        <header class="case-node-head">
+          <span class="case-node-date">06 / 商店卖点图</span>
+          <div>
+            <h4 id="anni-sell">十周年卖点图：手机 / Pad 商店下载宣传</h4>
+            <p>六张横版卖点图同步上架手机、Pad 应用商店，按首图、玩法、将星、守城、福利、外观分组；版式、截图编排与文案由我设计，人物主视觉对接平面出图。</p>
+          </div>
+        </header>
+        <div class="vision-grid">
+          <figure class="vision-item">
+            <a class="vision-frame" href="assets/case/anni-sell-1.jpg" data-shot>
+              <img src="assets/case/anni-sell-1.jpg" alt="商店卖点图首图：十载无双踏歌行资料片主视觉" width="1000" height="462" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>首图：十载无双踏歌行 · 资料片主视觉</figcaption>
+          </figure>
+          <figure class="vision-item">
+            <a class="vision-frame" href="assets/case/anni-sell-2.jpg" data-shot>
+              <img src="assets/case/anni-sell-2.jpg" alt="商店卖点图龙门镖客：镖车争锋二十人团战" width="1000" height="462" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>龙门镖客：镖车争锋 20V20 团战</figcaption>
+          </figure>
+          <figure class="vision-item">
+            <a class="vision-frame" href="assets/case/anni-sell-3.jpg" data-shot>
+              <img src="assets/case/anni-sell-3.jpg" alt="商店卖点图将星焕新：广寒仙姬与佛魔一念" width="1000" height="462" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>将星焕新：广寒仙姬 · 佛魔一念</figcaption>
+          </figure>
+          <figure class="vision-item">
+            <a class="vision-frame" href="assets/case/anni-sell-4.jpg" data-shot>
+              <img src="assets/case/anni-sell-4.jpg" alt="商店卖点图名将守城：南瓜夜袭守城战" width="1000" height="462" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>名将守城：南瓜夜袭守城战</figcaption>
+          </figure>
+          <figure class="vision-item">
+            <a class="vision-frame" href="assets/case/anni-sell-5.jpg" data-shot>
+              <img src="assets/case/anni-sell-5.jpg" alt="商店卖点图十年有礼：周年抽奖福利" width="1000" height="462" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>十年有礼：周年抽奖福利</figcaption>
+          </figure>
+          <figure class="vision-item">
+            <a class="vision-frame" href="assets/case/anni-sell-6.jpg" data-shot>
+              <img src="assets/case/anni-sell-6.jpg" alt="商店卖点图为你珍藏：免费外观任选" width="1000" height="462" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>为你珍藏：免费外观任选</figcaption>
+          </figure>
         </div>
       </section>
 
