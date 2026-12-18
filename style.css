@@ -1543,6 +1543,7 @@ html[data-theme="dark"] .hint kbd { border-bottom-color: rgba(255, 255, 255, .22
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: auto;
   padding: clamp(16px, 4vw, 56px);
   background: rgba(4, 6, 10, .92);
   backdrop-filter: blur(6px);
@@ -1553,8 +1554,10 @@ html[data-theme="dark"] .hint kbd { border-bottom-color: rgba(255, 255, 255, .22
 }
 .lightbox.open { opacity: 1; visibility: visible; }
 .lightbox img {
-  max-width: 100%;
-  max-height: 100%;
+  max-width: min(100%, 1100px);
+  max-height: none;
+  height: auto;
+  margin: auto;
   object-fit: contain;
   border: 1px solid var(--line);
   box-shadow: 0 20px 60px rgba(0, 0, 0, .6);
@@ -1822,7 +1825,7 @@ html[data-theme="light"] .case-detail-text { color: #4a4136; }
 }
 
 .case-media { display: grid; gap: 16px; }
-.case-media.is-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.case-media.is-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 .case-media.is-trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .case-media.is-narrow { max-width: 800px; }
 .case-media.is-small { max-width: 520px; }
@@ -2185,8 +2188,11 @@ html[data-theme="light"] .personal-hero-copy p { color: rgba(255, 248, 239, .76)
 .focus-panel {
   padding: clamp(18px, 3.5vw, 34px);
   border: 1px solid var(--focus-line);
-  border-top: 2px solid var(--focus-line);
-  background: linear-gradient(120deg, var(--focus-base), var(--focus-end));
+  border-top: 2px solid var(--focus-accent);
+  border-radius: 16px;
+  background:
+    radial-gradient(120% 90% at 16% 0%, rgba(255, 255, 255, .10), transparent 58%),
+    linear-gradient(135deg, var(--focus-base), var(--focus-end));
   color: var(--focus-heading);
 }
 .focus-panel.is-version {
@@ -3196,10 +3202,10 @@ html[data-theme="light"] .case-node.focus-panel {
   box-shadow: 0 22px 54px -42px rgba(60, 48, 36, .42);
 }
 html[data-theme="light"] .focus-panel.is-version {
-  --focus-base: #f4f2ea;
-  --focus-end: #e6ede9;
-  --focus-line: #a9c0b9;
-  --focus-card: #fcfbf6;
+  --focus-base: #edf3ee;
+  --focus-end: #d9e9e2;
+  --focus-line: #93b8ab;
+  --focus-card: #fbfdf9;
 }
 html[data-theme="light"] .focus-panel.is-live {
   --focus-base: #fbf2e8;

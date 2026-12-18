@@ -1485,9 +1485,9 @@ const DATA = {
         </div>
       </section>
 
-      <section class="case-node" aria-labelledby="anni-block">
+      <section class="case-node focus-panel is-version" aria-labelledby="anni-block">
         <header class="case-node-head">
-          <span class="case-node-date">积木活动</span>
+          <span class="focus-kicker">02 / 积木活动</span>
           <div>
             <h4 id="anni-block">预约抽奖活动，需求文档逐项落地</h4>
             <p>活动页由我出需求：封面主副标题和活动时间、转盘奖池（奖品、数量、概率）、任务设置（登录、累充 6 元、累充 60 元、邀请新回流）、累充回馈返场档位、资料片爆料轮播、各弹窗文案和规则说明；落地前对照测试表逐项验收。</p>
@@ -1506,18 +1506,26 @@ const DATA = {
               <a class="shot-open" href="assets/case/anni-block-doc.jpg" target="_blank" rel="noopener">原图 ↗</a>
             </figcaption>
           </figure>
-          <figure class="case-shot is-scroll">
-            <div class="shot-box">
+          <div class="case-media">
+            <figure class="case-shot">
+              <a class="shot-frame" href="assets/case/anni-pool.jpg" data-shot>
+                <img src="assets/case/anni-pool.jpg" alt="抽奖转盘奖池奖励配置：奖品、数量、概率与类型" width="900" height="463" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>
+                <b>奖池奖励配置</b><span>8 个奖品，数量与概率逐项核对</span>
+                <a class="shot-open" href="assets/case/anni-pool.jpg" target="_blank" rel="noopener">原图 ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="case-shot">
               <a class="shot-frame" href="assets/case/anni-test.jpg" data-shot>
                 <img src="assets/case/anni-test.jpg" alt="积木活动落地测试表格：页面模块与设计注意" width="900" height="465" loading="lazy" decoding="async" />
               </a>
-              <span class="shot-hint">图内可上下滚动</span>
-            </div>
-            <figcaption>
-              <b>落地测试表</b><span>上线前对照逐项验收</span>
-              <a class="shot-open" href="assets/case/anni-test.jpg" target="_blank" rel="noopener">原图 ↗</a>
-            </figcaption>
-          </figure>
+              <figcaption>
+                <b>落地测试表</b><span>上线前对照逐项验收</span>
+                <a class="shot-open" href="assets/case/anni-test.jpg" target="_blank" rel="noopener">原图 ↗</a>
+              </figcaption>
+            </figure>
+          </div>
         </div>
         <div class="case-media is-small">
           <figure class="case-shot">
@@ -1532,9 +1540,9 @@ const DATA = {
         </div>
       </section>
 
-      <section class="case-node" aria-labelledby="anni-site">
+      <section class="case-node focus-panel is-version" aria-labelledby="anni-site">
         <header class="case-node-head">
-          <span class="case-node-date">官网换肤</span>
+          <span class="focus-kicker">03 / 官网换肤</span>
           <div>
             <h4 id="anni-site">PC 和手机端官网同步换上十周年主题</h4>
             <p>资料片上线期间，官网首页换成十周年资料片主视觉，PC 端和移动端各一套版式。</p>
@@ -1556,7 +1564,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden82" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden83" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1569,7 +1577,7 @@ const DATA = {
 
       <section class="case-node" aria-labelledby="anni-sms">
         <header class="case-node-head">
-          <span class="case-node-date">召回短信</span>
+          <span class="case-node-date">04 / 召回短信</span>
           <div>
             <h4 id="anni-sms">给回流用户发一条召集短信</h4>
             <p>短信讲上线信息、免费外观坐骑和抽奖，带短链直接跳活动页；注明拒收回复 R。</p>
