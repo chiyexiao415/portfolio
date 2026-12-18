@@ -476,7 +476,7 @@ const DATA = {
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 01 / OFFICIAL CHANNELS</span>
             <h3>官方内容与社媒运营</h3>
-            <p>资料片与赛事 · 两场直播 · 互动 H5 · 日常内容</p>
+            <p>资料片与赛事 · 两场直播 · 周年资料片 · 日常内容</p>
             <div class="work-entry-stats">
               <span><b>100w+</b>赛事直播观看</span>
               <span><b>100w+</b>两场直播观看</span>
@@ -588,14 +588,17 @@ const DATA = {
               <span class="work-action">查看内容分类 <span aria-hidden="true">↗</span></span>
             </a>
 
-            <article class="project-card tone-violet">
-              <div class="project-card-heading">
-                <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
-                <h4>手游年末资料片 + H5</h4>
+            <a class="project-card tone-violet" href="#caseAnniversary" data-goto="caseAnniversary">
+              <div class="project-card-heading has-preview">
+                <div>
+                  <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
+                  <h4>十周年资料片「十载风华」</h4>
+                </div>
+                <img class="project-preview" src="assets/case/anni-thumb.jpg" data-original-src="assets/case/anni-thumb.jpg" alt="" width="3" height="2" loading="lazy" decoding="async" />
               </div>
-              <p>年末资料片的配套 H5 互动还在制作，上线后补作品和复盘。</p>
-              <span class="project-status">制作中</span>
-            </article>
+              <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
+              <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
+            </a>
           </div>
         </div>
       </section>
@@ -1425,6 +1428,226 @@ const DATA = {
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
     `,
   },
+  caseAnniversary: {
+    en: "10TH ANNIVERSARY VERSION",
+    title: "十周年资料片「十载风华」",
+    html: `
+      <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
+
+      <p class="case-detail-kicker">网易互娱《大唐无双》· 手游十周年资料片</p>
+      <h3 class="case-detail-title">从预热稿到上线，一套资料片配套宣发</h3>
+      <p class="case-detail-lead">资料片「十载风华」从预热到正式落地，官网、公众号、大神三平台各出一组稿：预热、解析、上线宣传各一篇。配套做了一个预约抽奖积木活动，双端官网换肤，以及一条召回回流用户的短信。</p>
+
+      <div class="case-stats">
+        <span><b>9 篇</b>三平台稿件</span>
+        <span><b>1 个</b>预约抽奖积木活动</span>
+        <span><b>双端</b>官网换肤</span>
+        <span><b>1 条</b>召回短信</span>
+      </div>
+
+      <section class="case-node focus-panel is-version" aria-labelledby="anni-longtext">
+        <header class="case-node-head">
+          <span class="focus-kicker">01 / 资料片长图文</span>
+          <div>
+            <h4 id="anni-longtext">先写草稿框架，再出成品长图</h4>
+            <p>长图文先按福利、外观、新玩法、赛季分段写草稿，把每块要讲的更新点列清楚；成品长图用于官网和社媒发布，玩家顺着往下翻就能看完这次资料片改了什么。</p>
+          </div>
+        </header>
+        <div class="case-media is-pair">
+          <figure class="case-shot is-scroll">
+            <div class="shot-box">
+              <div class="shot-frame" tabindex="0" role="region" aria-label="长图文草稿文档，可上下滚动">
+                <img src="assets/case/anni-draft.jpg" alt="十载风华资料片长图文草稿文档" width="780" height="3924" loading="lazy" decoding="async" />
+              </div>
+              <span class="shot-hint">图内可上下滚动</span>
+            </div>
+            <figcaption>
+              <span class="focus-step" aria-hidden="true">01</span>
+              <b>草稿文档</b>
+              <span>按福利、外观、玩法、赛季拆信息</span>
+              <a class="shot-open" href="assets/case/anni-draft.jpg" target="_blank" rel="noopener">原图 ↗</a>
+            </figcaption>
+          </figure>
+          <figure class="case-shot is-scroll">
+            <div class="shot-box">
+              <div class="shot-frame" tabindex="0" role="region" aria-label="成品资料片长图文，可上下滚动">
+                <img src="assets/case/anni-final.jpg" alt="十载风华成品资料片长图文" width="780" height="4916" loading="lazy" decoding="async" />
+              </div>
+              <span class="shot-hint">图内可上下滚动</span>
+            </div>
+            <figcaption>
+              <span class="focus-step" aria-hidden="true">02</span>
+              <b>成品 · 资料片长图文</b>
+              <span>官网与社媒发布版本</span>
+              <a class="shot-open" href="assets/case/anni-final.jpg" target="_blank" rel="noopener">原图 ↗</a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-node" aria-labelledby="anni-block">
+        <header class="case-node-head">
+          <span class="case-node-date">积木活动</span>
+          <div>
+            <h4 id="anni-block">预约抽奖活动，需求文档逐项落地</h4>
+            <p>活动页由我出需求：封面主副标题和活动时间、转盘奖池（奖品、数量、概率）、任务设置（登录、累充 6 元、累充 60 元、邀请新回流）、累充回馈返场档位、资料片爆料轮播、各弹窗文案和规则说明；落地前对照测试表逐项验收。</p>
+          </div>
+        </header>
+        <div class="case-media is-pair">
+          <figure class="case-shot is-scroll">
+            <div class="shot-box">
+              <div class="shot-frame" tabindex="0" role="region" aria-label="积木活动需求文档，可上下滚动">
+                <img src="assets/case/anni-block-doc.jpg" alt="预约抽奖积木活动需求文档：奖池、任务、回馈、弹窗与规则" width="780" height="3977" loading="lazy" decoding="async" />
+              </div>
+              <span class="shot-hint">图内可上下滚动</span>
+            </div>
+            <figcaption>
+              <b>活动需求文档</b><span>奖池、任务、累充回馈、弹窗文案与规则</span>
+              <a class="shot-open" href="assets/case/anni-block-doc.jpg" target="_blank" rel="noopener">原图 ↗</a>
+            </figcaption>
+          </figure>
+          <figure class="case-shot is-scroll">
+            <div class="shot-box">
+              <div class="shot-frame" tabindex="0" role="region" aria-label="落地测试表格，可上下滚动">
+                <img src="assets/case/anni-test.jpg" alt="积木活动落地测试表格：页面模块与设计注意" width="900" height="465" loading="lazy" decoding="async" />
+              </div>
+              <span class="shot-hint">图内可上下滚动</span>
+            </div>
+            <figcaption>
+              <b>落地测试表</b><span>上线前对照逐项验收</span>
+              <a class="shot-open" href="assets/case/anni-test.jpg" target="_blank" rel="noopener">原图 ↗</a>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="case-media is-pair">
+          <figure class="case-shot">
+            <a class="shot-frame case-link-card" href="https://mofang.163.com/activity/3PbHBm" target="_blank" rel="noopener">
+              <span class="case-tag">积木 H5</span>
+              <b>资料片预约抽奖活动</b>
+              <p>活动正式上线页面，转盘抽奖、预约人数与资料片爆料轮播。</p>
+              <span class="shot-open">新窗口打开 ↗</span>
+            </a>
+            <figcaption><b>宣发活动页</b><span>外链查看</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame case-link-card" href="https://mofang.163.com/activity/3Pbbew" target="_blank" rel="noopener">
+              <span class="case-tag">测试环境</span>
+              <b>活动落地测试页</b>
+              <p>上线前验收用的测试版本，对照需求文档逐项检查。</p>
+              <span class="shot-open">新窗口打开 ↗</span>
+            </a>
+            <figcaption><b>落地测试页</b><span>外链查看</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-node" aria-labelledby="anni-site">
+        <header class="case-node-head">
+          <span class="case-node-date">官网换肤</span>
+          <div>
+            <h4 id="anni-site">PC 和手机端官网同步换上十周年主题</h4>
+            <p>资料片上线期间，官网首页换成十周年资料片主视觉，PC 端和移动端各一套版式。</p>
+          </div>
+        </header>
+        <div class="case-media is-pair">
+          <figure class="case-shot is-scroll">
+            <div class="shot-box">
+              <div class="shot-frame" tabindex="0" role="region" aria-label="PC 端官网换肤页面，可上下滚动">
+                <img src="assets/case/anni-pc.jpg" alt="PC 端官网十周年资料片换肤首页" width="1000" height="2015" loading="lazy" decoding="async" />
+              </div>
+              <span class="shot-hint">图内可上下滚动</span>
+            </div>
+            <figcaption>
+              <b>PC 端官网</b><span>十周年资料片主题换肤</span>
+              <a class="shot-open" href="assets/case/anni-pc.jpg" target="_blank" rel="noopener">原图 ↗</a>
+            </figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
+              <img src="assets/case/anni-mobile.jpg" alt="移动端官网十周年资料片换肤首页" width="420" height="320" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>
+              <b>移动端官网</b><span>十周年资料片主题换肤</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="case-media is-pair">
+          <figure class="case-shot">
+            <a class="shot-frame case-link-card" href="https://dt.163.com/" target="_blank" rel="noopener">
+              <span class="case-tag">官网 · PC</span>
+              <b>大唐无双官网首页</b>
+              <p>PC 端上线版本，十周年资料片主题换肤。</p>
+              <span class="shot-open">新窗口打开 ↗</span>
+            </a>
+            <figcaption><b>PC 官网</b><span>外链查看</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame case-link-card" href="https://test.nie.163.com/test_html/dt/m/index.html" target="_blank" rel="noopener">
+              <span class="case-tag">官网 · 移动端</span>
+              <b>移动端官网测试页</b>
+              <p>移动端换肤测试版本，对照 PC 端主题核对版式。</p>
+              <span class="shot-open">新窗口打开 ↗</span>
+            </a>
+            <figcaption><b>移动官网</b><span>外链查看</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-node" aria-labelledby="anni-sms">
+        <header class="case-node-head">
+          <span class="case-node-date">召回短信</span>
+          <div>
+            <h4 id="anni-sms">给回流用户发一条召集短信</h4>
+            <p>短信讲上线信息、免费外观坐骑和抽奖，带短链直接跳活动页；注明拒收回复 R。</p>
+          </div>
+        </header>
+        <figure class="case-shot" style="max-width: 560px;">
+          <a class="shot-frame" href="assets/case/anni-sms.jpg" data-shot>
+            <img src="assets/case/anni-sms.jpg" alt="十周年资料片召回短信：上线信息、免费好礼与短链" width="560" height="321" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>召回短信截图</b><span>短链跳转预约活动页</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="case-node" aria-labelledby="anni-articles">
+        <header class="case-node-head">
+          <span class="case-node-date">稿件排布</span>
+          <div>
+            <h4 id="anni-articles">三平台各三篇：预热、解析、上线宣传</h4>
+            <p>同一个资料片，三个渠道的稿子按节点错开：预热先抛更新信息，解析把玩法拆开讲，上线宣传再回收福利和入口。</p>
+          </div>
+        </header>
+        <div class="case-media" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+          <article class="case-card">
+            <span class="case-tag">官网</span>
+            <ul class="resume-list">
+              <li>资料片预热稿</li>
+              <li>资料片解析稿</li>
+              <li>正式落地宣传稿</li>
+            </ul>
+          </article>
+          <article class="case-card">
+            <span class="case-tag">公众号</span>
+            <ul class="resume-list">
+              <li>资料片预热稿</li>
+              <li>资料片解析稿</li>
+              <li>正式落地宣传稿</li>
+            </ul>
+          </article>
+          <article class="case-card">
+            <span class="case-tag">网易大神</span>
+            <ul class="resume-list">
+              <li>资料片预热稿</li>
+              <li>资料片解析稿</li>
+              <li>正式落地宣传稿</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
+    `,
+  },
   caseRoseGarden: {
     en: "ROSE GARDEN",
     title: "红桃皇后的玻璃玫瑰花园",
@@ -2226,6 +2449,7 @@ const VIEW_PARENTS = {
   officialDaily: "officialContent",
   caseContent: "officialContent",
   caseDouble11: "officialContent",
+  caseAnniversary: "officialContent",
   caseStarPlan: "creatorWork",
   casePersonalAccount: "creatorWork",
   caseCodeData: "dataWork",
@@ -2520,6 +2744,11 @@ const PET_LINES = {
     "手游预热稿我写的，点开能看长图。",
     "这页短，材料集中，两分钟看完。",
     "稿子改了好几轮，最后那版才发。",
+  ],
+  caseAnniversary: [
+    "长图文草稿和成品都能在框里往下滑。",
+    "积木活动需求、落地测试表、双端官网换肤和召回短信都在这页。",
+    "外链卡片点进去就是正式活动页。",
   ],
   caseStarPlan: [
     "左边我写的招募稿，右边设计做的成图。",
