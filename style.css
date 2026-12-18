@@ -3703,12 +3703,23 @@ html[data-theme="light"] #view .case-milestone:nth-child(2n) {
   border: 1px solid #e4ddce;
   border-top: 3px solid #cfd6d0;
 }
-html[data-theme="light"] #view .focus-panel,
-html[data-theme="light"] #view .focus-panel.is-live {
+html[data-theme="light"] #view .focus-panel {
   background: linear-gradient(160deg, #f4f2ec 0%, #fbf9f5 55%, #efede6 100%);
   border: 1px solid #dcd5c5;
   border-top: 3px solid #c3cdc7;
   box-shadow: none;
+}
+html[data-theme="light"] #view .focus-panel.is-version {
+  background: radial-gradient(120% 90% at 16% 0%, rgba(181, 221, 235, .20), transparent 58%),
+    linear-gradient(160deg, #eef4f5 0%, #dce9ec 100%);
+  border-color: #a7bec4;
+  border-top-color: #255d72;
+}
+html[data-theme="light"] #view .focus-panel.is-live {
+  background: radial-gradient(120% 90% at 16% 0%, rgba(255, 195, 157, .20), transparent 58%),
+    linear-gradient(160deg, #fbf1e7 0%, #f1dfd2 100%);
+  border-color: #d5ad96;
+  border-top-color: #954328;
 }
 /* ---------- 质感层：纸卡 + 柔光阴影 + 幽灵编号，参考编辑排版 ---------- */
 .work-index { gap: 18px 20px; }
