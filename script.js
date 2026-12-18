@@ -594,7 +594,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden89" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden90" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1303,13 +1303,8 @@ const DATA = {
         </div>
 
         <div class="case-media">
-          <figure class="case-shot">
-            <a class="shot-frame case-link-card" href="https://dt.163.com/news/official/2026/12/08/21520_1322281.html" target="_blank" rel="noopener">
-              <span class="case-tag">双十二 · 新闻稿</span>
-              <b>双十二直播特惠预热稿</b>
-              <p>独立撰写，主推商品、折扣和道具用途逐款核对，官网发布。</p>
-              <span class="shot-open">新窗口打开 ↗</span>
-            </a>
+          <figure class="case-shot link-tag-card">
+            <a class="web-link" href="https://dt.163.com/news/official/2026/12/08/21520_1322281.html" target="_blank" rel="noopener">点此跳转网页 ↗</a>
             <figcaption><span class="focus-step" aria-hidden="true">04</span><b>双十二预热稿</b><span>官网新闻稿，外链查看</span></figcaption>
           </figure>
         </div>
@@ -1561,7 +1556,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden89" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden90" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>

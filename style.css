@@ -3825,21 +3825,29 @@ html[data-theme="light"] #app {
 .work-entry p { line-height: 1.7; }
 
 /* 外链新闻稿卡片 */
-.case-link-card {
+/* 外链小标卡：只放一个框起来的跳转标，标题说明在下方 caption，去掉外层相框 */
+.link-tag-card {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  min-height: 220px;
-  padding: 24px 24px 20px;
-  border: 1px solid var(--line);
-  background: rgba(13, 19, 26, .55);
-  text-decoration: none;
+  max-width: 520px;
+  border: none;
+  background: transparent;
 }
-.case-link-card b { font-size: 17px; font-weight: 600; color: var(--text); }
-.case-link-card p { font-size: 14px; line-height: 1.8; color: #b7c6d2; }
-.case-link-card .shot-open { margin-left: 0; margin-top: auto; }
-html[data-theme="light"] .case-link-card { background: rgba(255, 253, 249, .72); }
-html[data-theme="light"] .case-link-card p { color: #4a4136; }
+.link-tag-card > .web-link {
+  align-self: flex-start;
+  margin: 4px 0 12px;
+}
+html[data-theme="light"] #view .case-shot.link-tag-card,
+html[data-theme="dark"] #view .case-shot.link-tag-card {
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+.case-shot.link-tag-card figcaption {
+  border-top: none;
+  padding: 0;
+}
 /* 新闻稿列表滚动 */
 .news-list { max-height: 520px; overflow-y: auto; scrollbar-width: thin; }
 
