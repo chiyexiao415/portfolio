@@ -594,7 +594,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden91" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden92" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1440,7 +1440,7 @@ const DATA = {
         <span><b>1 条</b>召回短信</span>
       </div>
 
-      <section class="case-node focus-panel is-version" aria-labelledby="anni-longtext">
+      <section class="case-node focus-panel is-version is-hero" aria-labelledby="anni-longtext">
         <header class="case-node-head">
           <span class="focus-kicker">01 / 资料片长图文</span>
           <div>
@@ -1556,7 +1556,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden91" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden92" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
