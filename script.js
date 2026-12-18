@@ -1566,7 +1566,7 @@ const DATA = {
           </figure>
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-              <img src="assets/case/anni-mobile.jpg" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+              <img src="assets/case/anni-mobile.jpg?v=rose-garden80" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <b>移动端官网</b><span>十周年资料片主题换肤</span>
