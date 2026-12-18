@@ -3842,3 +3842,38 @@ html[data-theme="light"] .case-link-card { background: rgba(255, 253, 249, .72);
 html[data-theme="light"] .case-link-card p { color: #4a4136; }
 /* 新闻稿列表滚动 */
 .news-list { max-height: 520px; overflow-y: auto; scrollbar-width: thin; }
+
+/* 醒目网页跳转按钮 */
+.web-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+  padding: 7px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .03em;
+}
+.web-link:hover { background: var(--accent); color: #fff; }
+.focus-panel .web-link {
+  border-color: var(--focus-accent);
+  background: color-mix(in srgb, var(--focus-accent) 18%, transparent);
+  color: var(--focus-accent);
+}
+.focus-panel .web-link:hover { background: var(--focus-accent); color: var(--focus-heading); }
+
+/* 卖点图文案独立底色 */
+.sell-grid .vision-item figcaption {
+  background: linear-gradient(135deg, #e6f1ec, #f2f6f1);
+  color: #22322c;
+  border-top-color: #c3d8cf;
+}
+html[data-theme="dark"] .sell-grid .vision-item figcaption {
+  background: rgba(24, 42, 36, .85);
+  color: #cbd9d2;
+  border-top-color: #35504a;
+}
