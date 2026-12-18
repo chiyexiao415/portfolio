@@ -1456,9 +1456,9 @@ const DATA = {
         <div class="case-media is-pair">
           <figure class="case-shot is-scroll">
             <div class="shot-box">
-              <div class="shot-frame" tabindex="0" role="region" aria-label="长图文草稿文档，可上下滚动">
+              <a class="shot-frame" href="assets/case/anni-draft.jpg" data-shot>
                 <img src="assets/case/anni-draft.jpg" alt="十载风华资料片长图文草稿文档" width="780" height="3924" loading="lazy" decoding="async" />
-              </div>
+              </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
             <figcaption>
@@ -1470,28 +1470,17 @@ const DATA = {
           </figure>
           <figure class="case-shot is-scroll">
             <div class="shot-box">
-              <div class="shot-frame" tabindex="0" role="region" aria-label="成品资料片长图文，可上下滚动">
+              <a class="shot-frame" href="assets/case/anni-final.jpg" data-shot>
                 <img src="assets/case/anni-final.jpg" alt="十载风华成品资料片长图文" width="780" height="4916" loading="lazy" decoding="async" />
-              </div>
+              </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
             <figcaption>
               <span class="focus-step" aria-hidden="true">02</span>
               <b>成品 · 资料片长图文</b>
               <span>官网与社媒发布版本</span>
-              <a class="shot-open" href="assets/case/anni-final.jpg" target="_blank" rel="noopener">原图 ↗</a>
+              <a class="shot-open" href="https://mofang.163.com/activity/3PbHBm" target="_blank" rel="noopener">新窗口打开 ↗</a>
             </figcaption>
-          </figure>
-        </div>
-        <div class="case-media is-small">
-          <figure class="case-shot">
-            <a class="shot-frame case-link-card" href="https://mofang.163.com/activity/3PbHBm" target="_blank" rel="noopener">
-              <span class="case-tag">资料片网站</span>
-              <b>十载风华资料片站点</b>
-              <p>资料片上线站点，长图文、玩法更新与活动入口集合。</p>
-              <span class="shot-open">新窗口打开 ↗</span>
-            </a>
-            <figcaption><b>资料片网站</b><span>外链查看</span></figcaption>
           </figure>
         </div>
       </section>
@@ -1507,9 +1496,9 @@ const DATA = {
         <div class="case-media is-pair">
           <figure class="case-shot is-scroll">
             <div class="shot-box">
-              <div class="shot-frame" tabindex="0" role="region" aria-label="积木活动需求文档，可上下滚动">
+              <a class="shot-frame" href="assets/case/anni-block-doc.jpg" data-shot>
                 <img src="assets/case/anni-block-doc.jpg" alt="预约抽奖积木活动需求文档：奖池、任务、回馈、弹窗与规则" width="780" height="3977" loading="lazy" decoding="async" />
-              </div>
+              </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
             <figcaption>
@@ -1519,9 +1508,9 @@ const DATA = {
           </figure>
           <figure class="case-shot is-scroll">
             <div class="shot-box">
-              <div class="shot-frame" tabindex="0" role="region" aria-label="落地测试表格，可上下滚动">
+              <a class="shot-frame" href="assets/case/anni-test.jpg" data-shot>
                 <img src="assets/case/anni-test.jpg" alt="积木活动落地测试表格：页面模块与设计注意" width="900" height="465" loading="lazy" decoding="async" />
-              </div>
+              </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
             <figcaption>
@@ -1554,9 +1543,9 @@ const DATA = {
         <div class="case-media is-pair">
           <figure class="case-shot is-scroll">
             <div class="shot-box">
-              <div class="shot-frame" tabindex="0" role="region" aria-label="PC 端官网换肤页面，可上下滚动">
+              <a class="shot-frame" href="assets/case/anni-pc.jpg" data-shot>
                 <img src="assets/case/anni-pc.jpg" alt="PC 端官网十周年资料片换肤首页" width="1000" height="2015" loading="lazy" decoding="async" />
-              </div>
+              </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
             <figcaption>
@@ -1564,10 +1553,13 @@ const DATA = {
               <a class="shot-open" href="assets/case/anni-pc.jpg" target="_blank" rel="noopener">原图 ↗</a>
             </figcaption>
           </figure>
-          <figure class="case-shot">
-            <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-              <img src="assets/case/anni-mobile.jpg?v=rose-garden80" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
-            </a>
+          <figure class="case-shot is-scroll">
+            <div class="shot-box">
+              <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden82" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+              </a>
+              <span class="shot-hint">图内可上下滚动</span>
+            </div>
             <figcaption>
               <b>移动端官网</b><span>十周年资料片主题换肤</span>
             </figcaption>
