@@ -4526,3 +4526,6 @@ html[data-theme="dark"] #view .skill-stats dd { color: #eaf2f8; }
 }
 #view .skill-row { grid-template-columns: 34px 152px minmax(0, 1fr) 208px; gap: 18px; }
 #view .skill-desc { font-size: 13.8px; line-height: 1.92; }
+#view .skill-row { padding: 18px 24px 18px 18px; align-items: center; }
+#view .skill-desc { line-height: 1.85; }
+#view .skill-no { padding-top: 0; }
