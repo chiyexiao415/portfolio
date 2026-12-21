@@ -428,17 +428,17 @@ const DATA = {
         <header class="resume-sec-head"><h3>实习经历</h3><em>INTERNSHIP</em></header>
 
         <div class="resume-item">
-          <div class="resume-date">2026.09 — 2026.12</div>
+          <div class="resume-date">2026.09 — 2027.01</div>
           <div>
             <h4>网易互娱 · 用户增长营销实习</h4>
             <div class="resume-stats tone-ember" role="group" aria-label="网易互娱实习成果">
-              <span><b>50+</b>商品图</span>
+              <span><b>200+</b>商品图</span>
               <span><b>100w+</b>直播观看</span>
               <span><b>4000w+</b>抖音曝光</span>
               <span><b>CPM 1.9</b>最低</span>
             </div>
             <ul class="resume-list">
-              <li><b>两场直播预热：</b>写预热稿、整理素材、制作商品图和 KV，跟进提审，发布到官网、公众号和网易大神。产出 50+ 张商品图、20+ 套 KV，覆盖 3 个平台。</li>
+              <li><b>两场直播预热：</b>写预热稿、整理素材、制作商品图和 KV，跟进提审，发布到官网、公众号和网易大神。产出 200+ 张商品图、20+ 套 KV，覆盖 3 个平台。</li>
               <li><b>5v5 赛事传播：</b>跟进线下预选赛、淘汰赛到总决赛，负责赛制落地、选手对接、赛程排期和现场预案，产出赛事规则图解和专题页预热。直播累计观看 100w+，增长 10%。</li>
               <li><b>达人对接与 KOC：</b>统筹 KOL 与 KOC 两条线，建联游戏直播博主、高粉 coser 20 位，抖音总曝光 4000w+；站外曝光最大化，CPM 最低做到 1.9。KOC 活动参与量 +30%、曝光 +50%。</li>
               <li><b>AI 素材库：</b>用 AI Agent 搭建营销短视频素材库，成片按角色和玩法切片打标、按投放场景出多版本文案，累计曝光 +60%、转化率 +30%。</li>
@@ -595,7 +595,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden104" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden105" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1573,7 +1573,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden104" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden105" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1999,7 +1999,7 @@ const DATA = {
         <div class="case-media">
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/koc-sel.jpg" data-shot>
-              <img src="assets/case/koc-sel.jpg?v=rose-garden104" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
+              <img src="assets/case/koc-sel.jpg?v=rose-garden105" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <span class="focus-step" aria-hidden="true">01</span>
