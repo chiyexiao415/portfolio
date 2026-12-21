@@ -430,7 +430,7 @@ const DATA = {
         <div class="resume-item">
           <div class="resume-date">2026.09 — 2026.12</div>
           <div>
-            <h4>网易互娱 · 产品营销实习</h4>
+            <h4>网易互娱 · 用户增长营销实习</h4>
             <div class="resume-stats tone-ember" role="group" aria-label="网易互娱实习成果">
               <span><b>50+</b>商品图</span>
               <span><b>20+</b>套 KV</span>
@@ -594,7 +594,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden92" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden93" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1556,7 +1556,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden92" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden93" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -2679,7 +2679,7 @@ const PET_LINES = {
     "MMO 那栏和现在的工作最有关系，看仔细点。",
   ],
   quest: [
-    "两段实习，一段产品营销，一段数据。",
+    "两段实习，一段用户增长营销，一段数据。",
     "网易那段管直播预热和赛事传播，战果都在卡片里。",
     "再往下是项目，点进去有完整案例。",
     "时间倒着排的，最上面最近。",
