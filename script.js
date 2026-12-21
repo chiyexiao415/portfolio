@@ -594,7 +594,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden94" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden95" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -909,9 +909,9 @@ const DATA = {
           </div>
           <p>筛达人、写 brief、三审大纲脚本成片、评论区发码回收兑换数据，最后按平台算 CPM。一条从选人到归因的投放链路。</p>
           <div class="case-stats">
-            <span><b>9 位</b>达人进审核</span>
-            <span><b>6 条</b>视频上线</span>
-            <span><b>176w</b>抖音播放</span>
+            <span><b>十余位</b>达人进审核</span>
+            <span><b>三审</b>留档</span>
+            <span><b>CPM 13–113</b></span>
           </div>
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
         </a>
@@ -1574,7 +1574,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden94" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden95" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1951,6 +1951,16 @@ const DATA = {
         </figure>
       </section>
 
+      <section class="case-node" aria-labelledby="star-watch">
+        <header class="case-node-head">
+          <span class="case-node-date">03</span>
+          <div>
+            <h4 id="star-watch">活动跑起来之后，我每天刷一遍话题</h4>
+            <p>星推计划不是把招募发出去就完事。活动期间每天看项目话题下新发的抖音内容，盯两件事：片子本身够不够格，和评论区风向。搬运、跟主题不搭、口播敷衍的算低质；集中差评、带节奏的算风向不对。碰到就当天同步组内，再定要不要让供应商去提醒作者改或是下架。</p>
+          </div>
+        </header>
+      </section>
+
       <p class="case-detail-text case-related"><a href="#caseCodeData" data-goto="caseCodeData">相关案例：礼包码对账与结算审核 →</a></p>
 
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
@@ -1967,10 +1977,10 @@ const DATA = {
       <p class="case-detail-lead">新区上线前要一批达人视频。供应商给一份名单，我从里面筛人、写 brief、盯大纲脚本和成片，发布后在评论区发礼包码，最后按平台把播放和 CPM 拉平看一遍。下面按这条链路的顺序走一遍。</p>
 
       <div class="case-stats">
-        <span><b>9 位</b>达人进审核</span>
-        <span><b>6 条</b>视频上线</span>
-        <span><b>176w</b>抖音端播放</span>
-        <span><b>4 条</b>官号共创</span>
+        <span><b>十余位</b>达人进审核</span>
+        <span><b>三审</b>大纲 / 脚本 / 成片</span>
+        <span><b>六端</b>分发 · 抖音为主</span>
+        <span><b>CPM 13–113</b>区间</span>
       </div>
 
       <section class="case-node focus-panel is-version" aria-labelledby="koc-pick">
@@ -2024,14 +2034,14 @@ const DATA = {
           <span class="case-node-date">03</span>
           <div>
             <h4 id="koc-track">大纲、脚本、成片，一次都不省</h4>
-            <p>九位达人一人一行，大纲、脚本、成片分三列审，意见直接写在格子里：「变装前可爱风、变装后要反差」「补经济系统和养成保值」。cos 服六套分下去，跟往期视频不重样，用前先确认档期和邮寄地址。</p>
+            <p>十几位达人一人一行，大纲、脚本、成片分三列审，意见直接写在格子里：「变装前可爱风、变装后要反差」「补经济系统和养成保值」。cos 服六套分下去，跟往期视频不重样，用前先确认档期和邮寄地址。</p>
           </div>
         </header>
         <figure class="case-shot">
           <a class="shot-frame" href="assets/case/koc-track.jpg" data-shot>
             <img src="assets/case/koc-track.jpg" alt="达人内容审核台账：大纲、脚本、成片三列与逐条修改意见" width="1100" height="395" loading="lazy" decoding="async" />
           </a>
-          <figcaption><b>三审台账</b><span>9 位达人 · 大纲 / 脚本 / 成片 · 快递单号已遮挡</span></figcaption>
+          <figcaption><b>三审台账</b><span>大纲 / 脚本 / 成片逐条过 · 截图为节选 · 快递单号已遮挡</span></figcaption>
         </figure>
       </section>
 
@@ -2047,7 +2057,7 @@ const DATA = {
           <a class="shot-frame" href="assets/case/koc-cpm.jpg" data-shot>
             <img src="assets/case/koc-cpm.jpg" alt="达人发布数据表：各平台播放量、互动数据与 CPM" width="1200" height="507" loading="lazy" decoding="async" />
           </a>
-          <figcaption><b>发布数据与 CPM</b><span>抖音端合计 176w 播放，CPM 13.4–112.7 · 合作价格已遮挡</span></figcaption>
+          <figcaption><b>发布数据与 CPM</b><span>截取其中 6 条的抖音端数据，合计 176w 播放 · 合作价格已遮挡</span></figcaption>
         </figure>
         <p class="case-detail-text">表里还有个细节：两条标「不保量」的 CPM 反而最高（112.7 和 98.5），其余按「抖快双平台 15 日 CPM 50」保量的都落在 13–18。所以报价里保不保量，得在签之前就说清楚，不然结算时没法拿 CPM 说话。</p>
       </section>
@@ -2057,14 +2067,14 @@ const DATA = {
           <span class="case-node-date">05</span>
           <div>
             <h4 id="koc-coop">素材再剪一版，挂官号共创</h4>
-            <p>达人的成片会再剪一版，挂官号共创发布：播放算在官号上，达人的粉丝也能顺着点进来。四条里最好的一条 4.5w 赞，最少的也有 8000 多。</p>
+            <p>达人的成片会再剪一版，挂官号共创发布：播放算在官号上，达人的粉丝也能顺着点进来。截出来这几条里，最好的一条 4.5w 赞，最少的也有 8000 多。</p>
           </div>
         </header>
         <figure class="case-shot">
           <a class="shot-frame" href="assets/case/koc-coop.jpg" data-shot>
-            <img src="assets/case/koc-coop.jpg" alt="官号与达人共创发布的四条视频，点赞 8559 至 4.5 万" width="1000" height="357" loading="lazy" decoding="async" />
+            <img src="assets/case/koc-coop.jpg" alt="官号与达人共创发布的视频，点赞 8559 至 4.5 万" width="1000" height="357" loading="lazy" decoding="async" />
           </a>
-          <figcaption><b>官号共创</b><span>4 条 · 点赞 8559 / 2.9w / 8091 / 4.5w</span></figcaption>
+          <figcaption><b>官号共创</b><span>节选 4 条 · 点赞 8559 / 2.9w / 8091 / 4.5w</span></figcaption>
         </figure>
       </section>
 
