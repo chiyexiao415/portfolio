@@ -595,7 +595,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden111" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden113" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1573,7 +1573,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden111" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden113" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1999,7 +1999,7 @@ const DATA = {
         <div class="case-media">
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/koc-sel.jpg" data-shot>
-              <img src="assets/case/koc-sel.jpg?v=rose-garden111" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
+              <img src="assets/case/koc-sel.jpg?v=rose-garden113" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <span class="focus-step" aria-hidden="true">01</span>
@@ -2477,38 +2477,63 @@ const DATA = {
     title: "技能树",
     html: `
       <div class="skill-grid">
-        <section class="skill-card skill-lead">
-          <header class="resume-sec-head"><h3>内容 × AI</h3><em>CONTENT × AI</em></header>
+        <section class="skill-card tone-blue">
+          <header class="skill-head"><h3>内容 × AI</h3><em>CONTENT × AI</em></header>
           <p class="skill-text">B 站、抖音、小红书长期深度用户，熟悉平台内容和热点。能独立完成<strong>选题、AIGC 素材生产到多平台发布</strong>。</p>
+          <p class="skill-metrics"><b>200+</b> 张商品图<span>·</span><b>151</b> 条稿件抽审<span>·</span>3 个平台</p>
+          <a class="skill-link" href="#caseAnniversary" data-goto="caseAnniversary">看官号内容案例<span>↗</span></a>
         </section>
-        <section class="skill-card skill-lead tone-blue">
-          <header class="resume-sec-head"><h3>营销 × 数据</h3><em>MARKETING × DATA</em></header>
-          <p class="skill-text">做过内容营销和数据运营，习惯<strong>用数据看内容和投放效果</strong>。熟悉预热、达人合作到直播的流程。</p>
-        </section>
-        <section class="skill-card tone-violet">
-          <header class="resume-sec-head"><h3>达人合作</h3><em>KOL &amp; KOC</em></header>
-          <p class="skill-text">对接游戏直播博主、coser 等创作者，参与 <strong>KOC 活动框架和激励机制调整</strong>。</p>
-        </section>
+
         <section class="skill-card tone-ember">
-          <header class="resume-sec-head"><h3>赛事执行</h3><em>LIVE EVENT</em></header>
+          <header class="skill-head"><h3>营销 × 数据</h3><em>MARKETING × DATA</em></header>
+          <p class="skill-text">做过内容营销和数据运营，习惯<strong>用数据看内容和投放效果</strong>。熟悉预热、达人合作到直播的全流程。</p>
+          <p class="skill-metrics"><b>CPM 1.9</b> 最低<span>·</span><b>4000w+</b> 抖音曝光<span>·</span><b>+60%</b> 素材曝光</p>
+          <a class="skill-link" href="#dataWork" data-goto="dataWork">看数据运营案例<span>↗</span></a>
+        </section>
+
+        <section class="skill-card tone-violet">
+          <header class="skill-head"><h3>达人合作</h3><em>KOL &amp; KOC</em></header>
+          <p class="skill-text">对接游戏直播博主、coser 等创作者，参与 <strong>KOC 活动框架和激励机制调整</strong>。</p>
+          <p class="skill-metrics"><b>20</b> 位建联<span>·</span><b>+30%</b> 活动参与<span>·</span><b>+50%</b> 曝光</p>
+          <a class="skill-link" href="#caseKocKol" data-goto="caseKocKol">看 KOC / KOL 案例<span>↗</span></a>
+        </section>
+
+        <section class="skill-card tone-rose">
+          <header class="skill-head"><h3>赛事执行</h3><em>LIVE EVENT</em></header>
           <p class="skill-text">跟过 5v5 赛事从预选赛到总决赛，负责<strong>赛制落地、选手对接、赛程排期和现场预案</strong>。</p>
+          <p class="skill-metrics"><b>5v5</b> 全流程<span>·</span><b>100w+</b> 直播观看<span>·</span><b>2</b> 场预热直播</p>
+          <a class="skill-link" href="#quest" data-goto="quest">看经历里的赛事<span>↗</span></a>
         </section>
       </div>
 
       <section class="resume-sec skill-tools">
-        <header class="resume-sec-head"><h3>工具</h3><em>TOOLS</em></header>
-        <p class="skill-text">AI / AIGC：Claude、ChatGPT、Kimi、Codex、豆包、即梦（生图 / 生视频）<br />数据 / 剪辑：MATLAB、Python、Excel、剪映<br />证书：CET-6（524）、计算机二级</p>
-        <div class="tags">
-          <span class="tag">Claude</span>
-          <span class="tag">ChatGPT</span>
-          <span class="tag">Kimi</span>
-          <span class="tag">Codex</span>
-          <span class="tag">豆包</span>
-          <span class="tag">即梦</span>
-          <span class="tag">剪映</span>
-          <span class="tag">Python</span>
-          <span class="tag">MATLAB</span>
-          <span class="tag">Excel</span>
+        <header class="resume-sec-head"><h3>工具与证书</h3><em>TOOLS</em></header>
+        <div class="tool-row">
+          <span class="tool-label">AI / AIGC</span>
+          <div class="tags">
+            <span class="tag">Claude</span>
+            <span class="tag">ChatGPT</span>
+            <span class="tag">Kimi</span>
+            <span class="tag">Codex</span>
+            <span class="tag">豆包</span>
+            <span class="tag">即梦 · 生图 / 生视频</span>
+          </div>
+        </div>
+        <div class="tool-row">
+          <span class="tool-label">数据 / 剪辑</span>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Excel</span>
+            <span class="tag">MATLAB</span>
+            <span class="tag">剪映</span>
+          </div>
+        </div>
+        <div class="tool-row">
+          <span class="tool-label">语言 / 证书</span>
+          <div class="tags">
+            <span class="tag">CET-6 · 524</span>
+            <span class="tag">计算机二级</span>
+          </div>
         </div>
       </section>
     `,

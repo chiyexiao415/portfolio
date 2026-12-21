@@ -4284,3 +4284,126 @@ html[data-theme="light"] #view .tone-rose,
 html[data-theme="dark"] #view .tone-rose {
   --tone-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.8 20 7.4v9.2L12 21.2 4 16.6V7.4z'/%3E%3Cpath d='M12 2.8v18.4M4 7.4l8 4.6 8-4.6'/%3E%3C/svg%3E");
 }
+/* ================= 技能树 v2：同一套本色水洗 + 右上小标 + 证据链 ================= */
+#view .skill-grid { gap: 18px 20px; }
+#view .skill-card {
+  --tone-wash: #ece5d7;
+  --tone-wash-2: #f4efe4;
+  --tone-spine: #8d8271;
+  --tone-ink: #5b5342;
+  position: relative;
+  padding: clamp(20px, 2.2vw, 26px) clamp(20px, 2.4vw, 28px) clamp(16px, 1.9vw, 20px);
+  border: 0;
+  border-left: 5px solid var(--tone-spine);
+  border-radius: 0 4px 4px 0;
+}
+html[data-theme="light"] #view .skill-card {
+  background:
+    linear-gradient(176deg, rgba(255, 255, 255, .46), rgba(255, 255, 255, 0) 50%),
+    var(--tone-wash-2);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6);
+}
+html[data-theme="dark"] #view .skill-card {
+  background:
+    linear-gradient(176deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, 0) 50%),
+    var(--tone-wash-2);
+}
+#view .skill-card::before {
+  content: "";
+  position: absolute;
+  top: clamp(18px, 2vw, 24px);
+  right: clamp(18px, 2vw, 24px);
+  width: 20px;
+  height: 20px;
+  background: var(--tone-spine);
+  opacity: .6;
+  -webkit-mask: var(--tone-icon) center / contain no-repeat;
+  mask: var(--tone-icon) center / contain no-repeat;
+  pointer-events: none;
+}
+#view .skill-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 0 0 10px; }
+#view .skill-head h3 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: #201a13;
+}
+#view .skill-head em {
+  font-style: normal;
+  font-size: 10.5px;
+  letter-spacing: .18em;
+  color: var(--tone-ink);
+  opacity: .85;
+}
+html[data-theme="dark"] #view .skill-head h3 { color: #f2f7fb; }
+html[data-theme="dark"] #view .skill-head em { color: var(--tone-ink); }
+
+#view .skill-text { color: #4a4136; font-size: 14.5px; line-height: 1.95; max-width: none; }
+#view .skill-text strong { color: var(--tone-ink); font-weight: 600; }
+html[data-theme="dark"] #view .skill-text { color: #b2c0cc; }
+html[data-theme="dark"] #view .skill-text strong { color: var(--tone-ink); }
+
+#view .skill-metrics {
+  margin: 14px 0 0;
+  font-size: 13px;
+  line-height: 1.7;
+  letter-spacing: .01em;
+  color: #6a6053;
+}
+#view .skill-metrics b { color: #1f1a13; font-weight: 700; }
+#view .skill-metrics span { margin: 0 7px; color: #b6a992; }
+html[data-theme="dark"] #view .skill-metrics { color: #a3b1bd; }
+html[data-theme="dark"] #view .skill-metrics b { color: #eaf2f8; }
+html[data-theme="dark"] #view .skill-metrics span { color: #5d6b76; }
+
+#view .skill-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 16px;
+  padding-bottom: 2px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: var(--tone-ink);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--tone-spine) 45%, transparent);
+  transition: gap .16s ease, border-color .16s ease;
+}
+#view .skill-link span { font-size: 11px; opacity: .8; }
+#view .skill-link:hover { gap: 10px; border-color: var(--tone-spine); }
+
+#view .skill-tools { margin-top: 34px; }
+#view .skill-tools .resume-sec-head { margin-bottom: 14px; }
+#view .tool-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 12px 0;
+  border-top: 1px solid rgba(90, 75, 55, .12);
+}
+#view .tool-row:first-of-type { border-top: 0; padding-top: 4px; }
+html[data-theme="dark"] #view .tool-row { border-top-color: rgba(255, 255, 255, .07); }
+#view .tool-label {
+  flex: 0 0 108px;
+  padding-top: 7px;
+  font-size: 12px;
+  letter-spacing: .1em;
+  color: #6f6659;
+}
+html[data-theme="dark"] #view .tool-label { color: #8d9aa5; }
+#view .tool-row .tags { margin: 0; }
+
+@media (max-width: 620px) {
+  #view .tool-row { flex-direction: column; gap: 8px; }
+  #view .tool-label { flex: none; padding-top: 0; }
+  #view .skill-card::before { display: none; }
+}
+/* 技能卡：文字长短不一时，指标行贴底对齐；赛事执行换旗标 */
+#view .skill-card { display: flex; flex-direction: column; }
+#view .skill-metrics { margin-top: auto; padding-top: 14px; }
+#view .skill-link { align-self: flex-start; }
+#view .skill-card.tone-rose::before {
+  --tone-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 21V3.6'/%3E%3Cpath d='M6 4.2h11.4l-2.4 4.2 2.4 4.2H6'/%3E%3C/svg%3E");
+}
