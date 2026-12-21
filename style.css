@@ -4043,19 +4043,19 @@ html[data-theme="light"] #view .project-card {
   --tone-ink: #5b5342;
 }
 html[data-theme="light"] #view .tone-blue {
-  --tone-wash: #dbe8ea; --tone-wash-2: #edf3f4;
+  --tone-wash: #ebf3f4; --tone-wash-2: #f4f8f9;
   --tone-spine: #3f7480; --tone-ink: #29565f;
 }
 html[data-theme="light"] #view .tone-violet {
-  --tone-wash: #e2e8d0; --tone-wash-2: #eff2e4;
+  --tone-wash: #eff3e3; --tone-wash-2: #f6f8ee;
   --tone-spine: #6d7c3f; --tone-ink: #4c5726;
 }
 html[data-theme="light"] #view .tone-ember {
-  --tone-wash: #efe0cf; --tone-wash-2: #f8f0e6;
+  --tone-wash: #f7ece0; --tone-wash-2: #fbf5ed;
   --tone-spine: #aa5629; --tone-ink: #7c3a15;
 }
 html[data-theme="light"] #view .tone-rose {
-  --tone-wash: #d7dee4; --tone-wash-2: #ebeff2;
+  --tone-wash: #eaedf0; --tone-wash-2: #f3f5f7;
   --tone-spine: #4a5a66; --tone-ink: #33424e;
 }
 
