@@ -3931,3 +3931,15 @@ html[data-theme="dark"] #view .focus-panel.grad-panel {
 .grad-panel-text { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; min-width: 0; }
 .grad-panel-text b { font-weight: 600; }
 .grad-panel-text span { color: var(--focus-copy); font-size: 13px; }
+
+/* KOC / KOL 入口卡：通栏主卡，缩略图按 4 图横幅比例给宽 */
+.project-grid.is-solo { grid-template-columns: 1fr; margin-bottom: 18px; }
+.project-grid.is-solo .project-preview {
+  width: clamp(140px, 22vw, 300px);
+  aspect-ratio: 16 / 6;
+  object-position: center 26%;
+}
+@media (max-width: 620px) {
+  .project-grid.is-solo .project-preview { width: 108px; aspect-ratio: 3 / 2; }
+}
+.case-media.is-narrow.is-center { margin-inline: auto; }

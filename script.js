@@ -594,7 +594,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden93" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden94" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -898,6 +898,24 @@ const DATA = {
     html: `
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
       <p class="works-intro">在《大唐无双》做达人招募和内容审核，也独立运营抖音 cos 账号。</p>
+      <div class="project-grid is-solo">
+        <a class="project-card tone-blue" href="#caseKocKol" data-goto="caseKocKol">
+          <div class="project-card-heading has-preview">
+            <div>
+              <span class="work-kicker">大唐无双 · 黄金战斗服新区</span>
+              <h3>KOC / KOL 合作</h3>
+            </div>
+            <img class="project-preview" src="assets/case/koc-coop.jpg" alt="" width="1000" height="357" loading="lazy" decoding="async" />
+          </div>
+          <p>筛达人、写 brief、三审大纲脚本成片、评论区发码回收兑换数据，最后按平台算 CPM。一条从选人到归因的投放链路。</p>
+          <div class="case-stats">
+            <span><b>9 位</b>达人进审核</span>
+            <span><b>6 条</b>视频上线</span>
+            <span><b>176w</b>抖音播放</span>
+          </div>
+          <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
       <div class="duo">
         <span class="duo-tag is-a" aria-hidden="true">对外 · 达人合作</span>
         <span class="duo-tag is-b" aria-hidden="true">对内 · 十年爱好</span>
@@ -1556,7 +1574,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden93" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden94" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1934,6 +1952,124 @@ const DATA = {
       </section>
 
       <p class="case-detail-text case-related"><a href="#caseCodeData" data-goto="caseCodeData">相关案例：礼包码对账与结算审核 →</a></p>
+
+      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
+    `,
+  },
+  caseKocKol: {
+    en: "KOC / KOL COOPERATION",
+    title: "KOC / KOL 相关",
+    html: `
+      <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
+
+      <p class="case-detail-kicker">网易互娱《大唐无双》· 黄金战斗服新区 / 抖音达人投放</p>
+      <h3 class="case-detail-title">一次新区投放，从筛人到算 CPM</h3>
+      <p class="case-detail-lead">新区上线前要一批达人视频。供应商给一份名单，我从里面筛人、写 brief、盯大纲脚本和成片，发布后在评论区发礼包码，最后按平台把播放和 CPM 拉平看一遍。下面按这条链路的顺序走一遍。</p>
+
+      <div class="case-stats">
+        <span><b>9 位</b>达人进审核</span>
+        <span><b>6 条</b>视频上线</span>
+        <span><b>176w</b>抖音端播放</span>
+        <span><b>4 条</b>官号共创</span>
+      </div>
+
+      <section class="case-node focus-panel is-version" aria-labelledby="koc-pick">
+        <header class="case-node-head">
+          <span class="focus-kicker">01 / 筛人</span>
+          <div>
+            <h4 id="koc-pick">先看 CPM，再谈合不合适</h4>
+            <p>名单里都是能拍游戏的达人，但能不能用要看四件事：粉丝量、近 6 个月有没有合作过、平台 15 日 CPM、报价和内容形式对不对得上。粉丝量高的不一定便宜，CPM 才是能横向比的那个数。</p>
+          </div>
+        </header>
+        <div class="case-media is-narrow is-center">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/koc-sel.jpg" data-shot>
+              <img src="assets/case/koc-sel.jpg" alt="达人筛选台账：主平台、发布账号、粉丝数、近 6 个月是否合作过" width="760" height="652" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>
+              <span class="focus-step" aria-hidden="true">01</span>
+              <b>筛选台账</b>
+              <span>粉丝量、历史合作、CPM 放在一张表里看 · 报价已遮挡</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-node" aria-labelledby="koc-brief">
+        <header class="case-node-head">
+          <span class="case-node-date">02</span>
+          <div>
+            <h4 id="koc-brief">brief 要写到不用猜</h4>
+            <p>版本信息、受众、硬性要求、节点，全写进 brief：9 月 11 日开服、16 年的群战 MMO、核心玩家 30–39 岁男性；cos 服画面要占一半时长、外景或相机拍摄、变装要有反差；8 月 28 日交脚本、9 月 4 日初审、9 月 10–12 日发布；必带两个话题，评论区要发礼包码。</p>
+          </div>
+        </header>
+        <div class="case-media is-pair">
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/koc-brief-a.jpg" data-shot>
+              <img src="assets/case/koc-brief-a.jpg" alt="brief 节选：版本信息、上线时间与目标受众" width="898" height="464" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><span class="focus-step" aria-hidden="true">01</span><b>版本与受众</b><span>新区名、开服时间、玩家画像</span></figcaption>
+          </figure>
+          <figure class="case-shot">
+            <a class="shot-frame" href="assets/case/koc-brief-b.jpg" data-shot>
+              <img src="assets/case/koc-brief-b.jpg" alt="brief 节选：cos 服时长、拍摄要求、提审与发布节点、评论区礼包码" width="929" height="687" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><span class="focus-step" aria-hidden="true">02</span><b>内容与节点</b><span>画面要求、三审时间、话题与评论码</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-node" aria-labelledby="koc-track">
+        <header class="case-node-head">
+          <span class="case-node-date">03</span>
+          <div>
+            <h4 id="koc-track">大纲、脚本、成片，一次都不省</h4>
+            <p>九位达人一人一行，大纲、脚本、成片分三列审，意见直接写在格子里：「变装前可爱风、变装后要反差」「补经济系统和养成保值」。cos 服六套分下去，跟往期视频不重样，用前先确认档期和邮寄地址。</p>
+          </div>
+        </header>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/koc-track.jpg" data-shot>
+            <img src="assets/case/koc-track.jpg" alt="达人内容审核台账：大纲、脚本、成片三列与逐条修改意见" width="1100" height="395" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>三审台账</b><span>9 位达人 · 大纲 / 脚本 / 成片 · 快递单号已遮挡</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="case-node focus-panel is-version" aria-labelledby="koc-cpm">
+        <header class="case-node-head">
+          <span class="focus-kicker">04 / 归因</span>
+          <div>
+            <h4 id="koc-cpm">播放、CPM 和礼包码，最后要能对上</h4>
+            <p>每条视频在抖音、快手、B 站、小红书、网易大神、网易云音乐分发，播放、点赞、评论、收藏、转发分平台记，CPM 按平台各算一次，再合一个全平台均值。评论区同步发礼包码，玩家在哪里兑换、换了多少，后台能对到具体是哪条视频带来的。</p>
+          </div>
+        </header>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/koc-cpm.jpg" data-shot>
+            <img src="assets/case/koc-cpm.jpg" alt="达人发布数据表：各平台播放量、互动数据与 CPM" width="1200" height="507" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>发布数据与 CPM</b><span>抖音端合计 176w 播放，CPM 13.4–112.7 · 合作价格已遮挡</span></figcaption>
+        </figure>
+        <p class="case-detail-text">表里还有个细节：两条标「不保量」的 CPM 反而最高（112.7 和 98.5），其余按「抖快双平台 15 日 CPM 50」保量的都落在 13–18。所以报价里保不保量，得在签之前就说清楚，不然结算时没法拿 CPM 说话。</p>
+      </section>
+
+      <section class="case-node" aria-labelledby="koc-coop">
+        <header class="case-node-head">
+          <span class="case-node-date">05</span>
+          <div>
+            <h4 id="koc-coop">素材再剪一版，挂官号共创</h4>
+            <p>达人的成片会再剪一版，挂官号共创发布：播放算在官号上，达人的粉丝也能顺着点进来。四条里最好的一条 4.5w 赞，最少的也有 8000 多。</p>
+          </div>
+        </header>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/koc-coop.jpg" data-shot>
+            <img src="assets/case/koc-coop.jpg" alt="官号与达人共创发布的四条视频，点赞 8559 至 4.5 万" width="1000" height="357" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>官号共创</b><span>4 条 · 点赞 8559 / 2.9w / 8091 / 4.5w</span></figcaption>
+        </figure>
+      </section>
+
+      <p class="case-detail-text case-related">能复用的是这条链路：筛人有口径、brief 有硬指标、三次审留记录、发布后有平台级 CPM、官号还能二次分发。换新区时名单和模板改一下版本信息就能接着用。</p>
+      <p class="case-detail-text case-related"><a href="#caseStarPlan" data-goto="caseStarPlan">相关案例：星推计划 · 达人激励与招募 →</a></p>
 
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
     `,
@@ -2437,6 +2573,7 @@ const VIEW_PARENTS = {
   caseDouble11: "officialContent",
   caseAnniversary: "officialContent",
   caseStarPlan: "creatorWork",
+  caseKocKol: "creatorWork",
   casePersonalAccount: "creatorWork",
   caseCodeData: "dataWork",
   caseDataClean: "dataWork",
@@ -2739,6 +2876,11 @@ const PET_LINES = {
   caseStarPlan: [
     "左边我写的招募稿，右边设计做的成图。",
     "对照着看，就知道哪句话被画成了重点。",
+  ],
+  caseKocKol: [
+    "报价和快递单号都糊了，别扒。",
+    "从选人到算 CPM，五步一条线走完。",
+    "表里最贵的两条反而不保量，这事挺有意思。",
   ],
   casePersonalAccount: [
     "自己的号，脚本、截图、数据都在这儿。",
