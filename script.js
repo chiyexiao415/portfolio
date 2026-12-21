@@ -594,7 +594,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden97" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden98" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1574,7 +1574,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden97" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden98" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1956,9 +1956,15 @@ const DATA = {
           <span class="case-node-date">03</span>
           <div>
             <h4 id="star-watch">活动跑起来之后，我每天刷一遍话题</h4>
-            <p>星推计划不是把招募发出去就完事。活动期间每天看项目话题下新发的抖音内容，盯两件事：片子本身够不够格，和评论区风向。搬运、跟主题不搭、口播敷衍的算低质；集中差评、带节奏的算风向不对。碰到就当天同步组内，再定要不要让供应商去提醒作者改或是下架。</p>
+            <p>每天按「最新发布」翻一遍话题，看片子和评论区：搬运、跑题、口播敷衍算低质，集中差评、带节奏算风向不对。碰到就当天同步组内，再定要不要让供应商去提醒作者改或是下架。</p>
           </div>
         </header>
+        <figure class="case-shot">
+          <a class="shot-frame" href="assets/case/star-topic.jpg" data-shot>
+            <img src="assets/case/star-topic.jpg" alt="抖音搜索大唐无双，筛选按最新发布排列，逐条查看话题下的新投稿" width="1100" height="233" loading="lazy" decoding="async" />
+          </a>
+          <figcaption><b>话题巡检</b><span>搜索页按「最新发布」排序，逐条过新投稿</span></figcaption>
+        </figure>
       </section>
 
       <p class="case-detail-text case-related"><a href="#caseCodeData" data-goto="caseCodeData">相关案例：礼包码对账与结算审核 →</a></p>
@@ -1994,7 +2000,7 @@ const DATA = {
         <div class="case-media is-narrow is-center">
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/koc-sel.jpg" data-shot>
-              <img src="assets/case/koc-sel.jpg?v=rose-garden97" alt="飞书达人筛选表：审核人意见、主平台、发布账号、主页链接、粉丝数、是否历史合作，报价与 CPM 两列已遮挡" width="926" height="941" loading="lazy" decoding="async" />
+              <img src="assets/case/koc-sel.jpg?v=rose-garden98" alt="飞书达人筛选表：审核人意见、主平台、发布账号、主页链接、粉丝数、是否历史合作，报价与 CPM 两列已遮挡" width="926" height="941" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <span class="focus-step" aria-hidden="true">01</span>
