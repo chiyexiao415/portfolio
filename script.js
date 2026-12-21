@@ -595,7 +595,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden115" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden118" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1573,7 +1573,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden115" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden118" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1999,7 +1999,7 @@ const DATA = {
         <div class="case-media">
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/koc-sel.jpg" data-shot>
-              <img src="assets/case/koc-sel.jpg?v=rose-garden115" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
+              <img src="assets/case/koc-sel.jpg?v=rose-garden118" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <span class="focus-step" aria-hidden="true">01</span>
@@ -2476,27 +2476,67 @@ const DATA = {
     en: "SKILL TREE",
     title: "技能树",
     html: `
-      <div class="skill-grid is-trio">
-        <section class="skill-card tone-violet">
-          <header class="skill-head"><h3>达人运营</h3><em>KOL &amp; KOC</em></header>
-          <p class="skill-text">KOL / KOC 两条线一起跑：筛人、brief、三审、评论区发码，按 CPM 结算复盘。<strong>能谈价格，也管内容质量</strong>。</p>
-          <p class="skill-metrics"><b>20</b> 位建联<span>·</span><b>4000w+</b> 抖音曝光<span>·</span><b>CPM 1.9</b> 最低</p>
+      <div class="skill-rows">
+        <section class="skill-row tone-violet">
+          <span class="skill-no">01</span>
+          <div class="skill-name">
+            <h3>达人运营</h3>
+            <em>KOL &amp; KOC</em>
+            <span class="skill-from">案例 · KOC / KOL 相关</span>
+          </div>
+          <p class="skill-desc">供应商名单先筛再谈：粉丝量、近半年合作、15 日 CPM 横向比价；写 brief、盯大纲脚本和成片，发布后在评论区发码，最后按播放和 CPM 拉平复盘。<strong>能谈价格，也管内容质量。</strong></p>
+          <dl class="skill-stats">
+            <div><dt>建联达人</dt><dd>20 位</dd></div>
+            <div><dt>抖音曝光</dt><dd>4000w+</dd></div>
+            <div><dt>最低 CPM</dt><dd>1.9</dd></div>
+          </dl>
         </section>
 
-        <section class="skill-card tone-blue">
-          <header class="skill-head"><h3>内容与 AIGC</h3><em>CONTENT × AI</em></header>
-          <p class="skill-text">熟悉抖音、B 站、小红书的节奏和热点，独立完成<strong>选题、脚本、素材生产到多平台分发</strong>；成片切片入库，一套素材反复用。</p>
-          <p class="skill-metrics"><b>200+</b> 张商品图<span>·</span><b>151</b> 条稿件抽审<span>·</span>素材曝光 <b>+60%</b></p>
+        <section class="skill-row tone-blue">
+          <span class="skill-no">02</span>
+          <div class="skill-name">
+            <h3>内容与 AIGC</h3>
+            <em>CONTENT × AI</em>
+            <span class="skill-from">案例 · 官方内容与社媒运营</span>
+          </div>
+          <p class="skill-desc">资料片长图文、赛事预热、日常官号稿都写过；用 Agent 按角色和玩法把成片切片入库、打标签，一套素材出多版本，分发到官网、公众号和三个平台。<strong>从选题到发布能自己走完。</strong></p>
+          <dl class="skill-stats">
+            <div><dt>商品图 / KV</dt><dd>200+ / 20+</dd></div>
+            <div><dt>稿件抽审</dt><dd>151 条</dd></div>
+            <div><dt>素材曝光</dt><dd>+60%</dd></div>
+          </dl>
         </section>
 
-        <section class="skill-card tone-ember">
-          <header class="skill-head"><h3>数据与复盘</h3><em>DATA &amp; REVIEW</em></header>
-          <p class="skill-text">先定口径再干活：台账、去重、抽检复核，把标准写成 <strong>SOP 和模板</strong>复用；重复核对交给 Agent。</p>
-          <p class="skill-metrics"><b>6.8w+</b> 条数据<span>·</span>复核差错率 <b>&lt;0.8%</b><span>·</span><b>5</b> 批礼包码对账</p>
+        <section class="skill-row tone-ember">
+          <span class="skill-no">03</span>
+          <div class="skill-name">
+            <h3>数据与复盘</h3>
+            <em>DATA &amp; REVIEW</em>
+            <span class="skill-from">案例 · 数据运营</span>
+          </div>
+          <p class="skill-desc">先定口径再干活：台账、去重、缺失分级、抽检复核，把判定标准写成 SOP 和模板给别人复用；礼包码对账和重复核对交给 Agent Skill 跑。<strong>数字要能对上，也要能解释。</strong></p>
+          <dl class="skill-stats">
+            <div><dt>清洗数据</dt><dd>6.8w+ 条</dd></div>
+            <div><dt>复核差错率</dt><dd>&lt;0.8%</dd></div>
+            <div><dt>礼包码对账</dt><dd>5 批</dd></div>
+          </dl>
+        </section>
+
+        <section class="skill-row tone-rose">
+          <span class="skill-no">04</span>
+          <div class="skill-name">
+            <h3>活动与直播</h3>
+            <em>LIVE EVENT</em>
+            <span class="skill-from">案例 · 赛事与直播</span>
+          </div>
+          <p class="skill-desc">5v5 从预选赛到总决赛跟全程：赛制落地、选手对接、赛程排期和现场预案；两场直播预热和双十一双十二直播全流程跟进，脚本、物料、评论区发码都自己盯。</p>
+          <dl class="skill-stats">
+            <div><dt>赛事规模</dt><dd>5v5 全流程</dd></div>
+            <div><dt>直播观看</dt><dd>100w+</dd></div>
+            <div><dt>预热直播</dt><dd>2 场</dd></div>
+          </dl>
         </section>
       </div>
-
-      <p class="skill-aside"><span>也做过</span>赛事与直播执行：5v5 从预选赛到总决赛的赛制落地、选手对接、赛程排期与现场预案；两场直播预热跟进，直播累计观看 <b>100w+</b>。</p>
 
       <section class="resume-sec skill-tools">
         <header class="resume-sec-head"><h3>工具与证书</h3><em>TOOLS</em></header>
