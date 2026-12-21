@@ -433,14 +433,15 @@ const DATA = {
             <h4>网易互娱 · 用户增长营销实习</h4>
             <div class="resume-stats tone-ember" role="group" aria-label="网易互娱实习成果">
               <span><b>50+</b>商品图</span>
-              <span><b>20+</b>套 KV</span>
               <span><b>100w+</b>直播观看</span>
-              <span><b>2000w+</b>抖音曝光</span>
+              <span><b>4000w+</b>抖音曝光</span>
+              <span><b>CPM 1.9</b>最低</span>
             </div>
             <ul class="resume-list">
               <li><b>两场直播预热：</b>写预热稿、整理素材、制作商品图和 KV，跟进提审，发布到官网、公众号和网易大神。产出 50+ 张商品图、20+ 套 KV，覆盖 3 个平台。</li>
               <li><b>5v5 赛事传播：</b>跟进线下预选赛、淘汰赛到总决赛，负责赛制落地、选手对接、赛程排期和现场预案，产出赛事规则图解和专题页预热。直播累计观看 100w+，增长 10%。</li>
-              <li><b>达人对接与 KOC：</b>对接游戏直播博主、coser 等创作者，参与 KOC 活动框架与激励机制调整，跟进直播排期和礼包码结算。抖音总曝光 2000w+，参与量提升 15%，曝光提升 25%。</li>
+              <li><b>达人对接与 KOC：</b>统筹 KOL 与 KOC 两条线，建联游戏直播博主、高粉 coser 20 位，抖音总曝光 4000w+；站外曝光最大化，CPM 最低做到 1.9。KOC 活动参与量 +30%、曝光 +50%。</li>
+              <li><b>AI 素材库：</b>用 AI Agent 搭建营销短视频素材库，成片按角色和玩法切片打标、按投放场景出多版本文案，累计曝光 +60%、转化率 +30%。</li>
             </ul>
           </div>
         </div>
@@ -594,7 +595,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden101" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden102" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -910,11 +911,11 @@ const DATA = {
             </div>
             <img class="project-preview" src="assets/case/koc-coop.jpg" alt="" width="1000" height="357" loading="lazy" decoding="async" />
           </div>
-          <p>筛达人、写 brief、三审大纲脚本和成片、评论区发码回收兑换数据，最后按平台算 CPM：10w 报价换来 300w+ 抖音播放。</p>
+          <p>统筹 KOL 与 KOC 两条线：建联、brief、三审、评论区发码回收，最后按平台算 CPM，把站外曝光拉到最大。</p>
           <div class="case-stats">
-            <span><b>十余位</b>达人进审核</span>
-            <span><b>10w</b>报价</span>
-            <span><b>CPM 约 33</b></span>
+            <span><b>20 位</b>建联</span>
+            <span><b>4000w+</b>抖音曝光</span>
+            <span><b>CPM 1.9</b>最低</span>
           </div>
           <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
         </a>
@@ -1572,7 +1573,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden101" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden102" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1976,15 +1977,15 @@ const DATA = {
     html: `
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
 
-      <p class="case-detail-kicker">网易互娱《大唐无双》· 黄金战斗服新区 / 抖音达人投放</p>
-      <h3 class="case-detail-title">一次新区投放，从筛人到算 CPM</h3>
-      <p class="case-detail-lead">新区上线前要一批达人视频。供应商给一份名单，我从里面筛人、写 brief、盯大纲脚本和成片，发布后在评论区发礼包码，最后按平台把播放和 CPM 拉平看一遍。下面按这条链路的顺序走一遍。</p>
+      <p class="case-detail-kicker">网易互娱《大唐无双》· 黄金战斗服新区 / KOL 与 KOC 运营</p>
+      <h3 class="case-detail-title">从建联到算 CPM，把站外曝光拉满</h3>
+      <p class="case-detail-lead">新区上线前要一批达人视频。供应商给一份名单，我从里面筛人、写 brief、盯大纲脚本和成片，发布后在评论区发礼包码，最后按平台把播放和 CPM 拉平看一遍。20 位游戏直播博主和高粉 coser 建联下来，抖音端累计曝光 4000w+。下面按这条链路的顺序走一遍。</p>
 
       <div class="case-stats">
-        <span><b>十余位</b>达人进审核</span>
-        <span><b>三审</b>大纲 / 脚本 / 成片</span>
-        <span><b>10w</b>合计报价</span>
-        <span><b>CPM 约 33</b>综合</span>
+        <span><b>20 位</b>达人建联</span>
+        <span><b>4000w+</b>抖音曝光</span>
+        <span><b>+30%</b>KOC 活动参与</span>
+        <span><b>CPM 1.9</b>最低</span>
       </div>
 
       <section class="case-node focus-panel is-version" aria-labelledby="koc-pick">
@@ -1998,7 +1999,7 @@ const DATA = {
         <div class="case-media">
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/koc-sel.jpg" data-shot>
-              <img src="assets/case/koc-sel.jpg?v=rose-garden101" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
+              <img src="assets/case/koc-sel.jpg?v=rose-garden102" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <span class="focus-step" aria-hidden="true">01</span>
@@ -2059,10 +2060,10 @@ const DATA = {
         </header>
 
         <div class="kpi-row">
-          <div class="kpi kpi-1"><b>10w</b><span>本期付费投放合计报价</span></div>
-          <div class="kpi kpi-2"><b>300w+</b><span>抖音端播放</span></div>
-          <div class="kpi kpi-3"><b>约 33</b><span>综合 CPM（元 / 千次）</span></div>
-          <div class="kpi kpi-4"><b>六端</b><span>分发平台 · 抖音为主</span></div>
+          <div class="kpi kpi-1"><b>4000w+</b><span>抖音端累计曝光</span></div>
+          <div class="kpi kpi-2"><b>1.9</b><span>最低单条 CPM（元 / 千次）</span></div>
+          <div class="kpi kpi-3"><b>+30%</b><span>KOC 活动参与量</span></div>
+          <div class="kpi kpi-4"><b>+50%</b><span>KOC 活动曝光</span></div>
         </div>
 
         <figure class="case-shot">
@@ -2072,7 +2073,7 @@ const DATA = {
           <figcaption><b>发布数据与 CPM</b><span>截取其中 6 条 · 合作价格已遮挡</span></figcaption>
         </figure>
 
-        <p class="kpi-note"><b>10w 报价换 300w+ 抖音播放，综合 CPM 落在 33 上下。</b>这个数不是靠单条压价压出来的：同一批里既有按「抖快双平台 15 日 CPM 50」签的保量条，也有不保量的高价条，单条 CPM 能差出十倍，混着算均值会失真。所以结算按保量口径走，不保量的那几条进下一轮名单前先压价或者直接换人。报价、保量、CPM 口径三件事在 brief 阶段就写死，发布之后才有得归因。</p>
+        <p class="kpi-note"><b>CPM 压到 1.9，不是把单价谈下来就完事。</b>这个数得拆开看：保量条按「抖快双平台 15 日 CPM 50」结算，不保量条单条能差出十倍，把直播和共创带出来的自然曝光一起算进去，最低的那条才落到 1.9。所以结算按保量口径走，不保量的进下一轮名单前先压价或者直接换人；报价、保量、算不算自然流量三件事在 brief 阶段就写死，发布之后才有得归因。</p>
       </section>
 
       <section class="case-node" aria-labelledby="koc-coop">
@@ -2091,7 +2092,17 @@ const DATA = {
         </figure>
       </section>
 
-      <p class="case-detail-text case-related">能复用的是这条链路：筛人有口径、brief 有硬指标、三次审留记录、发布后有平台级 CPM、官号还能二次分发。换新区时名单和模板改一下版本信息就能接着用。</p>
+      <section class="case-node" aria-labelledby="koc-assets">
+        <header class="case-node-head">
+          <span class="case-node-date">06</span>
+          <div>
+            <h4 id="koc-assets">素材不只发一次，进库再分发</h4>
+            <p>达人和共创的成片按角色、剧情、玩点切片打标，用 AI Agent 搭成营销短视频素材库，按投放场景自动出不同时长和文案的版本，下次活动直接调用。素材复用起来之后，累计曝光 +60%，转化率 +30%。</p>
+          </div>
+        </header>
+      </section>
+
+      <p class="case-detail-text case-related">能复用的是这条链路：筛人有口径、brief 有硬指标、三次审留记录、发布后有平台级 CPM、素材还能进库再分发。换新区时名单和模板改一下版本信息就能接着用。</p>
       <p class="case-detail-text case-related"><a href="#caseStarPlan" data-goto="caseStarPlan">相关案例：星推计划 · 达人激励与招募 →</a></p>
 
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
