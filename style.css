@@ -11,9 +11,9 @@
   --warn: #ffcf6b;
   --section-accent: var(--accent);
   --section-ember: #ffc29d;
-  --section-violet: #d6b9eb;
+  --section-violet: #cdd9a4;
   --section-blue: #a8d8ec;
-  --section-rose: #f0b6c4;
+  --section-rose: #c3ccd6;
 }
 
 .tone-ember { --section-accent: var(--section-ember); }
@@ -4032,148 +4032,212 @@ html[data-theme="dark"] .kpi-note {
   .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .case-media.is-equal .shot-frame { height: 300px; }
 }
-/* ================= 色块 v4：一块一实色，四大类最重，二级卡轻一号 ================= */
-/* 本色：浅色主题用实色纸，不用光晕渐变，避免糊成一片 */
-html[data-theme="light"] #view .work-entry,
-html[data-theme="light"] #view .project-card { --tone-fill: #ece5d7; --tone-fill-hover: #e3dac9; --tone-ink: #5b5342; --tone-rail: #8d8271; }
-html[data-theme="light"] #view .tone-blue   { --tone-fill: #d5e3e6; --tone-fill-hover: #c8dade; --tone-ink: #2f5c66; --tone-rail: #3c7380; }
-html[data-theme="light"] #view .tone-violet { --tone-fill: #e0daea; --tone-fill-hover: #d4cce1; --tone-ink: #52407a; --tone-rail: #6a5590; }
-html[data-theme="light"] #view .tone-ember  { --tone-fill: #eedccb; --tone-fill-hover: #e5d0bc; --tone-ink: #8a4a22; --tone-rail: #a85c2e; }
-html[data-theme="light"] #view .tone-rose   { --tone-fill: #eedbda; --tone-fill-hover: #e5cccc; --tone-ink: #7c464f; --tone-rail: #96545e; }
+/* ================= 色块 v6：纸上的淡色水洗，本色分两档 ================= */
+/* 大类：本色冲进米纸里的一层薄水洗，纸的格子还透；二级：同一色再淡一半 */
 
-/* 一、作品四大类：整块实色纸，左边一道实色书脊，四个框一眼能分开 */
-html[data-theme="light"] #view .work-index { gap: 22px 24px; }
+html[data-theme="light"] #view .work-entry,
+html[data-theme="light"] #view .project-card {
+  --tone-wash: #ece5d7;
+  --tone-wash-2: #f4efe4;
+  --tone-spine: #8d8271;
+  --tone-ink: #5b5342;
+}
+html[data-theme="light"] #view .tone-blue {
+  --tone-wash: #dbe8ea; --tone-wash-2: #edf3f4;
+  --tone-spine: #3f7480; --tone-ink: #29565f;
+}
+html[data-theme="light"] #view .tone-violet {
+  --tone-wash: #e2e8d0; --tone-wash-2: #eff2e4;
+  --tone-spine: #6d7c3f; --tone-ink: #4c5726;
+}
+html[data-theme="light"] #view .tone-ember {
+  --tone-wash: #efe0cf; --tone-wash-2: #f8f0e6;
+  --tone-spine: #aa5629; --tone-ink: #7c3a15;
+}
+html[data-theme="light"] #view .tone-rose {
+  --tone-wash: #d7dee4; --tone-wash-2: #ebeff2;
+  --tone-spine: #4a5a66; --tone-ink: #33424e;
+}
+
+/* 一、作品四大类 */
+html[data-theme="light"] #view .work-index { gap: 20px 24px; }
 html[data-theme="light"] #view .work-entry {
   position: relative;
   padding: clamp(24px, 2.6vw, 32px) clamp(24px, 2.6vw, 34px) clamp(20px, 2.2vw, 26px);
-  border: 1px solid color-mix(in srgb, var(--tone-rail) 26%, transparent);
-  border-left: 6px solid var(--tone-rail);
-  border-radius: 2px;
-  background: var(--tone-fill);
-  box-shadow: none;
-  transition: background .18s ease, transform .18s ease;
+  border: 0;
+  border-left: 7px solid var(--tone-spine);
+  border-radius: 0 4px 4px 0;
+  background:
+    linear-gradient(176deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, 0) 46%),
+    var(--tone-wash);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, .7) inset,
+    0 10px 24px -22px rgba(58, 45, 30, .55);
+  transition: background .18s ease, transform .18s ease, box-shadow .18s ease;
 }
 html[data-theme="light"] #view a.work-entry:hover {
   transform: translateY(-2px);
-  background: var(--tone-fill-hover);
-  border-color: color-mix(in srgb, var(--tone-rail) 46%, transparent);
+  background:
+    linear-gradient(176deg, rgba(255, 255, 255, .55), rgba(255, 255, 255, 0) 46%),
+    color-mix(in srgb, var(--tone-spine) 14%, var(--tone-wash));
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, .7) inset,
+    0 14px 30px -22px rgba(58, 45, 30, .6);
 }
 html[data-theme="light"] #view .work-entry h3 {
   font-size: clamp(23px, 2.9vw, 30px);
   font-weight: 700;
   letter-spacing: .01em;
-  color: #211c15;
+  color: #201a13;
 }
-html[data-theme="light"] #view .work-entry p { color: #4a4136; }
-html[data-theme="light"] #view .work-entry .work-kicker { color: var(--tone-ink); }
-html[data-theme="light"] #view .work-entry .work-kicker::before { background: var(--tone-rail); width: 18px; height: 2px; vertical-align: 4px; }
-html[data-theme="light"] #view .work-entry .work-entry-stats span { color: #5a5043; }
-html[data-theme="light"] #view .work-entry .work-entry-stats b { color: #1f1a14; }
+html[data-theme="light"] #view .work-entry p { color: #463d31; }
+html[data-theme="light"] #view .work-entry .work-kicker {
+  color: var(--tone-ink);
+  letter-spacing: .14em;
+}
+html[data-theme="light"] #view .work-entry .work-kicker::before {
+  background: var(--tone-spine);
+  width: 20px;
+  height: 2px;
+  vertical-align: 4px;
+}
+html[data-theme="light"] #view .work-entry .work-entry-stats span { color: #574d3f; }
+html[data-theme="light"] #view .work-entry .work-entry-stats b { color: #1d1811; }
 html[data-theme="light"] #view .work-entry .work-action {
-  border-top: 1px solid color-mix(in srgb, var(--tone-rail) 26%, transparent);
+  border-top: 1px solid color-mix(in srgb, var(--tone-spine) 30%, transparent);
   color: var(--tone-ink);
   font-weight: 600;
 }
-html[data-theme="light"] #view .work-entry .work-action > span { border-color: color-mix(in srgb, var(--tone-rail) 45%, transparent); color: var(--tone-ink); }
+html[data-theme="light"] #view .work-entry .work-action > span {
+  border-color: color-mix(in srgb, var(--tone-spine) 45%, transparent);
+  color: var(--tone-ink);
+}
 html[data-theme="light"] #view .work-entry::after {
-  font-size: 92px;
-  right: 20px;
-  bottom: -6px;
-  color: color-mix(in srgb, var(--tone-rail) 20%, transparent);
+  font-size: 96px;
+  right: 22px;
+  bottom: -10px;
+  color: color-mix(in srgb, var(--tone-spine) 22%, transparent);
 }
 
-/* 二、二级入口卡：浅一号的底 + 顶上一道细色条，不加书脊，跟大类明确分层 */
+/* 二、二级入口卡：本色再淡一档，只留顶部一道细色条 */
 html[data-theme="light"] #view .project-card {
   padding: clamp(18px, 2.2vw, 24px);
-  border: 1px solid color-mix(in srgb, var(--tone-rail) 18%, transparent);
-  border-top: 3px solid color-mix(in srgb, var(--tone-rail) 62%, transparent);
-  border-radius: 2px;
-  background: color-mix(in srgb, var(--tone-fill) 46%, #fbf6ec);
-  box-shadow: none;
+  border: 0;
+  border-top: 3px solid var(--tone-spine);
+  border-radius: 0 0 4px 4px;
+  background:
+    linear-gradient(176deg, rgba(255, 255, 255, .46), rgba(255, 255, 255, 0) 52%),
+    var(--tone-wash-2);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .65) inset;
   transition: background .18s ease, transform .18s ease;
 }
 html[data-theme="light"] #view a.project-card:hover {
   transform: translateY(-2px);
-  background: color-mix(in srgb, var(--tone-fill) 72%, #fbf6ec);
-  border-top-color: var(--tone-rail);
+  background:
+    linear-gradient(176deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, 0) 52%),
+    color-mix(in srgb, var(--tone-spine) 12%, var(--tone-wash-2));
 }
 html[data-theme="light"] #view .project-card h3,
-html[data-theme="light"] #view .project-card h4 { color: #241f18; }
-html[data-theme="light"] #view .project-card p { color: #554b3e; }
+html[data-theme="light"] #view .project-card h4 { color: #221c15; }
+html[data-theme="light"] #view .project-card p { color: #514839; }
 html[data-theme="light"] #view .project-card .work-kicker { color: var(--tone-ink); }
 html[data-theme="light"] #view .project-card .case-stats span {
   border: 0;
   border-radius: 2px;
-  background: color-mix(in srgb, var(--tone-fill) 85%, #ffffff);
-  color: #5a5043;
+  background: rgba(255, 255, 255, .62);
+  color: #4f4638;
 }
-html[data-theme="light"] #view .project-card .case-stats b { color: #1f1a14; }
-html[data-theme="light"] #view .project-card .work-action { color: var(--tone-ink); }
-html[data-theme="light"] #view .project-card .project-preview { border: 0; border-radius: 2px; }
-
-/* 三、案例页内：一块块素纸，去掉所有光晕，只留极淡本色 */
-html[data-theme="light"] #view :is(.case-shot, .case-doc, .kf-card .shot-frame) {
-  background: #fdf9f1;
-  border: 1px solid #e5dcc9;
+html[data-theme="light"] #view .project-card .case-stats b { color: #1f1a13; }
+html[data-theme="light"] #view .project-card .work-action { color: var(--tone-ink); font-weight: 600; }
+html[data-theme="light"] #view .project-card .project-preview {
+  border: 1px solid rgba(90, 75, 55, .14);
   border-radius: 2px;
-  box-shadow: none;
+}
+
+/* 三、案例页：纸上一张薄暖膜，不铺光晕 */
+html[data-theme="light"] #view :is(.case-shot, .case-doc, .kf-card .shot-frame) {
+  background: rgba(255, 252, 245, .74);
+  border: 1px solid #e4dbc8;
+  border-radius: 2px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5);
 }
 html[data-theme="light"] #view .case-shot figcaption,
 html[data-theme="light"] #view .case-shot:nth-child(2n) figcaption {
-  background: #f6f1e4;
-  border-top-color: #e5dcc9;
+  background: rgba(247, 241, 228, .7);
+  border-top-color: #e4dbc8;
 }
 html[data-theme="light"] #view .case-milestone,
 html[data-theme="light"] #view .case-milestone:nth-child(2n) {
-  background: #f7f2e6;
-  border: 1px solid #e5dcc9;
-  border-top: 3px solid #c8cfc8;
+  background: rgba(247, 241, 228, .72);
+  border: 1px solid #e4dbc8;
+  border-top: 3px solid rgba(150, 160, 152, .5);
   border-radius: 2px;
   box-shadow: none;
 }
 html[data-theme="light"] #view .focus-panel {
-  background: #f8f3e7;
+  background: rgba(250, 246, 236, .8);
   border: 1px solid #e1d8c4;
-  border-top: 3px solid #c8cfc8;
+  border-top: 3px solid rgba(150, 160, 152, .5);
   border-radius: 3px;
   box-shadow: none;
 }
 html[data-theme="light"] #view .case-detail-lead,
 html[data-theme="light"] #view .case-node-head p { color: #4b4235; }
 
-/* 四、暗色主题：实色微光底 + 明确字色，别让字糊在底上 */
+/* 四、暗色主题：本色反过来提亮，字色写死，避免看不清 */
 html[data-theme="dark"] #view .work-entry,
-html[data-theme="dark"] #view .project-card { --tone-fill: rgba(215, 227, 236, .06); --tone-fill-hover: rgba(215, 227, 236, .1); --tone-rail: #7d8fa0; --tone-ink: #cdd9e3; }
-html[data-theme="dark"] #view .tone-blue   { --tone-fill: rgba(168, 216, 236, .10); --tone-fill-hover: rgba(168, 216, 236, .16); --tone-rail: #a8d8ec; --tone-ink: #bfe4f4; }
-html[data-theme="dark"] #view .tone-violet { --tone-fill: rgba(214, 185, 235, .10); --tone-fill-hover: rgba(214, 185, 235, .16); --tone-rail: #d6b9eb; --tone-ink: #e2cdf2; }
-html[data-theme="dark"] #view .tone-ember  { --tone-fill: rgba(255, 194, 157, .10); --tone-fill-hover: rgba(255, 194, 157, .16); --tone-rail: #ffc29d; --tone-ink: #ffd6bc; }
-html[data-theme="dark"] #view .tone-rose   { --tone-fill: rgba(240, 182, 196, .10); --tone-fill-hover: rgba(240, 182, 196, .16); --tone-rail: #f0b6c4; --tone-ink: #f8ccd6; }
+html[data-theme="dark"] #view .project-card {
+  --tone-wash: rgba(125, 143, 160, .16);
+  --tone-wash-2: rgba(125, 143, 160, .10);
+  --tone-spine: #7d8fa0;
+  --tone-ink: #9fb4c6;
+}
+html[data-theme="dark"] #view .tone-blue {
+  --tone-wash: rgba(127, 194, 216, .18); --tone-wash-2: rgba(127, 194, 216, .10);
+  --tone-spine: #7fc2d8; --tone-ink: #a6d6e6;
+}
+html[data-theme="dark"] #view .tone-violet {
+  --tone-wash: rgba(179, 193, 132, .17); --tone-wash-2: rgba(179, 193, 132, .09);
+  --tone-spine: #b3c184; --tone-ink: #cfdba8;
+}
+html[data-theme="dark"] #view .tone-ember {
+  --tone-wash: rgba(217, 147, 104, .17); --tone-wash-2: rgba(217, 147, 104, .09);
+  --tone-spine: #d99368; --tone-ink: #efb894;
+}
+html[data-theme="dark"] #view .tone-rose {
+  --tone-wash: rgba(151, 163, 176, .17); --tone-wash-2: rgba(151, 163, 176, .09);
+  --tone-spine: #97a3b0; --tone-ink: #c3ccd6;
+}
 html[data-theme="dark"] #view .work-entry {
-  border: 1px solid rgba(255, 255, 255, .07);
-  border-left: 6px solid var(--tone-rail);
-  border-radius: 2px;
-  background: var(--tone-fill);
+  border: 0;
+  border-left: 7px solid var(--tone-spine);
+  border-radius: 0 4px 4px 0;
+  background: linear-gradient(176deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, 0) 46%), var(--tone-wash);
   box-shadow: none;
 }
-html[data-theme="dark"] #view a.work-entry:hover { background: var(--tone-fill-hover); }
-html[data-theme="dark"] #view .work-entry h3 { color: #f2f7fb; }
-html[data-theme="dark"] #view .work-entry p { color: #a9b7c2; }
-html[data-theme="dark"] #view .work-entry .work-kicker { color: var(--tone-ink); }
-html[data-theme="dark"] #view .work-entry .work-entry-stats span { color: #9fadba; }
-html[data-theme="dark"] #view .work-entry .work-entry-stats b { color: #eaf2f8; }
-html[data-theme="dark"] #view .work-entry .work-action { color: var(--tone-ink); border-top-color: rgba(255, 255, 255, .09); }
-html[data-theme="dark"] #view .work-entry::after { color: color-mix(in srgb, var(--tone-rail) 26%, transparent); }
-html[data-theme="dark"] #view .project-card {
-  border: 1px solid rgba(255, 255, 255, .07);
-  border-top: 3px solid color-mix(in srgb, var(--tone-rail) 62%, transparent);
-  border-radius: 2px;
-  background: var(--tone-fill);
+html[data-theme="dark"] #view a.work-entry:hover {
+  background: linear-gradient(176deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, 0) 46%), color-mix(in srgb, var(--tone-spine) 22%, var(--tone-wash));
 }
-html[data-theme="dark"] #view a.project-card:hover { background: var(--tone-fill-hover); }
+html[data-theme="dark"] #view .work-entry h3 { color: #f2f7fb; }
+html[data-theme="dark"] #view .work-entry p { color: #b2c0cc; }
+html[data-theme="dark"] #view .work-entry .work-kicker { color: var(--tone-ink); }
+html[data-theme="dark"] #view .work-entry .work-entry-stats span { color: #a3b1bd; }
+html[data-theme="dark"] #view .work-entry .work-entry-stats b { color: #eaf2f8; }
+html[data-theme="dark"] #view .work-entry .work-action { color: var(--tone-ink); border-top-color: rgba(255, 255, 255, .12); }
+html[data-theme="dark"] #view .work-entry .work-action > span { border-color: rgba(255, 255, 255, .3); color: var(--tone-ink); }
+html[data-theme="dark"] #view .work-entry::after { color: rgba(255, 255, 255, .07); }
+html[data-theme="dark"] #view .project-card {
+  border: 0;
+  border-top: 3px solid var(--tone-spine);
+  border-radius: 0 0 4px 4px;
+  background: linear-gradient(176deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, 0) 52%), var(--tone-wash-2);
+}
+html[data-theme="dark"] #view a.project-card:hover { background: color-mix(in srgb, var(--tone-spine) 18%, var(--tone-wash-2)); }
 html[data-theme="dark"] #view .project-card h3,
 html[data-theme="dark"] #view .project-card h4 { color: #f0f6fa; }
-html[data-theme="dark"] #view .project-card p { color: #a9b7c2; }
-html[data-theme="dark"] #view .project-card .case-stats span { background: rgba(255, 255, 255, .07); color: #a9b7c2; border: 0; }
+html[data-theme="dark"] #view .project-card p { color: #b2c0cc; }
+html[data-theme="dark"] #view .project-card .work-kicker { color: var(--tone-ink); }
+html[data-theme="dark"] #view .project-card .case-stats span { background: rgba(255, 255, 255, .08); color: #b3c1cd; border: 0; }
 html[data-theme="dark"] #view .project-card .case-stats b { color: #eaf2f8; }
 html[data-theme="dark"] #view .project-card .work-action { color: var(--tone-ink); }
 html[data-theme="dark"] #view .case-node-head p { color: #a3b2bf; }
