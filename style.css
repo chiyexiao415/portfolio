@@ -3943,3 +3943,71 @@ html[data-theme="dark"] #view .focus-panel.grad-panel {
   .project-grid.is-solo .project-preview { width: 108px; aspect-ratio: 3 / 2; }
 }
 .case-media.is-narrow.is-center { margin-inline: auto; }
+
+/* —— KOC 案例：数据卡与等高等宽对照图 —— */
+.case-media.is-equal { align-items: start; }
+.case-media.is-equal .shot-frame { height: 384px; }
+.case-media.is-equal .shot-frame img { width: 100%; height: 100%; object-fit: contain; }
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 4px 0 16px;
+}
+.kpi {
+  padding: 14px 16px 13px;
+  border: 1px solid #ded7c9;
+  border-top: 3px solid #255d72;
+  border-radius: 10px;
+  background: #fbf9f5;
+}
+.kpi b {
+  display: block;
+  font-size: 27px;
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  color: #1b2026;
+}
+.kpi span {
+  display: block;
+  margin-top: 5px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #6b6259;
+}
+.kpi-1 { border-top-color: #255d72; background: linear-gradient(180deg, #f1f7f9, #fbf9f5); }
+.kpi-2 { border-top-color: #74589a; background: linear-gradient(180deg, #f6f2fb, #fbf9f5); }
+.kpi-3 { border-top-color: #b45309; background: linear-gradient(180deg, #fdf4ea, #fbf9f5); }
+.kpi-4 { border-top-color: #4a7a48; background: linear-gradient(180deg, #f2f8f1, #fbf9f5); }
+.kpi-note {
+  margin: 0 0 4px;
+  padding: 14px 16px;
+  border: 1px solid #e3c9b3;
+  border-left: 4px solid #b45309;
+  border-radius: 10px;
+  background: #fdf6ef;
+  font-size: 14px;
+  line-height: 1.85;
+  color: #3b332c;
+}
+html[data-theme="dark"] .kpi {
+  background: #151b22;
+  border-color: #2b343d;
+}
+html[data-theme="dark"] .kpi b { color: #edf3f8; }
+html[data-theme="dark"] .kpi span { color: #97a3ae; }
+html[data-theme="dark"] .kpi-1 { background: linear-gradient(180deg, #16232a, #151b22); }
+html[data-theme="dark"] .kpi-2 { background: linear-gradient(180deg, #1e1a26, #151b22); }
+html[data-theme="dark"] .kpi-3 { background: linear-gradient(180deg, #261d15, #151b22); }
+html[data-theme="dark"] .kpi-4 { background: linear-gradient(180deg, #17221a, #151b22); }
+html[data-theme="dark"] .kpi-note {
+  background: #1d1810;
+  border-color: #4a3826;
+  color: #e6ded4;
+}
+@media (max-width: 720px) {
+  .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .case-media.is-equal .shot-frame { height: 300px; }
+}

@@ -594,7 +594,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden95" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden97" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1574,7 +1574,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden95" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden97" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1994,12 +1994,12 @@ const DATA = {
         <div class="case-media is-narrow is-center">
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/koc-sel.jpg" data-shot>
-              <img src="assets/case/koc-sel.jpg" alt="达人筛选台账：主平台、发布账号、粉丝数、近 6 个月是否合作过" width="760" height="652" loading="lazy" decoding="async" />
+              <img src="assets/case/koc-sel.jpg?v=rose-garden97" alt="飞书达人筛选表：审核人意见、主平台、发布账号、主页链接、粉丝数、是否历史合作，报价与 CPM 两列已遮挡" width="926" height="941" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <span class="focus-step" aria-hidden="true">01</span>
               <b>筛选台账</b>
-              <span>粉丝量、历史合作、CPM 放在一张表里看 · 报价已遮挡</span>
+              <span>粉丝量、历史合作、CPM 放在一张表里比 · 报价与 CPM 两列已遮挡</span>
             </figcaption>
           </figure>
         </div>
@@ -2013,7 +2013,7 @@ const DATA = {
             <p>版本信息、受众、硬性要求、节点，全写进 brief：9 月 11 日开服、16 年的群战 MMO、核心玩家 30–39 岁男性；cos 服画面要占一半时长、外景或相机拍摄、变装要有反差；8 月 28 日交脚本、9 月 4 日初审、9 月 10–12 日发布；必带两个话题，评论区要发礼包码。</p>
           </div>
         </header>
-        <div class="case-media is-pair">
+        <div class="case-media is-pair is-equal">
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/koc-brief-a.jpg" data-shot>
               <img src="assets/case/koc-brief-a.jpg" alt="brief 节选：版本信息、上线时间与目标受众" width="898" height="464" loading="lazy" decoding="async" />
@@ -2053,13 +2053,22 @@ const DATA = {
             <p>每条视频在抖音、快手、B 站、小红书、网易大神、网易云音乐分发，播放、点赞、评论、收藏、转发分平台记，CPM 按平台各算一次，再合一个全平台均值。评论区同步发礼包码，玩家在哪里兑换、换了多少，后台能对到具体是哪条视频带来的。</p>
           </div>
         </header>
+
+        <div class="kpi-row">
+          <div class="kpi kpi-1"><b>3.09w</b><span>5 条付费合计报价</span></div>
+          <div class="kpi kpi-2"><b>153.2w</b><span>这 5 条抖音端播放</span></div>
+          <div class="kpi kpi-3"><b>20.1</b><span>综合 CPM（元 / 千次）</span></div>
+          <div class="kpi kpi-4"><b>7.09w</b><span>赞评藏转合计 · 互动率 4.6%</span></div>
+        </div>
+
         <figure class="case-shot">
           <a class="shot-frame" href="assets/case/koc-cpm.jpg" data-shot>
             <img src="assets/case/koc-cpm.jpg" alt="达人发布数据表：各平台播放量、互动数据与 CPM" width="1200" height="507" loading="lazy" decoding="async" />
           </a>
-          <figcaption><b>发布数据与 CPM</b><span>截取其中 6 条的抖音端数据，合计 176w 播放 · 合作价格已遮挡</span></figcaption>
+          <figcaption><b>发布数据与 CPM</b><span>截取其中 6 条 · 合作价格已遮挡</span></figcaption>
         </figure>
-        <p class="case-detail-text">表里还有个细节：两条标「不保量」的 CPM 反而最高（112.7 和 98.5），其余按「抖快双平台 15 日 CPM 50」保量的都落在 13–18。所以报价里保不保量，得在签之前就说清楚，不然结算时没法拿 CPM 说话。</p>
+
+        <p class="kpi-note"><b>单条均价 6,170 元，但离散度比均值更值得看：</b>游戏大顾家 7,785 元跑出 57.9w 播放，全平台 CPM 13.1；六只奶酥 9,240 元只有 8.2w 播放，CPM 112.7，两条都标着「不保量」。按「抖快双平台 15 日 CPM 50」保量的四条，CPM 全落在 13.1–17.5。哆分那条报价空着，22.6w 播放就没进 CPM 分母。保量和 CPM 口径得在签之前写下来，下一轮选人才有据可依。</p>
       </section>
 
       <section class="case-node" aria-labelledby="koc-coop">
