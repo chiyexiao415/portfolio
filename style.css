@@ -4032,151 +4032,151 @@ html[data-theme="dark"] .kpi-note {
   .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .case-media.is-equal .shot-frame { height: 300px; }
 }
+/* ================= 色块 v4：一块一实色，四大类最重，二级卡轻一号 ================= */
+/* 本色：浅色主题用实色纸，不用光晕渐变，避免糊成一片 */
+html[data-theme="light"] #view .work-entry,
+html[data-theme="light"] #view .project-card { --tone-fill: #ece5d7; --tone-fill-hover: #e3dac9; --tone-ink: #5b5342; --tone-rail: #8d8271; }
+html[data-theme="light"] #view .tone-blue   { --tone-fill: #d5e3e6; --tone-fill-hover: #c8dade; --tone-ink: #2f5c66; --tone-rail: #3c7380; }
+html[data-theme="light"] #view .tone-violet { --tone-fill: #e0daea; --tone-fill-hover: #d4cce1; --tone-ink: #52407a; --tone-rail: #6a5590; }
+html[data-theme="light"] #view .tone-ember  { --tone-fill: #eedccb; --tone-fill-hover: #e5d0bc; --tone-ink: #8a4a22; --tone-rail: #a85c2e; }
+html[data-theme="light"] #view .tone-rose   { --tone-fill: #eedbda; --tone-fill-hover: #e5cccc; --tone-ink: #7c464f; --tone-rail: #96545e; }
 
-/* ================= 色块融入纸面 v2：去掉成片白底，四类作品最突出 ================= */
-/* 一、四个作品大类：整幅色块、最大字号、最大墨号，四类各一色 */
-html[data-theme="light"] #view .work-entry.tone-blue { --section-accent: var(--section-blue); }
-html[data-theme="light"] #view .work-entry.tone-violet { --section-accent: var(--section-violet); }
-html[data-theme="light"] #view .work-entry.tone-ember { --section-accent: var(--section-ember); }
-html[data-theme="light"] #view .work-entry.tone-rose { --section-accent: var(--section-rose); }
-
+/* 一、作品四大类：整块实色纸，左边一道实色书脊，四个框一眼能分开 */
+html[data-theme="light"] #view .work-index { gap: 22px 24px; }
 html[data-theme="light"] #view .work-entry {
   position: relative;
-  padding: clamp(26px, 2.8vw, 34px) clamp(24px, 2.8vw, 34px) clamp(22px, 2.4vw, 28px);
-  border: 0;
-  border-left: 4px solid color-mix(in srgb, var(--section-accent) 66%, transparent);
-  border-radius: 3px;
-  background:
-    radial-gradient(130% 150% at 0% 0%, color-mix(in srgb, var(--section-accent) 17%, transparent), transparent 56%),
-    linear-gradient(158deg, color-mix(in srgb, var(--section-accent) 10%, #fdf9f2) 0%, color-mix(in srgb, var(--section-accent) 4%, #fbf6ed) 58%, rgba(248, 242, 232, .55) 100%);
+  padding: clamp(24px, 2.6vw, 32px) clamp(24px, 2.6vw, 34px) clamp(20px, 2.2vw, 26px);
+  border: 1px solid color-mix(in srgb, var(--tone-rail) 26%, transparent);
+  border-left: 6px solid var(--tone-rail);
+  border-radius: 2px;
+  background: var(--tone-fill);
   box-shadow: none;
-  transition: background .22s ease, border-left-color .22s ease, transform .22s ease;
+  transition: background .18s ease, transform .18s ease;
 }
-html[data-theme="light"] #view .work-entry:hover {
+html[data-theme="light"] #view a.work-entry:hover {
   transform: translateY(-2px);
-  border-left-color: color-mix(in srgb, var(--section-accent) 88%, transparent);
-  background:
-    radial-gradient(130% 150% at 0% 0%, color-mix(in srgb, var(--section-accent) 23%, transparent), transparent 56%),
-    linear-gradient(158deg, color-mix(in srgb, var(--section-accent) 15%, #fdf9f2) 0%, color-mix(in srgb, var(--section-accent) 7%, #fbf6ed) 58%, rgba(248, 242, 232, .55) 100%);
+  background: var(--tone-fill-hover);
+  border-color: color-mix(in srgb, var(--tone-rail) 46%, transparent);
 }
 html[data-theme="light"] #view .work-entry h3 {
-  font-size: clamp(23px, 3vw, 31px);
-  font-weight: 600;
-  letter-spacing: .02em;
+  font-size: clamp(23px, 2.9vw, 30px);
+  font-weight: 700;
+  letter-spacing: .01em;
+  color: #211c15;
 }
-html[data-theme="light"] #view .work-entry::after {
-  font-size: 84px;
-  right: 26px;
-  bottom: 0;
-  color: color-mix(in srgb, var(--section-accent) 15%, transparent);
-}
-html[data-theme="light"] #view .work-entry .work-kicker { color: color-mix(in srgb, var(--section-accent) 72%, #4a4235); }
+html[data-theme="light"] #view .work-entry p { color: #4a4136; }
+html[data-theme="light"] #view .work-entry .work-kicker { color: var(--tone-ink); }
+html[data-theme="light"] #view .work-entry .work-kicker::before { background: var(--tone-rail); width: 18px; height: 2px; vertical-align: 4px; }
+html[data-theme="light"] #view .work-entry .work-entry-stats span { color: #5a5043; }
+html[data-theme="light"] #view .work-entry .work-entry-stats b { color: #1f1a14; }
 html[data-theme="light"] #view .work-entry .work-action {
-  border-top: 1px solid color-mix(in srgb, var(--section-accent) 18%, transparent);
-  color: color-mix(in srgb, var(--section-accent) 82%, #2f2a22);
+  border-top: 1px solid color-mix(in srgb, var(--tone-rail) 26%, transparent);
+  color: var(--tone-ink);
+  font-weight: 600;
 }
-html[data-theme="light"] #view .work-entry .work-entry-stats b { color: #241f18; }
+html[data-theme="light"] #view .work-entry .work-action > span { border-color: color-mix(in srgb, var(--tone-rail) 45%, transparent); color: var(--tone-ink); }
+html[data-theme="light"] #view .work-entry::after {
+  font-size: 92px;
+  right: 20px;
+  bottom: -6px;
+  color: color-mix(in srgb, var(--tone-rail) 20%, transparent);
+}
 
-/* 二、二级案例入口卡：同一套色块，弱一号，不带左侧粗线 */
+/* 二、二级入口卡：浅一号的底 + 顶上一道细色条，不加书脊，跟大类明确分层 */
 html[data-theme="light"] #view .project-card {
   padding: clamp(18px, 2.2vw, 24px);
-  border: 0;
-  border-radius: 3px;
-  background:
-    linear-gradient(158deg, color-mix(in srgb, var(--section-accent) 8%, #fcf7ef) 0%, color-mix(in srgb, var(--section-accent) 3.5%, #faf4ea) 60%, rgba(249, 244, 235, .6) 100%);
+  border: 1px solid color-mix(in srgb, var(--tone-rail) 18%, transparent);
+  border-top: 3px solid color-mix(in srgb, var(--tone-rail) 62%, transparent);
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--tone-fill) 46%, #fbf6ec);
   box-shadow: none;
-  transition: background .2s ease, transform .2s ease;
+  transition: background .18s ease, transform .18s ease;
 }
 html[data-theme="light"] #view a.project-card:hover {
   transform: translateY(-2px);
-  background:
-    linear-gradient(158deg, color-mix(in srgb, var(--section-accent) 13%, #fcf7ef) 0%, color-mix(in srgb, var(--section-accent) 6%, #faf4ea) 60%, rgba(249, 244, 235, .6) 100%);
+  background: color-mix(in srgb, var(--tone-fill) 72%, #fbf6ec);
+  border-top-color: var(--tone-rail);
 }
+html[data-theme="light"] #view .project-card h3,
+html[data-theme="light"] #view .project-card h4 { color: #241f18; }
+html[data-theme="light"] #view .project-card p { color: #554b3e; }
+html[data-theme="light"] #view .project-card .work-kicker { color: var(--tone-ink); }
 html[data-theme="light"] #view .project-card .case-stats span {
   border: 0;
-  background: color-mix(in srgb, var(--section-accent) 9%, transparent);
   border-radius: 2px;
+  background: color-mix(in srgb, var(--tone-fill) 85%, #ffffff);
+  color: #5a5043;
 }
+html[data-theme="light"] #view .project-card .case-stats b { color: #1f1a14; }
+html[data-theme="light"] #view .project-card .work-action { color: var(--tone-ink); }
 html[data-theme="light"] #view .project-card .project-preview { border: 0; border-radius: 2px; }
 
-/* 三、案例页内：相框、里程碑、主面板统一换成暖纸色，不再纯白 */
+/* 三、案例页内：一块块素纸，去掉所有光晕，只留极淡本色 */
 html[data-theme="light"] #view :is(.case-shot, .case-doc, .kf-card .shot-frame) {
-  background: linear-gradient(172deg, #fdfaf3 0%, #f7f1e4 100%);
-  border: 1px solid #e6ddca;
-  border-radius: 4px;
-  box-shadow: 0 12px 26px -26px rgba(60, 45, 25, .45);
+  background: #fdf9f1;
+  border: 1px solid #e5dcc9;
+  border-radius: 2px;
+  box-shadow: none;
 }
 html[data-theme="light"] #view .case-shot figcaption,
 html[data-theme="light"] #view .case-shot:nth-child(2n) figcaption {
-  background: rgba(246, 240, 228, .55);
-  border-top-color: #e6ddca;
+  background: #f6f1e4;
+  border-top-color: #e5dcc9;
 }
 html[data-theme="light"] #view .case-milestone,
 html[data-theme="light"] #view .case-milestone:nth-child(2n) {
-  background: linear-gradient(165deg, rgba(246, 240, 228, .85) 0%, rgba(251, 247, 239, .7) 60%);
-  border: 1px solid #e6ddca;
-  border-top: 3px solid color-mix(in srgb, var(--section-accent) 42%, #d8d0bd);
+  background: #f7f2e6;
+  border: 1px solid #e5dcc9;
+  border-top: 3px solid #c8cfc8;
+  border-radius: 2px;
+  box-shadow: none;
 }
 html[data-theme="light"] #view .focus-panel {
-  background:
-    radial-gradient(120% 130% at 0% 0%, color-mix(in srgb, var(--section-accent) 10%, transparent), transparent 58%),
-    linear-gradient(158deg, #f7f2e7 0%, #fbf8f1 52%, #f2ecdf 100%);
-  border: 1px solid #e0d7c4;
-  border-top: 3px solid color-mix(in srgb, var(--section-accent) 40%, #cfd6d0);
-  border-radius: 6px;
-  box-shadow: 0 20px 40px -38px rgba(50, 40, 26, .5);
+  background: #f8f3e7;
+  border: 1px solid #e1d8c4;
+  border-top: 3px solid #c8cfc8;
+  border-radius: 3px;
+  box-shadow: none;
 }
 html[data-theme="light"] #view .case-detail-lead,
 html[data-theme="light"] #view .case-node-head p { color: #4b4235; }
 
-/* 四、暗色主题同步：卡片不再纯黑平涂，带一点本色 */
+/* 四、暗色主题：实色微光底 + 明确字色，别让字糊在底上 */
+html[data-theme="dark"] #view .work-entry,
+html[data-theme="dark"] #view .project-card { --tone-fill: rgba(215, 227, 236, .06); --tone-fill-hover: rgba(215, 227, 236, .1); --tone-rail: #7d8fa0; --tone-ink: #cdd9e3; }
+html[data-theme="dark"] #view .tone-blue   { --tone-fill: rgba(168, 216, 236, .10); --tone-fill-hover: rgba(168, 216, 236, .16); --tone-rail: #a8d8ec; --tone-ink: #bfe4f4; }
+html[data-theme="dark"] #view .tone-violet { --tone-fill: rgba(214, 185, 235, .10); --tone-fill-hover: rgba(214, 185, 235, .16); --tone-rail: #d6b9eb; --tone-ink: #e2cdf2; }
+html[data-theme="dark"] #view .tone-ember  { --tone-fill: rgba(255, 194, 157, .10); --tone-fill-hover: rgba(255, 194, 157, .16); --tone-rail: #ffc29d; --tone-ink: #ffd6bc; }
+html[data-theme="dark"] #view .tone-rose   { --tone-fill: rgba(240, 182, 196, .10); --tone-fill-hover: rgba(240, 182, 196, .16); --tone-rail: #f0b6c4; --tone-ink: #f8ccd6; }
 html[data-theme="dark"] #view .work-entry {
-  border: 1px solid rgba(255, 255, 255, .06);
-  border-left: 4px solid color-mix(in srgb, var(--section-accent) 60%, transparent);
-  background:
-    radial-gradient(130% 150% at 0% 0%, color-mix(in srgb, var(--section-accent) 16%, transparent), transparent 58%),
-    linear-gradient(158deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, .012));
+  border: 1px solid rgba(255, 255, 255, .07);
+  border-left: 6px solid var(--tone-rail);
+  border-radius: 2px;
+  background: var(--tone-fill);
+  box-shadow: none;
 }
+html[data-theme="dark"] #view a.work-entry:hover { background: var(--tone-fill-hover); }
+html[data-theme="dark"] #view .work-entry h3 { color: #f2f7fb; }
+html[data-theme="dark"] #view .work-entry p { color: #a9b7c2; }
+html[data-theme="dark"] #view .work-entry .work-kicker { color: var(--tone-ink); }
+html[data-theme="dark"] #view .work-entry .work-entry-stats span { color: #9fadba; }
+html[data-theme="dark"] #view .work-entry .work-entry-stats b { color: #eaf2f8; }
+html[data-theme="dark"] #view .work-entry .work-action { color: var(--tone-ink); border-top-color: rgba(255, 255, 255, .09); }
+html[data-theme="dark"] #view .work-entry::after { color: color-mix(in srgb, var(--tone-rail) 26%, transparent); }
 html[data-theme="dark"] #view .project-card {
-  border: 1px solid rgba(255, 255, 255, .05);
-  background: linear-gradient(158deg, color-mix(in srgb, var(--section-accent) 9%, transparent), rgba(255, 255, 255, .01));
+  border: 1px solid rgba(255, 255, 255, .07);
+  border-top: 3px solid color-mix(in srgb, var(--tone-rail) 62%, transparent);
+  border-radius: 2px;
+  background: var(--tone-fill);
 }
-@media (max-width: 900px) {
-  html[data-theme="light"] #view .work-entry h3 { font-size: 22px; }
-  html[data-theme="light"] #view .work-entry::after { font-size: 58px; }
-}
-
-/* ================= 色块 v3：浅色重设本色，色块才真的看得见 ================= */
-html[data-theme="light"] #view :is(.work-entry, .project-card) { --tone-ink: #6b6355; }
-html[data-theme="light"] #view :is(.work-entry, .project-card).tone-blue { --tone-ink: #4f7b87; }
-html[data-theme="light"] #view :is(.work-entry, .project-card).tone-violet { --tone-ink: #7a6784; }
-html[data-theme="light"] #view :is(.work-entry, .project-card).tone-ember { --tone-ink: #a4693f; }
-html[data-theme="light"] #view :is(.work-entry, .project-card).tone-rose { --tone-ink: #9a5f6b; }
-
-html[data-theme="light"] #view .work-entry {
-  border-left: 4px solid color-mix(in srgb, var(--tone-ink) 88%, transparent);
-  background:
-    radial-gradient(135% 165% at 0% 0%, color-mix(in srgb, var(--tone-ink) 21%, transparent), transparent 55%),
-    linear-gradient(158deg, color-mix(in srgb, var(--tone-ink) 12%, #fdf9f2) 0%, color-mix(in srgb, var(--tone-ink) 6%, #fbf6ed) 62%, rgba(249, 244, 235, .5) 100%);
-}
-html[data-theme="light"] #view .work-entry:hover {
-  border-left-color: var(--tone-ink);
-  background:
-    radial-gradient(135% 165% at 0% 0%, color-mix(in srgb, var(--tone-ink) 29%, transparent), transparent 55%),
-    linear-gradient(158deg, color-mix(in srgb, var(--tone-ink) 17%, #fdf9f2) 0%, color-mix(in srgb, var(--tone-ink) 8%, #fbf6ed) 62%, rgba(249, 244, 235, .5) 100%);
-}
-html[data-theme="light"] #view .work-entry::after { color: color-mix(in srgb, var(--tone-ink) 22%, transparent); }
-html[data-theme="light"] #view .work-entry .work-kicker { color: color-mix(in srgb, var(--tone-ink) 88%, #3d372c); }
-
-html[data-theme="light"] #view .project-card {
-  background:
-    radial-gradient(140% 170% at 0% 0%, color-mix(in srgb, var(--tone-ink) 12%, transparent), transparent 58%),
-    linear-gradient(158deg, color-mix(in srgb, var(--tone-ink) 7%, #fcf7ef) 0%, color-mix(in srgb, var(--tone-ink) 3%, #faf4ea) 62%, rgba(249, 244, 235, .55) 100%);
-}
-html[data-theme="light"] #view a.project-card:hover {
-  background:
-    radial-gradient(140% 170% at 0% 0%, color-mix(in srgb, var(--tone-ink) 18%, transparent), transparent 58%),
-    linear-gradient(158deg, color-mix(in srgb, var(--tone-ink) 11%, #fcf7ef) 0%, color-mix(in srgb, var(--tone-ink) 5%, #faf4ea) 62%, rgba(249, 244, 235, .55) 100%);
-}
-html[data-theme="light"] #view .project-card .case-stats span { background: color-mix(in srgb, var(--tone-ink) 12%, transparent); }
-html[data-theme="light"] #view .project-card .case-stats b { color: color-mix(in srgb, var(--tone-ink) 92%, #2f2a22); }
+html[data-theme="dark"] #view a.project-card:hover { background: var(--tone-fill-hover); }
+html[data-theme="dark"] #view .project-card h3,
+html[data-theme="dark"] #view .project-card h4 { color: #f0f6fa; }
+html[data-theme="dark"] #view .project-card p { color: #a9b7c2; }
+html[data-theme="dark"] #view .project-card .case-stats span { background: rgba(255, 255, 255, .07); color: #a9b7c2; border: 0; }
+html[data-theme="dark"] #view .project-card .case-stats b { color: #eaf2f8; }
+html[data-theme="dark"] #view .project-card .work-action { color: var(--tone-ink); }
+html[data-theme="dark"] #view .case-node-head p { color: #a3b2bf; }
+html[data-theme="dark"] #view .case-detail-lead { color: #a9b8c4; }
+html[data-theme="dark"] #view .case-shot figcaption,
+html[data-theme="dark"] #view .case-shot figcaption b { color: #cfdae3; }
