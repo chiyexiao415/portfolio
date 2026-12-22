@@ -4762,3 +4762,14 @@ html[data-theme="dark"] #view .case-side .proj-info{box-shadow:0 8px 26px rgba(0
 #view .case-side .proj-info dd{font-size:12.4px;line-height:1.55}
 #view .case-side .proj-info h4{margin-bottom:6px;font-size:12px}
 #view .case-side .proj-core{font-size:11.4px;line-height:1.7}
+
+/* v136 手机端：镜像分栏回到单列，避免标签竖排、正文右侧被裁 */
+@media (max-width: 900px){
+  .case-split--rev{grid-template-columns:minmax(0,1fr)}
+  .case-split--rev .case-split-copy{order:1}
+  .case-split--rev .case-flow{order:2}
+  .case-split-copy .case-node-head{grid-template-columns:minmax(0,1fr);gap:8px;margin-bottom:16px}
+  .case-split-copy .case-node-date{font-size:15px;letter-spacing:.14em}
+  .case-flow{padding-left:22px}
+  .case-flow li::before{left:-18px}
+}
