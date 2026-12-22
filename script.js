@@ -1,4 +1,5 @@
 /* ============ 作品集内容 ============ */
+const TRACK = document.documentElement.dataset.track === "marketing" ? "marketing" : "game";
 const DATA = {
   profile: {
     en: "CHARACTER",
@@ -16,7 +17,8 @@ const DATA = {
             <div><span>毕业</span><b>2028.06</b></div>
           </div>
           <div class="resume-strength"><b>核心优势</b>内容营销、活动策划、数据运营、AIGC 创作</div>
-          <a class="resume-link" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">查看完整简历 PDF →</a>
+          <a class="resume-link" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" data-track-only="game">查看完整简历 PDF →</a>
+          <a class="resume-link" href="assets/resume-nogame.pdf" target="_blank" rel="noopener noreferrer" data-track-only="marketing">查看单页简历 PDF →</a>
         </aside>
 
         <div class="resume-main">
@@ -34,12 +36,20 @@ const DATA = {
 
           <section class="resume-sec">
             <header class="resume-sec-head"><h3>关于我</h3><em>ABOUT</em></header>
-            <div class="resume-item">
+            <div class="resume-item" data-track-only="game">
               <div class="resume-date">兴趣</div>
               <div>
                 <h4>玩了十年游戏，也一直在做内容</h4>
                 <p>深度游戏爱好者，覆盖 PC / 手游 / 主机，熟悉 MMO、竞技、剧情类游戏。<strong>独立运营抖音 cos 账号</strong>，全流程自主产出内容，<strong>累计曝光 5w+，点赞收藏 5k+</strong>。</p>
                 <p>熟悉 B 站、抖音、小红书平台调性，对内容热点、用户反馈感知敏锐，擅长把爱好转化为落地内容。</p>
+              </div>
+            </div>
+            <div class="resume-item" data-track-only="marketing">
+              <div class="resume-date">方向</div>
+              <div>
+                <h4>一直在做内容，也一直在看数据</h4>
+                <p><strong>独立运营内容账号</strong>，选题、拍摄、剪辑、发布与复盘全流程自主完成，<strong>累计曝光 5w+，互动量 5k+</strong>。</p>
+                <p>熟悉 B 站、抖音、小红书的分发逻辑与话题周期，能把用户反馈翻译成内容与活动需求；做官方号时习惯用数据决定下一条内容做什么。</p>
               </div>
             </div>
           </section>
@@ -59,12 +69,17 @@ const DATA = {
             </div>
           </section>
 
-          <section class="resume-sec">
+          <section class="resume-sec" data-track-only="game">
             <header class="resume-sec-head"><h3>简历</h3><em>RESUME</em></header>
             <a class="resume-figure" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">
               <img src="assets/previews/resume.webp?v=2026-12" data-original-src="assets/resume.png" alt="陈宇萱简历（两页）" width="1600" height="4544" loading="lazy" decoding="async" />
             </a>
             <p class="resume-caption">点击图片可查看原始 PDF，也可以 <a href="assets/resume.pdf" download="陈宇萱-简历.pdf">下载简历</a></p>
+          </section>
+
+          <section class="resume-sec" data-track-only="marketing">
+            <header class="resume-sec-head"><h3>简历</h3><em>RESUME</em></header>
+            <p class="resume-caption" style="margin-top:0">单页版，产品营销 / 用户增长方向。<a href="assets/resume-nogame.pdf" target="_blank" rel="noopener noreferrer">在线查看</a>　·　<a href="assets/resume-nogame.pdf" download="陈宇萱-简历.pdf">下载 PDF</a></p>
           </section>
         </div>
       </div>
@@ -470,14 +485,16 @@ const DATA = {
     en: "WORKS",
     title: "作品",
     html: `
-      <p class="works-intro">从官方内容、达人合作、个人创作、数据运营到独立开发，按我做过的项目整理。</p>
+      <p class="works-intro" data-track-only="game">从官方内容、达人合作、个人创作、数据运营到独立开发，按我做过的项目整理。</p>
+      <p class="works-intro" data-track-only="marketing">按内容传播、达人投放、数据运营三块整理，都是可以直接迁移到品牌与产品岗的工作。</p>
 
       <nav class="work-index" aria-label="作品分类">
         <a class="work-entry tone-blue" data-idx="01" href="#officialContent" data-goto="officialContent">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 01 / OFFICIAL CHANNELS</span>
             <h3>官方内容与社媒运营</h3>
-            <p>资料片与赛事 · 两场直播 · 周年资料片 · 日常内容</p>
+            <p data-track-only="game">资料片与赛事 · 两场直播 · 周年资料片 · 日常内容</p>
+            <p data-track-only="marketing">内容更新与线下活动 · 两场直播 · 官方号日常</p>
             <div class="work-entry-stats">
               <span><b>100w+</b>赛事直播观看</span>
               <span><b>100w+</b>两场直播观看</span>
@@ -490,7 +507,8 @@ const DATA = {
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 02 / KOL &amp; SOCIAL</span>
             <h3>达人合作与创作运营</h3>
-            <p>官方达人招募与审核 · 个人 cos 账号 · 拍摄构思与 BGM</p>
+            <p data-track-only="game">官方达人招募与审核 · 个人 cos 账号 · 拍摄构思与 BGM</p>
+            <p data-track-only="marketing">达人招募与审核 · 个人内容账号 · 拍摄构思与选曲</p>
             <div class="work-entry-stats">
               <span><b>151</b>条稿件抽审</span>
               <span><b>10年</b>cos 爱好</span>
@@ -512,7 +530,7 @@ const DATA = {
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a class="work-entry tone-rose" data-idx="04" href="#caseRoseGarden" data-goto="caseRoseGarden">
+        <a class="work-entry tone-rose" data-idx="04" href="#caseRoseGarden" data-goto="caseRoseGarden" data-track-only="game">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 04 / INDEPENDENT BUILD</span>
             <h3>独立开发 · 3D 游戏 Demo</h3>
@@ -2739,7 +2757,12 @@ function runCounters() {
 }
 
 /* ============ 菜单交互 ============ */
-const items = [...document.querySelectorAll(".menu-item")];
+const allItems = [...document.querySelectorAll(".menu-item")];
+const items = allItems.filter((el) => !(TRACK === "marketing" && el.dataset.trackOnly === "game"));
+items.forEach((el, i) => {
+  const num = el.querySelector(".num");
+  if (num) num.textContent = String(i + 1).padStart(2, "0");
+});
 const view = document.getElementById("view");
 const viewEn = document.getElementById("viewEn");
 const viewTitle = document.getElementById("viewTitle");
@@ -2789,6 +2812,7 @@ items.forEach((el, i) => {
 function openView(key, index) {
   const d = DATA[key];
   if (!d) return;
+  if (TRACK === "marketing" && (key === "games" || key === "caseRoseGarden")) return;
   if (index === undefined) {
     index = items.findIndex((el) => el.dataset.view === key);
   }

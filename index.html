@@ -10,6 +10,8 @@
       try { theme = localStorage.getItem("portfolio-theme"); } catch (e) {}
     }
     if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+    var track = new URLSearchParams(location.search).get("track");
+    document.documentElement.dataset.track = track === "marketing" ? "marketing" : "game";
   })();
 </script>
 <title>陈宇萱 · PLAYER FILE</title>
@@ -21,7 +23,7 @@
 <div id="boot">
   <div class="boot-inner">
     <div class="boot-title">CHEN YUXUAN</div>
-    <div class="boot-sub">GAME MARKETING / CONTENT</div>
+    <div class="boot-sub" id="bootSub">GAME MARKETING / CONTENT</div>
     <div class="boot-bar"><span id="bootFill"></span></div>
     <div class="boot-pct"><span id="bootPct">0</span>%</div>
   </div>
@@ -32,9 +34,10 @@
   <header class="hud">
     <div class="hud-left">
       <span class="dot"></span>
-      <span class="hud-name">PLAYER FILE</span>
+      <span class="hud-name" id="hudName">PLAYER FILE</span>
     </div>
     <div class="hud-right">
+      <button id="trackToggle" class="theme-toggle track-toggle" type="button" aria-label="切换作品集方向">◧ 通用版</button>
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="切换到暗色主题">◑ 暗色</button>
       <span class="hud-status">● ONLINE</span>
     </div>
@@ -43,9 +46,9 @@
   <section class="stage">
     <div class="hero">
       <div class="hero-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-      <p class="hero-eyebrow">PLAYER PROFILE <span> / </span> GAME & CONTENT</p>
+      <p class="hero-eyebrow" id="heroEyebrow">PLAYER PROFILE <span> / </span> GAME & CONTENT</p>
       <h1>陈宇萱</h1>
-      <div class="hero-tags"><span>内容营销</span><span>游戏运营</span><span>AIGC 创作</span></div>
+      <div class="hero-tags" id="heroTags"><span>内容营销</span><span>游戏运营</span><span>AIGC 创作</span></div>
       <div class="hero-dock" aria-hidden="true">
         <span id="petDock" class="hero-dock-ring"></span>
         <span class="hero-dock-label">小向导</span>
@@ -64,7 +67,7 @@
           </span>
           <span class="en">CHARACTER</span>
         </li>
-        <li data-view="games" class="menu-item">
+        <li data-view="games" class="menu-item" data-track-only="game">
           <span class="num">02</span>
           <span class="menu-copy">
             <span class="name">游戏经历</span>
@@ -84,7 +87,7 @@
           <span class="num">04</span>
           <span class="menu-copy">
             <span class="name">作品</span>
-            <span class="menu-detail">版本内容 · 赛事 · 直播</span>
+            <span class="menu-detail" id="worksDetail">版本内容 · 赛事 · 直播</span>
           </span>
           <span class="en">WORKS</span>
         </li>
@@ -158,6 +161,30 @@
   <img id="lightboxImg" alt="" />
   <p id="lightboxStatus" class="lightbox-status" role="status" hidden></p>
 </div>
+
+<script>
+  (() => {
+    const isGame = document.documentElement.dataset.track !== "marketing";
+    const set = (id, text) => { const el = document.getElementById(id); if (el) el.innerHTML = text; };
+    if (!isGame) {
+      set("bootSub", "MARKETING / CONTENT OPERATIONS");
+      set("hudName", "CONTENT FILE");
+      set("heroEyebrow", 'CONTENT PORTFOLIO <span> / </span> MARKETING & OPERATIONS');
+      set("heroTags", "<span>内容营销</span><span>用户增长</span><span>数据运营</span>");
+      set("worksDetail", "内容 · 达人 · 数据");
+    }
+    const toggle = document.getElementById("trackToggle");
+    if (toggle) {
+      toggle.textContent = isGame ? "◧ 通用版" : "◧ 游戏版";
+      toggle.addEventListener("click", () => {
+        const url = new URL(location.href);
+        if (isGame) url.searchParams.set("track", "marketing");
+        else url.searchParams.delete("track");
+        location.href = url.toString();
+      });
+    }
+  })();
+</script>
 
 <script>
   (() => {

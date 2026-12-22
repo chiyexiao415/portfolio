@@ -4773,3 +4773,11 @@ html[data-theme="dark"] #view .case-side .proj-info{box-shadow:0 8px 26px rgba(0
   .case-flow{padding-left:22px}
   .case-flow li::before{left:-18px}
 }
+
+/* ---------- 方向：游戏版 / 通用版 ---------- */
+[data-track="marketing"] [data-track-only="game"] { display: none !important; }
+[data-track="game"] [data-track-only="marketing"] { display: none !important; }
+.track-toggle { white-space: nowrap; }
+@media (max-width: 640px) {
+  .track-toggle { font-size: 10px; padding: 4px 8px; }
+}
