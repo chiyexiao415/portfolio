@@ -595,7 +595,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden123" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden126" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1573,7 +1573,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden123" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden126" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1999,7 +1999,7 @@ const DATA = {
         <div class="case-media">
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/koc-sel.jpg" data-shot>
-              <img src="assets/case/koc-sel.jpg?v=rose-garden123" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
+              <img src="assets/case/koc-sel.jpg?v=rose-garden126" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <span class="focus-step" aria-hidden="true">01</span>
@@ -2497,6 +2497,19 @@ const DATA = {
           <p class="skill-text"><strong>建联谈判、brief 撰写、内容三审、评论区发码、CPM 结算</strong>；参与 KOC 活动框架和激励机制调整，能压价也能把内容质量顶住。</p>
         </section>
       </div>
+
+      <section class="skill-flow">
+        <header class="resume-sec-head"><h3>AI 内容工作流</h3><em>WORKFLOW</em></header>
+        <ol class="flow-steps">
+          <li><b>选题</b><em>热点 · 竞品</em></li>
+          <li><b>脚本</b><em>分镜 · 口播</em></li>
+          <li><b>素材</b><em>即梦 生图 / 视频</em></li>
+          <li><b>剪辑</b><em>剪映 · 包装</em></li>
+          <li><b>发布</b><em>抖音 / B站 / 小红书</em></li>
+          <li><b>复盘</b><em>完播 / CPM</em></li>
+        </ol>
+        <p class="flow-note">同一套流程跑过官号日常、资料片预热、达人二创脚本，也用来给 KOC 出参考片。</p>
+      </section>
 
       <p class="skill-cert"><span>证书</span>CET-6（524） · 计算机二级</p>
     `,
