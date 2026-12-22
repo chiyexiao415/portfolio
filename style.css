@@ -4621,3 +4621,51 @@ html[data-theme="dark"] #view .flow-steps em { color: #8b98a3; }
   color: #6f6659;
 }
 html[data-theme="dark"] #view .flow-note { color: #8d9aa5; }
+/* 案例页：项目信息小卡 */
+#view .proj-info {
+  margin: 16px 0 22px;
+  padding: 18px 20px 16px;
+  border: 1px solid rgba(95, 80, 60, .18);
+  border-left: 3px solid var(--tone-spine);
+  border-radius: 0 3px 3px 0;
+  background: var(--tone-wash-2);
+}
+#view .proj-info h4 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  color: var(--tone-ink);
+}
+#view .proj-info dl { margin: 0; }
+#view .proj-info dl > div {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 14px;
+  padding: 7px 0;
+  border-bottom: 1px dotted rgba(95, 80, 60, .22);
+}
+#view .proj-info dl > div:last-child { border-bottom: 0; }
+#view .proj-info dt { font-size: 12.5px; color: #7a6f5d; }
+#view .proj-info dd { margin: 0; font-size: 13.5px; font-weight: 700; color: #1f1a13; }
+#view .proj-core {
+  margin: 12px 0 0;
+  padding: 12px 14px;
+  border-left: 3px solid var(--tone-spine);
+  background: color-mix(in srgb, var(--tone-spine) 8%, transparent);
+  font-size: 12.8px;
+  line-height: 1.85;
+  color: #4a4136;
+}
+#view .proj-core span {
+  display: inline-block;
+  margin-right: 8px;
+  font-size: 11px;
+  letter-spacing: .1em;
+  color: var(--tone-ink);
+}
+html[data-theme="dark"] #view .proj-info { border-color: rgba(255, 255, 255, .09); background: rgba(255, 255, 255, .03); }
+html[data-theme="dark"] #view .proj-info dl > div { border-bottom-color: rgba(255, 255, 255, .09); }
+html[data-theme="dark"] #view .proj-info dt { color: #93a1ac; }
+html[data-theme="dark"] #view .proj-info dd { color: #eef4f8; }
+html[data-theme="dark"] #view .proj-core { color: #b2c0cc; }
