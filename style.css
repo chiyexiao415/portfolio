@@ -4529,3 +4529,30 @@ html[data-theme="dark"] #view .skill-stats dd { color: #eaf2f8; }
 #view .skill-row { padding: 18px 24px 18px 18px; align-items: center; }
 #view .skill-desc { line-height: 1.85; }
 #view .skill-no { padding-top: 0; }
+/* 技能卡回到两列，卡片只讲能力与工具 */
+#view .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 18px; }
+#view .skill-card { align-self: stretch; }
+#view .skill-cert {
+  margin: 18px 0 0;
+  font-size: 12.5px;
+  letter-spacing: .02em;
+  color: #6f6659;
+}
+#view .skill-cert span {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 7px;
+  border: 1px solid rgba(120, 105, 82, .3);
+  border-radius: 2px;
+  font-size: 11px;
+  letter-spacing: .1em;
+  color: #7a6f5d;
+}
+html[data-theme="dark"] #view .skill-cert { color: #8d9aa5; }
+html[data-theme="dark"] #view .skill-cert span { border-color: rgba(255, 255, 255, .18); color: #93a1ac; }
+@media (max-width: 720px) {
+  #view .skill-grid { grid-template-columns: 1fr; }
+}
+#view .skill-card.tone-rose::before {
+  --tone-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.8 20 7.4v9.2L12 21.2 4 16.6V7.4z'/%3E%3Cpath d='M12 2.8v18.4M4 7.4l8 4.6 8-4.6'/%3E%3C/svg%3E");
+}
