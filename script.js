@@ -857,11 +857,11 @@ const DATA = {
               </a>
               <figcaption>资料片 KV：「万国霸业」11.13 上线</figcaption>
             </figure>
-            <figure class="vision-item is-left">
+            <figure class="vision-item">
               <a class="vision-frame" href="assets/case/vision-5.jpg" data-shot>
-                <img src="assets/previews/vision-5.webp" data-original-src="assets/case/vision-5.jpg" width="1000" height="425" alt="直播预告横版：11.27 抖音官号直播" loading="lazy" decoding="async" />
+                <img src="assets/previews/vision-5.webp?v=season-scroll" data-original-src="assets/case/vision-5.jpg" width="1600" height="900" alt="资料片 KV：「十六载 · 四季长卷」" loading="lazy" decoding="async" />
               </a>
-              <figcaption>直播预告横版：11.27 抖音官号直播</figcaption>
+              <figcaption>资料片 KV：「十六载 · 四季长卷」</figcaption>
             </figure>
             <figure class="vision-item is-left">
               <a class="vision-frame" href="assets/case/vision-6.jpg" data-shot>

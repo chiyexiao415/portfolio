@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>陈宇萱 · 简历 · 游戏运营 / 用户增长 / 产品营销</title>
+<style>
+  :root{
+    --ink:#1d2733;
+    --ink-2:#333333;
+    --muted:#6d7680;
+    --line:#d9dde2;
+    --line-2:#eceff2;
+    --head:#243344;
+    --key:#243344;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:#fff;
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
+    color:var(--ink-2);
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+  .page{
+    position:relative;
+    width:210mm;
+    min-height:297mm;
+    padding:0 0 8mm;
+    margin:0 auto;
+    background:#fff;
+    overflow:hidden;
+  }
+  .page + .page{page-break-before:always;border-top:.6pt dashed #e2e6ea}
+
+  /* ---------- 页眉（满宽深色条） ---------- */
+  .head{
+    padding:4.6mm 15mm 4.4mm;
+    background:var(--head);
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:8mm;
+  }
+  .name{
+    font-size:21pt;
+    font-weight:700;
+    letter-spacing:.16em;
+    line-height:1.1;
+    color:#fff;
+  }
+  .role{
+    margin-top:1.8mm;
+    font-size:8.8pt;
+    color:#c7d6e4;
+    letter-spacing:.05em;
+  }
+  .contact{
+    margin-top:2mm;
+    font-size:8.4pt;
+    line-height:1.8;
+    color:#dfe5eb;
+    letter-spacing:.02em;
+  }
+  .contact b{color:#fff;font-weight:600}
+  .contact a{color:#dfe5eb;text-decoration:none}
+  .photo{
+    width:26mm;
+    height:34mm;
+    object-fit:cover;
+    flex:0 0 auto;
+  }
+
+  /* ---------- 正文 ---------- */
+  .body{padding:0 15mm}
+
+  h2.sec{
+    margin:4.8mm 0 1.8mm;
+    font-size:10.6pt;
+    font-weight:700;
+    color:var(--ink);
+    letter-spacing:.14em;
+    padding-bottom:1.1mm;
+    border-bottom:1pt solid #3f4a53;
+  }
+
+  p{margin:0}
+  ul{margin:0;padding:0;list-style:none}
+  li{
+    position:relative;
+    padding-left:3.2mm;
+    font-size:8.4pt;
+    line-height:1.52;
+    color:var(--ink-2);
+    margin-bottom:.5mm;
+    text-align:justify;
+  }
+  li::before{
+    content:"•";
+    position:absolute;
+    left:.1mm;top:-.2mm;
+    color:#4a5560;
+    font-weight:700;
+  }
+  li b{color:var(--ink);font-weight:700}
+  .k{color:#1a6bb5;font-weight:700}
+
+  /* ---------- 行标题 ---------- */
+  .row{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:4mm;
+  }
+  .row .l{font-size:9.3pt;font-weight:700;color:var(--ink)}
+  .row .l i{font-style:normal;font-weight:400;color:var(--muted);font-size:8.3pt}
+  .row .r{font-size:8.2pt;color:var(--muted);white-space:nowrap}
+
+  .job{margin-bottom:3.2mm}
+  .job:last-child{margin-bottom:0}
+  .job .sub{
+    font-size:8.1pt;
+    color:var(--muted);
+    margin:.7mm 0 .9mm;
+  }
+  .proj{margin-bottom:2.4mm}
+  .proj:last-child{margin-bottom:0}
+
+  /* ---------- 表格 ---------- */
+  table.games{width:100%;border-collapse:collapse;font-size:8.4pt}
+  table.games th{
+    text-align:left;
+    font-size:7.4pt;
+    font-weight:700;
+    letter-spacing:.1em;
+    color:#8b949d;
+    padding:0 2mm 1.6mm;
+    border-bottom:.7pt solid #b7bfc7;
+  }
+  table.games td{
+    padding:1.15mm 2mm;
+    border-bottom:.4pt solid var(--line-2);
+    line-height:1.4;
+    color:var(--ink-2);
+    vertical-align:top;
+  }
+  table.games td.g{font-weight:700;color:var(--ink)}
+  table.games td.t{white-space:nowrap;color:var(--ink)}
+  table.games tr.cat td{
+    padding:2.2mm 2mm 1.3mm;
+    background:#f1f3f5;
+    border-bottom:.4pt solid #e1e5e9;
+    font-size:7.6pt;
+    font-weight:700;
+    letter-spacing:.1em;
+    color:var(--head);
+  }
+  .col-g{width:38mm}
+  .col-t{width:20mm}
+
+  /* ---------- 作品集 ---------- */
+  .folio{
+    margin-top:3.4mm;
+    padding:3mm 3.6mm;
+    background:#f3f5f7;
+    border-left:2.2pt solid var(--head);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:6mm;
+  }
+  .folio b{display:block;font-size:8.8pt;color:var(--ink);margin-bottom:.8mm}
+  .folio p{font-size:7.9pt;line-height:1.6;color:var(--muted)}
+  .folio a{
+    font-size:8.6pt;
+    font-weight:700;
+    color:var(--head);
+    text-decoration:none;
+    white-space:nowrap;
+  }
+
+  /* ---------- 技能 ---------- */
+  .skill{
+    font-size:8.25pt;
+    line-height:1.62;
+    color:var(--ink-2);
+  }
+  .skill b{color:var(--ink);font-weight:700}
+
+  .foot{
+    position:absolute;
+    left:15mm;right:15mm;bottom:6.6mm;
+    display:flex;justify-content:space-between;
+    font-size:7.2pt;
+    letter-spacing:.12em;
+    color:#b1b8bf;
+    border-top:.4pt solid var(--line-2);
+    padding-top:1.6mm;
+  }
+
+  @page{size:A4;margin:0}
+  @media print{
+    body{background:#fff}
+    .page{margin:0;width:210mm;min-height:297mm}
+    .page + .page{border-top:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= 第 1 页 ================= -->
+<section class="page">
+  <header class="head">
+    <div>
+      <div class="name">陈宇萱</div>
+      <div class="role">求职意向：游戏运营 / 用户增长 / 产品营销</div>
+      <div class="contact">
+        电话 <b>19066712893</b>　|　微信 <b>cyxbyz415</b>　|　邮箱 <b>2825641638@qq.com</b><br />
+        作品集 <a href="https://chiyexiao415.github.io/portfolio/">chiyexiao415.github.io/portfolio</a>
+      </div>
+    </div>
+    <img class="photo" src="assets/portrait.jpg" alt="证件照" />
+  </header>
+
+  <div class="body">
+    <h2 class="sec">个人优势</h2>
+    <ul>
+      <li><b>资深游戏玩家 × 深度网感：</b>跨 PC / 手游 / 主机多平台、多品类长线玩家，对竞技、动作、二次元、开放世界等赛道均有沉浸体验；B 站、抖音、小红书长期深度用户，对游戏社区热点、玩家情绪与圈层话题有天然敏感度。</li>
+      <li><b>社区内容全链路：</b>自运营二次元 / 角色扮演账号，独立完成选题、脚本、拍摄、剪辑、发布与数据复盘，擅长用优质内容与话题运营，激发玩家互动与 <span class="k">UGC</span> 正向创作。</li>
+      <li><b>活动 × 数据双驱动：</b>具备活动策划与数据运营背景，能从玩家数据中洞察喜好与趋势，用数据反哺内容与活动的规划，实现社区活跃与产出目标；累计体验时长 <span class="k">1 万小时以上</span>，覆盖七大品类。</li>
+    </ul>
+
+    <h2 class="sec">教育背景</h2>
+    <div class="row">
+      <div class="l">广东工业大学　<i>金融工程（本科）</i></div>
+      <div class="r">2024.09 — 2028.06</div>
+    </div>
+    <ul style="margin-top:.9mm">
+      <li>主修：计量经济学、金融数据分析、量化投资、证券投资学、风险管理、数据分析编程；<b>专业排名前 20%</b>。</li>
+    </ul>
+
+    <h2 class="sec">实习经历</h2>
+
+    <article class="job">
+      <div class="row">
+        <div class="l">网易互娱（古风 MMO 游戏）　<i>用户增长营销</i></div>
+        <div class="r">2026.09 — 2027.01</div>
+      </div>
+      <div class="sub">版本宣发 · 赛事传播 · 直播宣推 · 达人投放 · 官方账号运营</div>
+      <ul>
+        <li><b>版本与赛事传播：</b>跟进版本资料片与赛事两条内容线，产出图文框架、首曝长图、官网新闻与赛程文案，按轮次写赛事视频文案并跟进线下总决赛物料；赛事直播累计观看量 <span class="k">100 万以上</span>、同比 <span class="k">增长 10%</span>。</li>
+        <li><b>直播宣推：</b>独立撰写两场官方直播预热稿，跟进选品清单、上架测试、<span class="k">50 张以上</span>商品图与 <span class="k">20 套以上</span>主视觉，覆盖官网、公众号、官方社区三平台；两场直播累计观看量 <span class="k">100 万以上</span>，累计产出 <span class="k">200 款以上</span>商品图。</li>
+        <li><b>达人合作：</b>统筹头部达人与素人达人两条线，建联游戏直播博主、高粉角色扮演博主 <span class="k">20 位</span>，站外曝光最大化，抖音总曝光 <span class="k">4000 万以上</span>、CPM 最低 <span class="k">1.9 元</span>；素人活动参与率 <span class="k">提升 30%</span>、曝光量 <span class="k">提升 50%</span>。</li>
+        <li><b>素材与提效：</b>搭营销短视频素材库，成片按角色与玩法切片打标、按投放场景出多版本文案，累计曝光 <span class="k">提升 60%</span>、转化率 <span class="k">提升 30%</span>；日常新闻稿 <span class="k">48 小时压缩至 12 小时</span>、短视频 <span class="k">3 小时压缩至 1.5 小时</span>。</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="row">
+        <div class="l">广东赢商网　<i>数据运营　|　商业选址咨询数据</i></div>
+        <div class="r">2026.06 — 2026.09</div>
+      </div>
+      <ul>
+        <li><b>多源数据清洗：</b>处理地理、人口、消费三类原始数据，负责去重、缺失值分级、异常值校验、字段标准化与抽样复核，累计 <span class="k">6.8 万条</span>，有效保留率 <span class="k">95%</span>，判定口径沉淀成标准流程与四类模板供同组复用。</li>
+        <li><b>流程与复核：</b>把批量转换、去重、单位换算固化成脚本与表格模板，按 <span class="k">12%</span> 抽样复核、超标字段全量重检；单批处理时长 <span class="k">7 小时压缩至 4.9 小时</span>，差错率控制在 <span class="k">0.8%</span> 以内，新人上手周期缩短 <span class="k">30%</span>。</li>
+      </ul>
+    </article>
+
+    <h2 class="sec">项目经历</h2>
+
+    <article class="proj">
+      <div class="row">
+        <div class="l">二次元账号运营　<i>抖音 · 角色扮演与泛二次元</i></div>
+        <div class="r">2024.09 — 至今</div>
+      </div>
+      <ul>
+        <li>独立完成选题、脚本、拍摄、剪辑、发布与数据复盘，围绕新番与圈层热点产出教程、开箱、探店内容，账号累计曝光 <span class="k">5 万以上</span>、互动量 <span class="k">5000 以上</span>。</li>
+        <li>保持周更节奏，累计发布 <span class="k">40 条以上</span>，单条最高曝光 <span class="k">1.5 万以上</span>，互动率稳定在 <span class="k">10%</span> 左右。</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="row">
+        <div class="l">《红桃皇后的玻璃玫瑰花园》　<i>独立开发三维演示</i></div>
+        <div class="r">2026</div>
+      </div>
+      <ul>
+        <li>独立做出可玩演示：<span class="k">40 米</span>穹顶花园、<span class="k">20 个以上</span>自建资产、<span class="k">3 个</span>可对话角色、三档画质切换，包体 <span class="k">145 兆</span>。</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="row">
+        <div class="l">「挑战杯」创业计划竞赛　<i>产品打造负责人　|　校赛二等奖</i></div>
+        <div class="r">2025.09 — 2025.11</div>
+      </div>
+      <ul>
+        <li>调研行业与竞品，整理 <span class="k">100 份以上</span>市场资料并制作对比表，从产品、资源、政策三个维度梳理差异化方向。</li>
+        <li>主导从行业痛点挖掘到产品定制化设计的全流程，输出商业方案，项目获 <span class="k">校赛二等奖</span>。</li>
+      </ul>
+    </article>
+
+    <h2 class="sec">技能</h2>
+    <p class="skill">
+      <b>内容：</b>选题、脚本、文案、分镜与图文排版；剪映与设计工具，可独立完成从拍摄到成片全流程。<br />
+      <b>智能工具：</b>大模型工具做长文阅读、竞品拆解、脚本与素材批量生产；掌握三维与游戏引擎基础。<br />
+      <b>数据与证书：</b>表格透视与函数建模、编程语言数据清洗与可视化、数据库查询；<b>CET-6（524）</b>、计算机二级。
+    </p>
+  </div>
+
+  <div class="foot"><span>陈宇萱 · 简历</span><span>01 / 02</span></div>
+</section>
+
+<!-- ================= 第 2 页 ================= -->
+<section class="page">
+  <div class="body">
+    <h2 class="sec" style="margin-top:8mm">游戏经历</h2>
+    <p style="font-size:7.9pt;color:var(--muted);margin:-.6mm 0 2mm">累计 1 万小时以上　·　七大品类　·　时长与段位取自游戏内记录</p>
+
+    <table class="games">
+      <thead>
+        <tr>
+          <th class="col-g">游戏</th>
+          <th class="col-t">时长</th>
+          <th>段位 / 进度</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="cat"><td colspan="3">一　动作与开放世界</td></tr>
+        <tr><td class="g">原神</td><td class="t">600h+</td><td>开放世界 · 冒险等阶 58 · 世界等级 8 · 成就 769</td></tr>
+        <tr><td class="g">永劫无间</td><td class="t">590h+</td><td>动作竞技 · 等级 238</td></tr>
+        <tr><td class="g">黑神话：悟空</td><td class="t">94h+</td><td>动作冒险 · 已通关</td></tr>
+        <tr><td class="g">赛博朋克 2077</td><td class="t">91h+</td><td>开放世界角色扮演 · 已通关</td></tr>
+        <tr><td class="g">鸣潮</td><td class="t">90h+</td><td>开放世界动作 · 主线已通关</td></tr>
+
+        <tr class="cat"><td colspan="3">二　竞技与派对</td></tr>
+        <tr><td class="g">王者荣耀</td><td class="t">1000h+</td><td>多人在线竞技 · 荣耀王者（历史最高）· 7 年 · 359 款皮肤</td></tr>
+        <tr><td class="g">第五人格</td><td class="t">1000h+</td><td>非对称对抗 · 七阶</td></tr>
+        <tr><td class="g">蛋仔派对</td><td class="t">200h+</td><td>派对竞技 · 超级凤凰蛋</td></tr>
+
+        <tr class="cat"><td colspan="3">三　大型多人在线与江湖</td></tr>
+        <tr><td class="g">燕云十六声</td><td class="t">790h+</td><td>武侠开放世界 · 天泉 · 金风细雨楼 · 星华</td></tr>
+        <tr><td class="g">大唐无双</td><td class="t">200h+</td><td>古风多人 · 50 级 · 凌云寨 / 百花蛊</td></tr>
+        <tr><td class="g">逆水寒</td><td class="t">100h+</td><td>武侠多人 · 姑苏绮罗 · 碎梦 65 级</td></tr>
+        <tr><td class="g">一梦江湖</td><td class="t">100h+</td><td>武侠多人 · 云梦 60 级</td></tr>
+
+        <tr class="cat"><td colspan="3">四　射击</td></tr>
+        <tr><td class="g">无畏契约</td><td class="t">220h+</td><td>战术射击 · 黄金一段 · 等级 111</td></tr>
+        <tr><td class="g">反恐精英 2</td><td class="t">130h+</td><td>战术射击 · 白银精英</td></tr>
+        <tr><td class="g">三角洲行动</td><td class="t">100h+</td><td>撤离射击 · 烽火地带 / 全面战场</td></tr>
+
+        <tr class="cat"><td colspan="3">五　女性向与乙女</td></tr>
+        <tr><td class="g">代号鸢</td><td class="t">300h+</td><td>三国群像乙女 · 卡面收集度 75%</td></tr>
+        <tr><td class="g">无限暖暖</td><td class="t">100h+</td><td>换装开放世界 · 套装收集度 75%</td></tr>
+        <tr><td class="g">恋与制作人</td><td class="t">100h+</td><td>乙女恋爱 · 卡面收集度 75%</td></tr>
+        <tr><td class="g">世界之外</td><td class="t">50h+</td><td>无限流恋爱 · 卡面收集度 75%</td></tr>
+
+        <tr class="cat"><td colspan="3">六　剧情与叙事</td></tr>
+        <tr><td class="g">女神异闻录 5 皇家版</td><td class="t">100h+</td><td>日式角色扮演 · 全成就</td></tr>
+        <tr><td class="g">百日战纪</td><td class="t">79h+</td><td>剧情冒险 · 已通关</td></tr>
+        <tr><td class="g">底特律：变人</td><td class="t">12h+</td><td>互动叙事 · 已通关</td></tr>
+        <tr><td class="g">山河旅探</td><td class="t">12h+</td><td>推理解谜 · 全成就</td></tr>
+
+        <tr class="cat"><td colspan="3">七　经营、沙盒与合作</td></tr>
+        <tr><td class="g">我的世界</td><td class="t">3000h+</td><td>沙盒 · 长期游玩（建筑 / 红石 / 联机服务器）</td></tr>
+        <tr><td class="g">星露谷物语</td><td class="t">303h+</td><td>经营模拟 · 全成就</td></tr>
+        <tr><td class="g">空洞骑士</td><td class="t">294h+</td><td>类银河恶魔城 · 成就 46/63</td></tr>
+        <tr><td class="g">双人成行</td><td class="t">34h+</td><td>双人合作 · 已通关</td></tr>
+      </tbody>
+    </table>
+
+    <div class="folio">
+      <div>
+        <b>作品集</b>
+        <p>四大类案例：官方内容与社媒运营 / 达人合作与创作运营 / 数据运营 / 独立开发，含投放台账、投放归因与演示实机截图。</p>
+      </div>
+      <a href="https://chiyexiao415.github.io/portfolio/">chiyexiao415.github.io/portfolio</a>
+    </div>
+  </div>
+
+  <div class="foot"><span>陈宇萱 · 简历</span><span>02 / 02</span></div>
+</section>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
