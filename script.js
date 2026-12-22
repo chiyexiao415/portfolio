@@ -62,7 +62,7 @@ const DATA = {
           <section class="resume-sec">
             <header class="resume-sec-head"><h3>简历</h3><em>RESUME</em></header>
             <a class="resume-figure" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">
-              <img src="assets/previews/resume.webp" data-original-src="assets/resume.png" alt="陈宇萱简历" width="1200" height="1698" loading="lazy" decoding="async" />
+              <img src="assets/previews/resume.webp?v=2026-12" data-original-src="assets/resume.png" alt="陈宇萱简历（两页）" width="1600" height="4544" loading="lazy" decoding="async" />
             </a>
             <p class="resume-caption">点击图片可查看原始 PDF，也可以 <a href="assets/resume.pdf" download="陈宇萱-简历.pdf">下载简历</a></p>
           </section>
