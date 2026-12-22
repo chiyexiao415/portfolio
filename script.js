@@ -60,8 +60,8 @@ const DATA = {
               <div class="resume-date">能力</div>
               <div>
                 <ul class="resume-list">
-                  <li><b>内容营销：</b>选题、预热稿、商品图与 KV，官网、公众号、网易大神、抖音多平台发布。</li>
-                  <li><b>达人合作：</b>游戏直播博主、coser 建联，参与 KOC 活动框架和激励机制调整。</li>
+                  <li><b>内容营销：</b>选题、预热稿、商品图与 KV，官网、公众号、<span data-track-only="game">网易大神</span><span data-track-only="marketing">官方社区</span>、抖音多平台发布。</li>
+                  <li><b>达人合作：</b><span data-track-only="game">游戏直播博主、coser 建联，参与 KOC 活动框架和激励机制调整。</span><span data-track-only="marketing">内容博主、垂类创作者建联，参与 KOC 活动框架和激励机制调整。</span></li>
                   <li><b>数据运营：</b>多源数据清洗、判定口径沉淀成 SOP，会用 Excel 模板和脚本处理重复工作。</li>
                   <li><b>工具：</b>Claude、ChatGPT、Kimi、Codex、豆包、即梦、剪映、Python、MATLAB、Excel。</li>
                 </ul>
@@ -79,7 +79,10 @@ const DATA = {
 
           <section class="resume-sec" data-track-only="marketing">
             <header class="resume-sec-head"><h3>简历</h3><em>RESUME</em></header>
-            <p class="resume-caption" style="margin-top:0">单页版，产品营销 / 用户增长方向。<a href="assets/resume-nogame.pdf" target="_blank" rel="noopener noreferrer">在线查看</a>　·　<a href="assets/resume-nogame.pdf" download="陈宇萱-简历.pdf">下载 PDF</a></p>
+            <a class="resume-figure" href="assets/resume-nogame.pdf" target="_blank" rel="noopener noreferrer">
+              <img src="assets/previews/resume-nogame.webp?v=2026-12" data-original-src="assets/resume-nogame.png" alt="陈宇萱简历（单页）" width="1600" height="2263" loading="lazy" decoding="async" />
+            </a>
+            <p class="resume-caption">点击图片可查看原始 PDF，也可以 <a href="assets/resume-nogame.pdf" download="陈宇萱-简历.pdf">下载简历</a></p>
           </section>
         </div>
       </div>
@@ -496,9 +499,11 @@ const DATA = {
             <p data-track-only="game">资料片与赛事 · 两场直播 · 周年资料片 · 日常内容</p>
             <p data-track-only="marketing">内容更新与线下活动 · 两场直播 · 官方号日常</p>
             <div class="work-entry-stats">
-              <span><b>100w+</b>赛事直播观看</span>
+              <span data-track-only="game"><b>100w+</b>赛事直播观看</span>
+              <span data-track-only="game"><b>200+</b>端手游商品</span>
+              <span data-track-only="marketing"><b>100w+</b>活动直播观看</span>
+              <span data-track-only="marketing"><b>200+</b>商品图</span>
               <span><b>100w+</b>两场直播观看</span>
-              <span><b>200+</b>端手游商品</span>
             </div>
             <span class="work-action">4 个项目 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
@@ -511,7 +516,8 @@ const DATA = {
             <p data-track-only="marketing">达人招募与审核 · 个人内容账号 · 拍摄构思与选曲</p>
             <div class="work-entry-stats">
               <span><b>151</b>条稿件抽审</span>
-              <span><b>10年</b>cos 爱好</span>
+              <span data-track-only="game"><b>10年</b>cos 爱好</span>
+              <span data-track-only="marketing"><b>40+</b>条原创内容</span>
               <span><b>9年</b>B 站用户</span>
             </div>
             <span class="work-action">2 个部分 · 查看 <span aria-hidden="true">↗</span></span>
@@ -962,7 +968,8 @@ const DATA = {
           </div>
           <p>Cos 是我坚持了十年的爱好。这里放一些账号记录、拍照前的构思，还有我喜欢的角色和画面。</p>
           <div class="case-stats">
-            <span><b>10年</b>cos 爱好</span>
+            <span data-track-only="game"><b>10年</b>cos 爱好</span>
+              <span data-track-only="marketing"><b>40+</b>条原创内容</span>
             <span><b>9年</b>B 站用户</span>
             <span><b>1</b>份拍摄构思</span>
           </div>
@@ -2650,7 +2657,7 @@ const DATA = {
           <p class="skill-text">长期用 AI 做内容：<strong>ChatGPT、Claude、Gemini、Grok、Kimi、豆包、即梦</strong>（生图 / 生视频）。选题、脚本、素材生产到抖音 / B 站 / 小红书分发能自己走完。</p>
         </section>
 
-        <section class="skill-card tone-rose">
+        <section class="skill-card tone-rose" data-track-only="game">
           <header class="skill-head"><h3>3D 与画面</h3><em>3D &amp; VISUAL</em></header>
           <p class="skill-text"><strong>Blender</strong> 建模渲染、<strong>Godot 4</strong> 搭可玩 Demo、<strong>Tripo / Meshy</strong> 图生 3D、剪映剪辑。做过暗黑童话风 3D 微恐 Demo 和游戏风格舞蹈视频。</p>
         </section>
@@ -2676,7 +2683,8 @@ const DATA = {
           <li><b>发布</b><em>抖音 / B站 / 小红书</em></li>
           <li><b>复盘</b><em>完播 / CPM</em></li>
         </ol>
-        <p class="flow-note">同一套流程跑过官号日常、资料片预热、达人二创脚本，也用来给 KOC 出参考片。</p>
+        <p class="flow-note" data-track-only="game">同一套流程跑过官号日常、资料片预热、达人二创脚本，也用来给 KOC 出参考片。</p>
+        <p class="flow-note" data-track-only="marketing">同一套流程跑过官号日常、内容预热、达人二创脚本，也用来给 KOC 出参考片。</p>
       </section>
 
       <p class="skill-cert"><span>证书</span>CET-6（524） · 计算机二级</p>
@@ -2693,7 +2701,8 @@ const DATA = {
       </div>
       <div class="contact-row"><span>LOCATION / 城市</span><span>广州</span></div>
       <div class="tags" style="margin-top:24px;">
-        <span class="tag">抖音 · cosplay</span>
+        <span class="tag" data-track-only="game">抖音 · cosplay</span>
+        <span class="tag" data-track-only="marketing">抖音 · 内容创作</span>
         <span class="tag">B 站</span>
         <span class="tag">小红书</span>
       </div>
@@ -3120,6 +3129,112 @@ const PET_LINES = {
   ],
 };
 
+const PET_LINES_MARKETING = {
+  home: [
+    "拖我去哪儿都行，我又不会跑。",
+    "↑↓ 翻菜单，ENTER 进去，ESC 溜回来。",
+    "这里是作品集，简历的详细版。",
+    "右上角有太阳和月亮，晚上记得换一下。",
+    "先看哪个？我押你会先去作品。",
+  ],
+  profile: [
+    "左边是我，右边还是我，只是更正式一点。",
+    "广工，金融工程，主修偏数据。",
+    "简历比这页细，要的话邮件喊我。",
+    "这页看完往下走，作品在后面。",
+  ],
+  games: [
+    "这一页不在通用版里。",
+  ],
+  quest: [
+    "两段实习，一段用户增长营销，一段数据。",
+    "网易那段管内容传播和直播，成果都在卡片里。",
+    "再往下是项目，点进去有完整案例。",
+    "时间倒着排的，最上面最近。",
+  ],
+  works: [
+    "按能力分块，块下面是真做过的活。",
+    "内容、达人、数据三块，随便点。",
+    "左边内容，中间达人，右边数据，我尽量分清了。",
+    "看晕了往回滚，没人拦你。",
+  ],
+  officialContent: [
+    "左边图文，右边直播，两种节奏。",
+    "两个项目都能点，物料是真发出去的。",
+    "长图在框里就能滑，别去开新窗口。",
+    "赶时间就读每块第一行，速通版。",
+  ],
+  officialDaily: [
+    "官网、公众号、抖音，一天三顿。",
+    "这块活多但件小，几张图就说完了。",
+    "官网讲更新，公众号讲活动，抖音讲热闹。",
+    "新闻稿从两天压到六小时，怎么压的写在这一节。",
+  ],
+  creatorWork: [
+    "左边应付达人，右边折腾自己的号。",
+    "我写的稿和设计做的图摆一起，你挑刺吧。",
+    "同一件事两个版本，差别挺明显。",
+  ],
+  dataWork: [
+    "这页是数据复核，说明和 Agent Skill 都在。",
+    "对账就怕重复和错发，所以每步都留了痕。",
+  ],
+  caseContent: [
+    "两条线，内容更新和线下活动，我闭眼都记得。",
+    "框架和长图都能滑，慢慢看。",
+    "再往下是活动文案和现场物料。",
+    "按 01、02 的顺序看，不然容易乱。",
+    "图里都是真发出去的，没摆拍。",
+  ],
+  caseDouble11: [
+    "直播预热稿我写的，点开能看长图。",
+    "这页短，材料集中，两分钟看完。",
+    "稿子改了好几轮，最后那版才发。",
+  ],
+  caseAnniversary: [
+    "长图文草稿和成品都能在框里往下滑。",
+    "活动需求、落地测试表、官网换肤和召回短信都在这页。",
+    "外链卡片点进去就是正式活动页。",
+  ],
+  caseStarPlan: [
+    "左边我写的招募稿，右边设计做的成图。",
+    "对照着看，就知道哪句话被画成了重点。",
+  ],
+  caseKocKol: [
+    "报价和快递单号都糊了，别扒。",
+    "从选人到算 CPM，五步一条线走完。",
+    "表里最贵的两条反而不保量，这事挺有意思。",
+  ],
+  casePersonalAccount: [
+    "自己的号，脚本、截图、数据都在这儿。",
+    "最上面那张主图能放大，造型我自己做的。",
+    "粉丝不多，但每条都是自己做的。",
+  ],
+  caseDataClean: [
+    "六万八千条，一条条核对，眼睛废了。",
+    "抽 12%，差错率压 0.8% 以内，不是嘴上说说。",
+    "SOP 写清楚，换人接手不用我复读。",
+    "这页看表格就够，文字算配菜。",
+  ],
+  caseCodeData: [
+    "先看数，小图点开能放大。",
+    "代码看不懂没事，看结论。",
+  ],
+  skill: [
+    "内容、数据、达人，三块加一堆工具。",
+    "左边菜单随时换页，别在这儿发呆。",
+    "数据那些不是课堂学的，是活儿逼出来的。",
+    "工具在最后一行，会就是会，不会就是不会。",
+  ],
+  contact: [
+    "想聊就发邮件，回得比较快。",
+    "电话、邮箱、城市都在这，简历也能直接给。",
+    "约时间提前一天，我好安排。",
+    "逛到这儿了，谢谢你，真的。",
+  ],
+};
+const LINES = TRACK === "marketing" ? PET_LINES_MARKETING : PET_LINES;
+
 const PET_CLICKS = [
   "别戳，我在营业。",
   "在呢在呢。",
@@ -3149,7 +3264,7 @@ function petSay(text) {
 }
 
 function setPetContext(key) {
-  if (!PET_LINES[key]) key = "home";
+  if (!LINES[key]) key = "home";
   petCtx = key;
   syncPetDock();
   if (dockLayout && !view.classList.contains("open")) {
@@ -3158,7 +3273,7 @@ function setPetContext(key) {
     return;
   }
   petIdx = 0;
-  petSay(PET_LINES[key][0]);
+  petSay(LINES[key][0]);
 }
 
 function syncPetDock() {
@@ -3240,7 +3355,7 @@ if (petBody) {
     petBody.classList.remove("arrive", "jump");
     void petBody.offsetWidth;
     petBody.classList.add("jump");
-    const lines = PET_LINES[petCtx] || PET_LINES.home;
+    const lines = LINES[petCtx] || LINES.home;
     petIdx = (petIdx + 1) % lines.length;
     const text = petIdx !== 0 && Math.random() < 0.3
       ? PET_CLICKS[petClickIdx++ % PET_CLICKS.length]
@@ -3294,3 +3409,6 @@ document.addEventListener("play", (e) => {
   window.addEventListener("load", mark);
   mark();
 })();
+
+
+

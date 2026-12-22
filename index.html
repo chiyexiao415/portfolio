@@ -37,7 +37,6 @@
       <span class="hud-name" id="hudName">PLAYER FILE</span>
     </div>
     <div class="hud-right">
-      <button id="trackToggle" class="theme-toggle track-toggle" type="button" aria-label="切换作品集方向">◧ 通用版</button>
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="切换到暗色主题">◑ 暗色</button>
       <span class="hud-status">● ONLINE</span>
     </div>
@@ -121,7 +120,7 @@
       <button id="viewUp" type="button" aria-label="返回上一级" hidden>← 返回作品</button>
       <button id="viewClose" type="button" aria-label="返回主界面">← 返回主界面</button>
     </div>
-    <span class="view-crumb">PLAYER FILE <span>/</span> <b id="viewEn"></b></span>
+    <span class="view-crumb"><span id="crumbRoot">PLAYER FILE</span> <span>/</span> <b id="viewEn"></b></span>
   </div>
 
   <div class="view-scroll">
@@ -172,17 +171,10 @@
       set("heroEyebrow", 'CONTENT PORTFOLIO <span> / </span> MARKETING & OPERATIONS');
       set("heroTags", "<span>内容营销</span><span>用户增长</span><span>数据运营</span>");
       set("worksDetail", "内容 · 达人 · 数据");
+      set("crumbRoot", "CONTENT FILE");
     }
     const toggle = document.getElementById("trackToggle");
-    if (toggle) {
-      toggle.textContent = isGame ? "◧ 通用版" : "◧ 游戏版";
-      toggle.addEventListener("click", () => {
-        const url = new URL(location.href);
-        if (isGame) url.searchParams.set("track", "marketing");
-        else url.searchParams.delete("track");
-        location.href = url.toString();
-      });
-    }
+    if (toggle) toggle.remove();
   })();
 </script>
 
