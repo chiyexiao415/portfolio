@@ -4669,3 +4669,36 @@ html[data-theme="dark"] #view .proj-info dl > div { border-bottom-color: rgba(25
 html[data-theme="dark"] #view .proj-info dt { color: #93a1ac; }
 html[data-theme="dark"] #view .proj-info dd { color: #eef4f8; }
 html[data-theme="dark"] #view .proj-core { color: #b2c0cc; }
+
+/* ===== 小分类项目信息条 v129 ===== */
+.proj-mini{
+  display:grid;
+  grid-template-columns:1.05fr 1.05fr .9fr;
+  gap:6px 10px;
+  margin:16px 0 0;
+  padding:10px 12px 11px;
+  border:1px solid rgba(31,45,58,.10);
+  border-left:3px solid var(--mc,#6b7c8a);
+  border-radius:2px;
+  background:var(--mw,rgba(31,45,58,.035));
+}
+.proj-mini div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.proj-mini dt{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(31,45,58,.5)}
+.proj-mini dd{margin:0;font-size:11.8px;font-weight:600;line-height:1.4;color:#1f2d3a}
+.proj-mini div:last-child dd{white-space:nowrap;font-size:11px;letter-spacing:.01em}
+.tone-blue .proj-mini{--mc:#3f7480;--mw:rgba(63,116,128,.07)}
+.tone-violet .proj-mini{--mc:#93805a;--mw:rgba(147,128,90,.09)}
+.tone-ember .proj-mini{--mc:#aa5629;--mw:rgba(170,86,41,.07)}
+.tone-rose .proj-mini{--mc:#4a5a66;--mw:rgba(74,90,102,.07)}
+.project-card .proj-mini{margin-top:14px}
+.ledger-row .proj-mini{margin-top:12px}
+html[data-theme="dark"] .proj-mini{border-color:rgba(226,238,247,.14);background:rgba(226,238,247,.05)}
+html[data-theme="dark"] .proj-mini dt{color:rgba(233,242,249,.52)}
+html[data-theme="dark"] .proj-mini dd{color:#e9f2f9}
+html[data-theme="dark"] .tone-blue .proj-mini{--mc:rgba(127,194,216,.7);--mw:rgba(127,194,216,.09)}
+html[data-theme="dark"] .tone-violet .proj-mini{--mc:rgba(186,168,130,.7);--mw:rgba(186,168,130,.09)}
+html[data-theme="dark"] .tone-ember .proj-mini{--mc:rgba(217,147,104,.7);--mw:rgba(217,147,104,.09)}
+html[data-theme="dark"] .tone-rose .proj-mini{--mc:rgba(151,163,176,.7);--mw:rgba(151,163,176,.09)}
+@media (max-width:640px){
+  .proj-mini{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

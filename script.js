@@ -428,7 +428,7 @@ const DATA = {
         <header class="resume-sec-head"><h3>实习经历</h3><em>INTERNSHIP</em></header>
 
         <div class="resume-item">
-          <div class="resume-date">2026.09 — 2027.01</div>
+          <div class="resume-date">2026.09–2027.01</div>
           <div>
             <h4>网易互娱 · 用户增长营销实习</h4>
             <div class="resume-stats tone-ember" role="group" aria-label="网易互娱实习成果">
@@ -534,17 +534,6 @@ const DATA = {
     title: "官方内容与社媒运营",
     html: `
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
-      <section class="proj-info tone-blue">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>资料片 / 赛事 / 直播</dd></div>
-          <div><dt>我的角色</dt><dd>内容运营（实习）</dd></div>
-          <div><dt>时间</dt><dd>2026.09 — 2027.01</dd></div>
-          <div><dt>平台</dt><dd>官网 / 公众号 / 抖音</dd></div>
-          <div><dt>关键节点</dt><dd>十周年资料片 · 5v5 赛事 · 双十一双十二直播</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>内容策划、商品图与 KV 产出、多平台稿件分发、直播预热与跟进。</p>
-      </section>
       <section class="work-map" aria-labelledby="work-map-title">
         <header class="work-map-head">
           <div>
@@ -573,6 +562,7 @@ const DATA = {
                 <img class="project-preview" src="assets/previews/thumb.webp" data-original-src="assets/case/thumb.jpg" alt="" width="740" height="570" loading="eager" fetchpriority="high" decoding="async" />
               </div>
               <p>为《万国霸业》写图文框架、首曝长图和官网新闻；为潜龙争霸赛写赛程文案，跟进线下视觉物料。</p>
+              <dl class="proj-mini"><div><dt>类型</dt><dd>资料片 · 赛事</dd></div><div><dt>角色</dt><dd>文案 · 图文</dd></div><div><dt>时间</dt><dd>2026.10–11</dd></div></dl>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
             </a>
 
@@ -585,6 +575,7 @@ const DATA = {
                 <img class="project-preview" src="assets/previews/double11-kv.webp" data-original-src="assets/case/double11-kv.jpg" alt="" width="1000" height="563" loading="lazy" decoding="async" />
               </div>
               <p>独立撰写两场手游直播新闻稿，从选品清单、上架测试到线下现场跟进和播后复盘。</p>
+              <dl class="proj-mini"><div><dt>类型</dt><dd>直播预热 · 现场</dd></div><div><dt>角色</dt><dd>独立撰稿</dd></div><div><dt>时间</dt><dd>2026.10–11</dd></div></dl>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
             </a>
 
@@ -597,6 +588,7 @@ const DATA = {
                 <img class="project-preview" src="assets/previews/thumb-daily.webp" data-original-src="assets/case/thumb-daily.jpg" alt="" width="1400" height="788" loading="lazy" decoding="async" />
               </div>
               <p>官网新闻、公众号撰稿与平面设计、抖音官号视频，按发布渠道整理。</p>
+              <dl class="proj-mini"><div><dt>类型</dt><dd>日常官号运营</dd></div><div><dt>角色</dt><dd>撰稿 · 剪辑</dd></div><div><dt>时间</dt><dd>2026.09–2027.01</dd></div></dl>
               <span class="work-action">查看内容分类 <span aria-hidden="true">↗</span></span>
             </a>
 
@@ -606,9 +598,10 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden128" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden129" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
+              <dl class="proj-mini"><div><dt>类型</dt><dd>版本宣发 · 活动</dd></div><div><dt>角色</dt><dd>长图文 · 换肤</dd></div><div><dt>时间</dt><dd>2026.11–12</dd></div></dl>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
             </a>
           </div>
@@ -923,6 +916,7 @@ const DATA = {
             <img class="project-preview" src="assets/case/koc-coop.jpg" alt="" width="1000" height="357" loading="lazy" decoding="async" />
           </div>
           <p>统筹 KOL 与 KOC 两条线：建联、brief、三审、评论区发码回收，最后按平台算 CPM，把站外曝光拉到最大。</p>
+              <dl class="proj-mini"><div><dt>类型</dt><dd>达人投放 / 审核</dd></div><div><dt>角色</dt><dd>达人对接</dd></div><div><dt>时间</dt><dd>2026.10–2027.01</dd></div></dl>
           <div class="case-stats">
             <span><b>20 位</b>建联</span>
             <span><b>4000w+</b>抖音曝光</span>
@@ -939,6 +933,7 @@ const DATA = {
             <img class="project-preview" src="assets/previews/koc-kv.webp" data-original-src="assets/case/koc-kv.jpg" alt="" width="750" height="500" loading="lazy" decoding="async" />
           </div>
           <p>参与周年庆新区的达人招募，写招募文案并跟进设计成稿；往期也做过创作者投稿抽审。</p>
+              <dl class="proj-mini"><div><dt>类型</dt><dd>达人招募 / 抽审</dd></div><div><dt>角色</dt><dd>文案 + 审核</dd></div><div><dt>时间</dt><dd>2026.12</dd></div></dl>
           <div class="case-stats">
             <span><b>1</b>套招募文案与长图</span>
             <span><b>151</b>条往期稿件抽审</span>
@@ -954,6 +949,7 @@ const DATA = {
             <img class="project-preview" src="assets/previews/personal-asuka-hero.webp" data-original-src="assets/case/personal-asuka-hero.jpg" alt="" width="800" height="450" loading="lazy" decoding="async" />
           </div>
           <p>Cos 是我坚持了十年的爱好。这里放一些账号记录、拍照前的构思，还有我喜欢的角色和画面。</p>
+              <dl class="proj-mini"><div><dt>类型</dt><dd>个人账号运营</dd></div><div><dt>角色</dt><dd>内容 · 拍摄</dd></div><div><dt>时间</dt><dd>2015 至今</dd></div></dl>
           <div class="case-stats">
             <span><b>10年</b>cos 爱好</span>
             <span><b>9年</b>B 站用户</span>
@@ -971,17 +967,6 @@ const DATA = {
     title: "数据运营",
     html: `
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
-      <section class="proj-info tone-ember">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>数据对账 / 数据清洗</dd></div>
-          <div><dt>我的角色</dt><dd>数据运营（实习）</dd></div>
-          <div><dt>时间</dt><dd>2026.06 — 2026.09</dd></div>
-          <div><dt>平台</dt><dd>Excel / 飞书 / Python</dd></div>
-          <div><dt>关键节点</dt><dd>礼包码对账 · 选址数据清洗 · AI 审核 Skill</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>口径定义、去重清洗、抽检复核、SOP 编写、Agent 自动化。</p>
-      </section>
       <p class="works-intro">整理能用来对账的数据，也把判断标准和复核步骤留下来，给下一批数据接着用。</p>
       <div class="ledger">
         <div class="ledger-head" aria-hidden="true">
@@ -993,6 +978,7 @@ const DATA = {
             <span class="work-kicker">网易互娱 · 礼包码核销</span>
             <h3>礼包码对账与结算审核</h3>
             <p>整理五批礼包码的激活记录，交付对账表和复核 SOP；还做了一个 AI Agent Skill，按当期规则复算达人结算。</p>
+              <dl class="proj-mini"><div><dt>类型</dt><dd>对账 · 结算审核</dd></div><div><dt>角色</dt><dd>数据运营</dd></div><div><dt>时间</dt><dd>2026.06–09</dd></div></dl>
             <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
           </div>
           <dl class="ledger-figures">
@@ -1007,6 +993,7 @@ const DATA = {
             <span class="work-kicker">赢商网 · 商业选址数据</span>
             <h3>爬虫匹配核查与数据清洗</h3>
             <p>逐条核查抓取数据与内部库是否对得上，按比例抽检再人工复核；去重、缺失值分级、异常值处置的口径写成 SOP。</p>
+              <dl class="proj-mini"><div><dt>类型</dt><dd>数据清洗 · 核查</dd></div><div><dt>角色</dt><dd>数据运营</dd></div><div><dt>时间</dt><dd>2026.07–09</dd></div></dl>
             <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
           </div>
           <dl class="ledger-figures">
@@ -1595,7 +1582,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden128" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden129" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1681,17 +1668,6 @@ const DATA = {
       <h3 class="case-detail-title">一个人把《爱丽丝》里的玻璃花房做出来</h3>
       <p class="case-detail-lead">题材来自红桃皇后那句「砍掉她的头」。原著里花园是罚人的地方，玫瑰刷不红就要挨刀。我想把这儿做成一座玻璃穹顶罩住的花园，玫瑰从地缝里往外涌。我自己打了很多年游戏，玩着玩着就想知道这种能走进去的场景到底是怎么做出来的，干脆自己试一次。</p>
 
-      <section class="proj-info tone-rose">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>独立开发 / 3D Demo</dd></div>
-          <div><dt>我的角色</dt><dd>全流程（个人项目）</dd></div>
-          <div><dt>时间</dt><dd>2026 · 个人项目</dd></div>
-          <div><dt>平台</dt><dd>Godot 4 / Blender / Tripo</dd></div>
-          <div><dt>关键节点</dt><dd>白模 → 可玩包 → 三档画质</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>关卡与交互搭建、AI 图生 3D、材质与灯光、性能分档。</p>
-      </section>
 
 
       <section class="case-node" aria-labelledby="rose-cover-title">
@@ -2011,17 +1987,6 @@ const DATA = {
     title: "KOC / KOL 相关",
     html: `
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
-      <section class="proj-info tone-violet">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>达人投放 / 内容审核</dd></div>
-          <div><dt>我的角色</dt><dd>达人对接（实习）</dd></div>
-          <div><dt>时间</dt><dd>2026.10 — 2027.01</dd></div>
-          <div><dt>平台</dt><dd>抖音 / B 站 / 小红书</dd></div>
-          <div><dt>关键节点</dt><dd>20 位建联 · 三审上线 · CPM 结算</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>筛人比价、brief 撰写、内容三审、评论区发码、CPM 归因。</p>
-      </section>
 
       <p class="case-detail-kicker">网易互娱《大唐无双》· 黄金战斗服新区 / KOL 与 KOC 运营</p>
       <h3 class="case-detail-title">从建联到算 CPM，把站外曝光拉满</h3>
@@ -2045,7 +2010,7 @@ const DATA = {
         <div class="case-media">
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/koc-sel.jpg" data-shot>
-              <img src="assets/case/koc-sel.jpg?v=rose-garden128" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
+              <img src="assets/case/koc-sel.jpg?v=rose-garden129" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <span class="focus-step" aria-hidden="true">01</span>
