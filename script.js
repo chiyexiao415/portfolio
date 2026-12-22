@@ -595,7 +595,7 @@ const DATA = {
                   <span class="work-kicker"><span class="work-quadrant" aria-hidden="true">IV</span>版本与互动</span>
                   <h4>十周年资料片「十载风华」</h4>
                 </div>
-                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden130" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
+                <img class="project-preview" src="assets/case/anni-thumb.jpg?v=rose-garden132" data-original-src="assets/case/anni-thumb.jpg" alt="十周年资料片「十载风华」主视觉" width="1200" height="675" loading="lazy" decoding="async" />
               </div>
               <p>资料片长图文、预约抽奖积木活动、双端官网换肤和召回短信，三平台九篇稿件配套落地。</p>
               <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
@@ -1000,19 +1000,10 @@ const DATA = {
     en: "VERSION & EVENT",
     title: "万国霸业 · 资料片与赛事",
     html: `
+      <div class="case-layout">
+        <div class="case-main">
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
 
-      <section class="proj-info tone-blue">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>资料片宣发 / 赛事内容</dd></div>
-          <div><dt>我的角色</dt><dd>文案与图文框架</dd></div>
-          <div><dt>时间</dt><dd>2026.10 — 11</dd></div>
-          <div><dt>平台</dt><dd>官网 / 公众号 / 抖音</dd></div>
-          <div><dt>关键节点</dt><dd>首曝长图 · 赛程文案 · 线下物料</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>图文框架搭建、赛程文案、跨平台分发。</p>
-      </section>
 
       <p class="case-detail-kicker">网易互娱《大唐无双》· 2026 年末</p>
       <h3 class="case-detail-title">资料片宣发与赛事内容</h3>
@@ -1276,25 +1267,32 @@ const DATA = {
       <p class="case-detail-text">两条内容线的顺序不一样：资料片首曝先讲改动，上线前把时间和福利说明白，上线阶段再讲具体玩法；赛事开赛先讲报名，开打后按轮次更新规则和对阵。写每份物料之前，先看玩家在这个节点最需要哪条信息。</p>
 
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
+    
+        </div>
+        <aside class="case-side">
+      <section class="proj-info tone-blue">
+        <h4>项目信息</h4>
+        <dl>
+          <div><dt>项目类型</dt><dd>资料片宣发 / 赛事内容</dd></div>
+          <div><dt>我的角色</dt><dd>文案与图文框架</dd></div>
+          <div><dt>时间</dt><dd>2026.10 — 11</dd></div>
+          <div><dt>平台</dt><dd>官网 / 公众号 / 抖音</dd></div>
+          <div><dt>关键节点</dt><dd>首曝长图 · 赛程文案 · 线下物料</dd></div>
+        </dl>
+        <p class="proj-core"><span>核心能力</span>图文框架搭建、赛程文案、跨平台分发。</p>
+      </section>
+        </aside>
+      </div>
     `,
   },
   caseDouble11: {
     en: "LIVESTREAM PROMOTION",
     title: "官方直播宣推",
     html: `
+      <div class="case-layout">
+        <div class="case-main">
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
 
-      <section class="proj-info tone-ember">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>直播预热 / 现场执行</dd></div>
-          <div><dt>我的角色</dt><dd>独立撰稿 + 现场跟进</dd></div>
-          <div><dt>时间</dt><dd>2026.10 — 11</dd></div>
-          <div><dt>平台</dt><dd>官网 / 公众号 / 线下</dd></div>
-          <div><dt>关键节点</dt><dd>预热稿 · 选品上架 · 播后复盘</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>预热稿撰写、选品与上架测试、现场流程跟进。</p>
-      </section>
 
       <p class="case-detail-kicker">网易互娱《大唐无双》· 双十一 / 双十二</p>
       <h3 class="case-detail-title">两场直播，同一套从线上到线下的流程</h3>
@@ -1462,25 +1460,32 @@ const DATA = {
       </section>
 
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
+    
+        </div>
+        <aside class="case-side">
+      <section class="proj-info tone-ember">
+        <h4>项目信息</h4>
+        <dl>
+          <div><dt>项目类型</dt><dd>直播预热 / 现场执行</dd></div>
+          <div><dt>我的角色</dt><dd>独立撰稿 + 现场跟进</dd></div>
+          <div><dt>时间</dt><dd>2026.10 — 11</dd></div>
+          <div><dt>平台</dt><dd>官网 / 公众号 / 线下</dd></div>
+          <div><dt>关键节点</dt><dd>预热稿 · 选品上架 · 播后复盘</dd></div>
+        </dl>
+        <p class="proj-core"><span>核心能力</span>预热稿撰写、选品与上架测试、现场流程跟进。</p>
+      </section>
+        </aside>
+      </div>
     `,
   },
   caseAnniversary: {
     en: "10TH ANNIVERSARY VERSION",
     title: "十周年资料片「十载风华」",
     html: `
+      <div class="case-layout">
+        <div class="case-main">
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
 
-      <section class="proj-info tone-violet">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>版本宣发 / 互动活动</dd></div>
-          <div><dt>我的角色</dt><dd>长图文 + 换肤 + 活动</dd></div>
-          <div><dt>时间</dt><dd>2026.11 — 12</dd></div>
-          <div><dt>平台</dt><dd>双端官网 / 公众号 / 大神</dd></div>
-          <div><dt>关键节点</dt><dd>长图文 · 预约抽奖 · 双端换肤</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>长图文编排、官网换肤落地、活动搭建、三平台供稿。</p>
-      </section>
 
       <p class="case-detail-kicker">网易互娱《大唐无双》· 手游十周年资料片</p>
       <h3 class="case-detail-title">从预热稿到上线，一套资料片配套宣发</h3>
@@ -1609,7 +1614,7 @@ const DATA = {
           <figure class="case-shot is-scroll">
             <div class="shot-box">
               <a class="shot-frame" href="assets/case/anni-mobile.jpg" data-shot>
-                <img src="assets/case/anni-mobile.jpg?v=rose-garden130" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
+                <img src="assets/case/anni-mobile.jpg?v=rose-garden132" alt="移动端官网十周年资料片换肤首页" width="420" height="616" loading="lazy" decoding="async" />
               </a>
               <span class="shot-hint">图内可上下滚动</span>
             </div>
@@ -1685,24 +1690,30 @@ const DATA = {
       </section>
 
       <a class="case-back" href="#officialContent" data-goto="officialContent">← 返回官方内容与社媒运营</a>
+    
+        </div>
+        <aside class="case-side">
+      <section class="proj-info tone-violet">
+        <h4>项目信息</h4>
+        <dl>
+          <div><dt>项目类型</dt><dd>版本宣发 / 互动活动</dd></div>
+          <div><dt>我的角色</dt><dd>长图文 + 换肤 + 活动</dd></div>
+          <div><dt>时间</dt><dd>2026.11 — 12</dd></div>
+          <div><dt>平台</dt><dd>双端官网 / 公众号 / 大神</dd></div>
+          <div><dt>关键节点</dt><dd>长图文 · 预约抽奖 · 双端换肤</dd></div>
+        </dl>
+        <p class="proj-core"><span>核心能力</span>长图文编排、官网换肤落地、活动搭建、三平台供稿。</p>
+      </section>
+        </aside>
+      </div>
     `,
   },
   caseRoseGarden: {
     en: "ROSE GARDEN",
     title: "红桃皇后的玻璃玫瑰花园",
     html: `
-      <section class="proj-info tone-rose">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>独立开发 / 3D Demo</dd></div>
-          <div><dt>我的角色</dt><dd>全流程（个人项目）</dd></div>
-          <div><dt>时间</dt><dd>2026</dd></div>
-          <div><dt>平台</dt><dd>Godot 4 / Blender / Tripo</dd></div>
-          <div><dt>关键节点</dt><dd>白模 · 可玩包 · 三档画质</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>关卡与交互搭建、AI 图生 3D、材质与灯光、性能分档。</p>
-      </section>
-
+      <div class="case-layout">
+        <div class="case-main">
       <p class="case-detail-kicker">个人项目 · Godot 4 / Blender / 图生 3D</p>
       <h3 class="case-detail-title">一个人把《爱丽丝》里的玻璃花房做出来</h3>
       <p class="case-detail-lead">题材来自红桃皇后那句「砍掉她的头」。原著里花园是罚人的地方，玫瑰刷不红就要挨刀。我想把这儿做成一座玻璃穹顶罩住的花园，玫瑰从地缝里往外涌。我自己打了很多年游戏，玩着玩着就想知道这种能走进去的场景到底是怎么做出来的，干脆自己试一次。</p>
@@ -1938,24 +1949,30 @@ const DATA = {
       <p class="case-detail-text case-related">这个 demo 有多大：一座 40 米直径的穹顶、二十来件自己做的资产、三个能聊的 NPC、一张能坐下的茶桌，加上开场章节页和结尾页。大纲、白模、建模、脚本、BGM 都是我一个人弄的。</p>
 
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
+    
+        </div>
+        <aside class="case-side">
+      <section class="proj-info tone-rose">
+        <h4>项目信息</h4>
+        <dl>
+          <div><dt>项目类型</dt><dd>独立开发 / 3D Demo</dd></div>
+          <div><dt>我的角色</dt><dd>全流程（个人项目）</dd></div>
+          <div><dt>时间</dt><dd>2026</dd></div>
+          <div><dt>平台</dt><dd>Godot 4 / Blender / Tripo</dd></div>
+          <div><dt>关键节点</dt><dd>白模 · 可玩包 · 三档画质</dd></div>
+        </dl>
+        <p class="proj-core"><span>核心能力</span>关卡与交互搭建、AI 图生 3D、材质与灯光、性能分档。</p>
+      </section>
+        </aside>
+      </div>
     `,
   },
   caseStarPlan: {
     en: "STAR PLAN",
     title: "星推计划 · 达人激励与招募",
     html: `
-      <section class="proj-info tone-blue">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>达人招募 / 投稿抽审</dd></div>
-          <div><dt>我的角色</dt><dd>招募文案 + 审核</dd></div>
-          <div><dt>时间</dt><dd>2026.12</dd></div>
-          <div><dt>平台</dt><dd>抖音</dd></div>
-          <div><dt>关键节点</dt><dd>招募长图 · 151 条投稿抽审</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>招募文案与长图跟进、投稿抽样审核。</p>
-      </section>
-
+      <div class="case-layout">
+        <div class="case-main">
       <p class="case-detail-kicker">网易互娱《大唐无双》· 抖音创作者合作</p>
       <h3 class="case-detail-title">游戏开新区，怎么请创作者来做内容</h3>
       <p class="case-detail-lead">《大唐无双》每月会邀请抖音主播和视频作者做游戏内容。12 月要宣传周年庆新区，我参与调整当期的创作激励，负责写招募稿、跟进设计成稿。我先想的是：一个没有参加过的创作者，看到这张图，知不知道这次可以拍什么、去哪里报名？</p>
@@ -2031,25 +2048,32 @@ const DATA = {
       <p class="case-detail-text case-related"><a href="#caseCodeData" data-goto="caseCodeData">相关案例：礼包码对账与结算审核 →</a></p>
 
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
+    
+        </div>
+        <aside class="case-side">
+      <section class="proj-info tone-blue">
+        <h4>项目信息</h4>
+        <dl>
+          <div><dt>项目类型</dt><dd>达人招募 / 投稿抽审</dd></div>
+          <div><dt>我的角色</dt><dd>招募文案 + 审核</dd></div>
+          <div><dt>时间</dt><dd>2026.12</dd></div>
+          <div><dt>平台</dt><dd>抖音</dd></div>
+          <div><dt>关键节点</dt><dd>招募长图 · 151 条投稿抽审</dd></div>
+        </dl>
+        <p class="proj-core"><span>核心能力</span>招募文案与长图跟进、投稿抽样审核。</p>
+      </section>
+        </aside>
+      </div>
     `,
   },
   caseKocKol: {
     en: "KOC / KOL COOPERATION",
     title: "KOC / KOL 相关",
     html: `
+      <div class="case-layout">
+        <div class="case-main">
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
 
-      <section class="proj-info tone-violet">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>达人投放 / 内容审核</dd></div>
-          <div><dt>我的角色</dt><dd>达人对接（实习）</dd></div>
-          <div><dt>时间</dt><dd>2026.10 — 2027.01</dd></div>
-          <div><dt>平台</dt><dd>抖音 / B 站 / 小红书</dd></div>
-          <div><dt>关键节点</dt><dd>20 位建联 · 三审上线 · CPM 结算</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>筛人比价、brief 撰写、内容三审、评论区发码、CPM 归因。</p>
-      </section>
 
       <p class="case-detail-kicker">网易互娱《大唐无双》· 黄金战斗服新区 / KOL 与 KOC 运营</p>
       <h3 class="case-detail-title">从建联到算 CPM，把站外曝光拉满</h3>
@@ -2073,7 +2097,7 @@ const DATA = {
         <div class="case-media">
           <figure class="case-shot">
             <a class="shot-frame" href="assets/case/koc-sel.jpg" data-shot>
-              <img src="assets/case/koc-sel.jpg?v=rose-garden130" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
+              <img src="assets/case/koc-sel.jpg?v=rose-garden132" alt="飞书达人筛选表：审核意见、主平台与发布账号、主页链接、粉丝数、是否历史合作、15 日 CPM、报价备注，初次报价一列已遮挡" width="1904" height="951" loading="lazy" decoding="async" />
             </a>
             <figcaption>
               <span class="focus-step" aria-hidden="true">01</span>
@@ -2180,6 +2204,22 @@ const DATA = {
       <p class="case-detail-text case-related"><a href="#caseStarPlan" data-goto="caseStarPlan">相关案例：星推计划 · 达人激励与招募 →</a></p>
 
       <a class="case-back" href="#creatorWork" data-goto="creatorWork">← 返回达人合作与创作运营</a>
+    
+        </div>
+        <aside class="case-side">
+      <section class="proj-info tone-violet">
+        <h4>项目信息</h4>
+        <dl>
+          <div><dt>项目类型</dt><dd>达人投放 / 内容审核</dd></div>
+          <div><dt>我的角色</dt><dd>达人对接</dd></div>
+          <div><dt>时间</dt><dd>2026.10 — 2027.01</dd></div>
+          <div><dt>平台</dt><dd>抖音 / B 站 / 小红书</dd></div>
+          <div><dt>关键节点</dt><dd>20 位建联 · 三审上线 · CPM 结算</dd></div>
+        </dl>
+        <p class="proj-core"><span>核心能力</span>筛人比价、brief 撰写、内容三审、评论区发码、CPM 归因。</p>
+      </section>
+        </aside>
+      </div>
     `,
   },
   casePersonalAccount: {
@@ -2347,18 +2387,8 @@ const DATA = {
     en: "REDEEM DATA",
     title: "礼包码对账与结算审核",
     html: `
-      <section class="proj-info tone-ember">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>数据对账 / 结算审核</dd></div>
-          <div><dt>我的角色</dt><dd>数据运营（实习）</dd></div>
-          <div><dt>时间</dt><dd>2026.06 — 09</dd></div>
-          <div><dt>平台</dt><dd>Excel / 飞书 / Python</dd></div>
-          <div><dt>关键节点</dt><dd>五批礼包码 · 复核 SOP · AI 审核 Skill</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>口径定义、去重清洗、抽检复核、SOP 与 Agent 自动化。</p>
-      </section>
-
+      <div class="case-layout">
+        <div class="case-main">
       <p class="case-detail-kicker">网易互娱《大唐无双》· 2026 年 4–10 月激活数据</p>
       <h3 class="case-detail-title">五批礼包码，用掉了多少，来的是哪些玩家</h3>
       <p class="case-detail-lead">玩家兑换达人发出的礼包码后，后台会留下激活记录。我把五批数据放到同一个工作簿，分开看激活量和玩家构成，也把需要复核的记录单独标出来。</p>
@@ -2435,24 +2465,30 @@ const DATA = {
       <p class="case-detail-text case-related"><a href="#caseStarPlan" data-goto="caseStarPlan">相关案例：创作者招募文案和成稿 →</a></p>
 
       <a class="case-back" href="#dataWork" data-goto="dataWork">← 返回数据运营</a>
+    
+        </div>
+        <aside class="case-side">
+      <section class="proj-info tone-ember">
+        <h4>项目信息</h4>
+        <dl>
+          <div><dt>项目类型</dt><dd>数据对账 / 结算审核</dd></div>
+          <div><dt>我的角色</dt><dd>数据运营</dd></div>
+          <div><dt>时间</dt><dd>2026.06 — 09</dd></div>
+          <div><dt>平台</dt><dd>Excel / 飞书 / Python</dd></div>
+          <div><dt>关键节点</dt><dd>五批礼包码 · 复核 SOP · AI 审核 Skill</dd></div>
+        </dl>
+        <p class="proj-core"><span>核心能力</span>口径定义、去重清洗、抽检复核、SOP 与 Agent 自动化。</p>
+      </section>
+        </aside>
+      </div>
     `,
   },
   caseDataClean: {
     en: "LOCATION DATA",
     title: "商业选址数据清洗",
     html: `
-      <section class="proj-info tone-ember">
-        <h4>项目信息</h4>
-        <dl>
-          <div><dt>项目类型</dt><dd>数据清洗 / 匹配核查</dd></div>
-          <div><dt>我的角色</dt><dd>数据运营（实习）</dd></div>
-          <div><dt>时间</dt><dd>2026.07 — 09</dd></div>
-          <div><dt>平台</dt><dd>Excel / 飞书 / Python</dd></div>
-          <div><dt>关键节点</dt><dd>6.8w+ 条 · 抽检 95% · 清洗 SOP</dd></div>
-        </dl>
-        <p class="proj-core"><span>核心能力</span>匹配核查、缺失值分级、异常值处置、SOP 编写。</p>
-      </section>
-
+      <div class="case-layout">
+        <div class="case-main">
       <p class="case-detail-kicker">赢商网 · 商业选址数据运营实习 · 2026 年</p>
       <h3 class="case-detail-title">抓回来的数据对不上内部库，先查错在哪一边</h3>
       <p class="case-detail-lead">选址报告是要交给品牌客户的，数据一半靠公开渠道抓回来，一半是公司自己的商场库。两边对不上，报告就出不去。我的活是把两边对齐：先逐条核，再抽检，最后把这套判断写成后面接手的人照着就能做的东西。</p>
@@ -2568,6 +2604,22 @@ const DATA = {
       <p class="case-detail-text case-related"><a href="#caseCodeData" data-goto="caseCodeData">相关案例：礼包码对账与结算审核 →</a></p>
 
       <a class="case-back" href="#dataWork" data-goto="dataWork">← 返回数据运营</a>
+    
+        </div>
+        <aside class="case-side">
+      <section class="proj-info tone-ember">
+        <h4>项目信息</h4>
+        <dl>
+          <div><dt>项目类型</dt><dd>数据清洗 / 匹配核查</dd></div>
+          <div><dt>我的角色</dt><dd>数据运营</dd></div>
+          <div><dt>时间</dt><dd>2026.07 — 09</dd></div>
+          <div><dt>平台</dt><dd>Excel / 飞书 / Python</dd></div>
+          <div><dt>关键节点</dt><dd>6.8w+ 条 · 抽检 95% · 清洗 SOP</dd></div>
+        </dl>
+        <p class="proj-core"><span>核心能力</span>匹配核查、缺失值分级、异常值处置、SOP 编写。</p>
+      </section>
+        </aside>
+      </div>
     `,
   },
   skill: {

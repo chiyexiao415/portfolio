@@ -4702,3 +4702,17 @@ html[data-theme="dark"] .tone-rose .proj-mini{--mc:rgba(151,163,176,.7);--mw:rgb
 @media (max-width:640px){
   .proj-mini{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* ===== 案例页：右侧粘性信息卡 v131 ===== */
+#view .case-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:start}
+#view .case-main{min-width:0}
+#view .case-side{position:sticky;top:96px;align-self:start}
+#view .case-side .proj-info{margin:0;padding:16px 16px 14px}
+#view .case-side .proj-info dl > div{grid-template-columns:72px minmax(0,1fr);gap:10px;padding:7px 0}
+#view .case-side .proj-info dt{font-size:11.5px}
+#view .case-side .proj-info dd{font-size:12.6px;line-height:1.6}
+#view .case-side .proj-core{font-size:11.8px;line-height:1.8;padding:10px 12px;margin-top:10px}
+@media (max-width:1180px){
+  #view .case-layout{grid-template-columns:1fr;gap:26px}
+  #view .case-side{position:static;order:-1}
+}
