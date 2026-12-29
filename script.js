@@ -440,7 +440,7 @@ const DATA = {
   },
   quest: {
     en: "EXPERIENCE",
-    title: "经历",
+    title: "实习经历",
     html: `
       <section class="resume-sec">
         <header class="resume-sec-head"><h3>实习经历</h3><em>INTERNSHIP</em></header>
