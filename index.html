@@ -15,7 +15,7 @@
   })();
 </script>
 <title>陈宇萱 · PLAYER FILE</title>
-<link rel="stylesheet" href="style.css?v=rose-garden137" />
+<link rel="stylesheet" href="style.css?v=rose-garden138" />
 </head>
 <body>
 
@@ -85,7 +85,7 @@
         <li data-view="works" class="menu-item">
           <span class="num">04</span>
           <span class="menu-copy">
-            <span class="name">作品 <span class="menu-pill">精选</span></span>
+            <span class="name">作品 <span class="menu-star" aria-hidden="true">★</span></span>
             <span class="menu-detail" id="worksDetail">版本内容 · 赛事 · 直播</span>
           </span>
           <span class="en">WORKS</span>
@@ -182,7 +182,7 @@
   (() => {
     const refresh = new URLSearchParams(location.search).get("v");
     const siteScript = document.createElement("script");
-    const hostedScript = `script.js?v=rose-garden137${refresh ? `&refresh=${encodeURIComponent(refresh)}` : ""}`;
+    const hostedScript = `script.js?v=rose-garden138${refresh ? `&refresh=${encodeURIComponent(refresh)}` : ""}`;
     siteScript.src = location.protocol === "file:" ? "script.js" : hostedScript;
     document.body.append(siteScript);
   })();
