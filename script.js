@@ -538,7 +538,7 @@ const DATA = {
         </a>
         <a class="work-entry tone-rose work-entry--hero" data-idx="04" href="#caseRoseGarden" data-goto="caseRoseGarden" data-track-only="game">
           <div class="work-entry-copy">
-            <span class="work-kicker">CASE 04 / INDEPENDENT BUILD <em class="work-badge">代表作</em></span>
+            <span class="work-kicker">CASE 04 / INDEPENDENT BUILD</span>
             <h3>独立开发 · 3D 游戏 Demo</h3>
             <p>Godot 4 · 白模到可玩包 · AI 图生 3D 建模 · 三档画质</p>
             <div class="work-entry-stats">
