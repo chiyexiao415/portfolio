@@ -536,7 +536,7 @@ const DATA = {
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a class="work-entry tone-rose work-entry--hero" data-idx="04" href="#caseRoseGarden" data-goto="caseRoseGarden" data-track-only="game">
+        <a class="work-entry tone-rose" data-idx="04" href="#caseRoseGarden" data-goto="caseRoseGarden" data-track-only="game">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 04 / INDEPENDENT BUILD</span>
             <h3>独立开发 · 3D 游戏 Demo</h3>
@@ -547,9 +547,6 @@ const DATA = {
               <span><b>3</b>档画质</span>
             </div>
             <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
-          </div>
-          <div class="work-entry-media">
-            <img src="assets/case/rose-cover.jpg" alt="花园主路实机画面：玫瑰主路、路灯、花海与远处喷泉" width="1280" height="722" loading="lazy" decoding="async" />
           </div>
         </a>
       </nav>

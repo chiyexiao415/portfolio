@@ -4782,33 +4782,10 @@ html[data-theme="dark"] #view .case-side .proj-info{box-shadow:0 8px 26px rgba(0
   .track-toggle { font-size: 10px; padding: 4px 8px; }
 }
 
-/* CASE 04 代表作：图文通栏大卡 */
-.work-entry--hero {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 40%);
-  gap: 26px;
-  align-items: center;
-  padding: 26px 28px;
+/* 主菜单「作品」条目：小星标重点，不做常驻选中态 */
+.menu-star {
+  color: var(--accent);
+  font-size: 13px;
+  margin-left: 6px;
+  vertical-align: 2px;
 }
-.work-entry--hero .work-entry-copy { gap: 10px; }
-.work-entry--hero h3 { font-size: clamp(21px, 2.7vw, 27px); font-weight: 700; }
-.work-entry-media {
-  border-radius: 8px;
-  overflow: hidden;
-  border: 1px solid #ddd3c0;
-  box-shadow: 0 14px 28px -20px rgba(60, 45, 25, .4);
-}
-.work-entry-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
-html[data-theme="dark"] #view .work-entry-media { border-color: rgba(255, 255, 255, .16); box-shadow: 0 14px 28px -20px rgba(0, 0, 0, .6); }
-@media (max-width: 900px) {
-  .work-entry--hero { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .work-entry-media { max-height: 230px; }
-}
-
-/* 主菜单「作品」条目：常驻强调（最重要板块） */
-.menu-item--hero .num { color: var(--accent); }
-.menu-item--hero .name { font-weight: 600; color: var(--accent); }
-.menu-item--hero .en { color: var(--accent); opacity: .85; }
-.menu-item--hero::before { width: 12px; opacity: 1; }
-#app.dock-layout .menu-item--hero { background: color-mix(in srgb, var(--accent) 7%, transparent); }
-#app.dock-layout .menu-item--hero::before { opacity: 1; height: 18px; }
-#app.dock-layout .menu-item--hero .menu-detail { display: block; margin-top: 3px; color: var(--dim); font-size: 11.5px; line-height: 1.35; }
