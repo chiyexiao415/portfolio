@@ -663,13 +663,13 @@ const DATA = {
         <div class="kf-row">
           <figure class="kf-card">
             <a class="shot-frame" href="assets/case/keyframe-1.jpg" data-shot>
-              <img src="assets/previews/keyframe-1.webp" data-original-src="assets/case/keyframe-1.jpg" alt="潜龙争霸赛收官首帧：五名角色站在舞台中央，画面写着喜茶小队登顶" width="1152" height="648" loading="lazy" decoding="async" />
+              <img src="assets/previews/keyframe-1.webp" data-original-src="assets/case/keyframe-1.jpg" alt="潜龙争霸赛收官首帧：五名角色站在舞台中央，画面写着喜茶小队登顶" width="1600" height="900" loading="lazy" decoding="async" />
             </a>
             <figcaption><b>首帧 01 · 潜龙收官</b><span>先把夺冠画面定住，再拿这张图去生视频</span></figcaption>
           </figure>
           <figure class="kf-card">
             <a class="shot-frame" href="assets/case/keyframe-2.jpg" data-shot>
-              <img src="assets/previews/keyframe-2.webp" data-original-src="assets/case/keyframe-2.jpg" alt="悬空战场首帧：锁链吊起的石台上多人交战，紫色雷电劈下" width="1152" height="648" loading="lazy" decoding="async" />
+              <img src="assets/previews/keyframe-2.webp" data-original-src="assets/case/keyframe-2.jpg" alt="悬空战场首帧：锁链吊起的石台上多人交战，紫色雷电劈下" width="1600" height="900" loading="lazy" decoding="async" />
             </a>
             <figcaption><b>首帧 02 · 悬空战场</b><span>同一个流程出的图，构图先定，动效后加</span></figcaption>
           </figure>
