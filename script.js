@@ -887,11 +887,11 @@ const DATA = {
               </a>
               <figcaption>资料片 KV：「十六载 · 四季长卷」</figcaption>
             </figure>
-            <figure class="vision-item is-left">
+            <figure class="vision-item">
               <a class="vision-frame" href="assets/case/vision-6.jpg" data-shot>
-                <img src="assets/previews/vision-6.webp" data-original-src="assets/case/vision-6.jpg" width="1000" height="425" alt="带货封面：好物 2 折起 · 零门槛抽大奖" loading="lazy" decoding="async" />
+                <img src="assets/previews/vision-6.webp" data-original-src="assets/case/vision-6.jpg" width="1920" height="1080" alt="争霸赛开赛宣传：武侠五角色群像" loading="lazy" decoding="async" />
               </a>
-              <figcaption>带货封面：好物 2 折起 · 零门槛抽大奖</figcaption>
+              <figcaption>争霸赛开赛宣传</figcaption>
             </figure>
         </div>
       </section>
