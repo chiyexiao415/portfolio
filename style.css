@@ -4814,3 +4814,12 @@ html[data-theme="dark"] #view .work-entry-media { border-color: rgba(255, 255, 2
   .work-entry--hero { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .work-entry-media { max-height: 230px; }
 }
+
+/* 主菜单「作品」条目：常驻强调（最重要板块） */
+.menu-item--hero .num { color: var(--accent); }
+.menu-item--hero .name { font-weight: 600; color: var(--accent); }
+.menu-item--hero .en { color: var(--accent); opacity: .85; }
+.menu-item--hero::before { width: 12px; opacity: 1; }
+#app.dock-layout .menu-item--hero { background: color-mix(in srgb, var(--accent) 7%, transparent); }
+#app.dock-layout .menu-item--hero::before { opacity: 1; height: 18px; }
+#app.dock-layout .menu-item--hero .menu-detail { display: block; margin-top: 3px; color: var(--dim); font-size: 11.5px; line-height: 1.35; }
