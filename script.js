@@ -2473,7 +2473,7 @@ const DATA = {
             <p>我交付了 <strong>8 张工作表</strong>和 <strong>1 份复核 SOP</strong>。做月度复盘先看批次汇总；哪批数字不对，就按码回到原始明细。说明里写清每张表是干什么的、先看哪张、遇到疑似异常怎么抽查。换一批数据，接手的人也有一套顺序可以照着做。</p>
           </div>
         </header>
-        <figure class="case-shot is-scroll">
+        <figure class="case-shot is-scroll is-short">
           <div class="shot-box">
             <div class="shot-frame" tabindex="0" role="region" aria-label="数据处理说明与 SOP 长图，可上下滚动">
               <img src="assets/case/koc-sop-public.jpg" alt="我写的五页礼包码数据处理说明与复核 SOP，按原顺序拼接" width="880" height="3632" loading="lazy" decoding="async" />
