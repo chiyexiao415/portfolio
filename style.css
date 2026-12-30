@@ -2937,11 +2937,9 @@ html[data-theme="light"] .case-cell p strong { color: #0f6a59; }
 .case-shot.is-scroll.is-tall .shot-frame { max-height: 700px; }
 @media (max-width: 880px) { .case-shot.is-scroll.is-tall .shot-frame { max-height: 460px; } }
 
-/* 长图：缩小可视窗口与图宽，避免整幅占版过大 */
-.case-shot.is-scroll.is-short .shot-frame { max-height: 360px; }
-.case-shot.is-scroll.is-short .shot-frame img { max-width: 76%; margin: 0 auto; }
+/* 长图：整体等比缩小一圈，不单独压框高 */
+.case-shot.is-scroll.is-short .shot-frame img { max-width: 90%; margin: 0 auto; }
 @media (max-width: 880px) {
-  .case-shot.is-scroll.is-short .shot-frame { max-height: 300px; }
   .case-shot.is-scroll.is-short .shot-frame img { max-width: 100%; }
 }
 
