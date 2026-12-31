@@ -518,7 +518,7 @@ const DATA = {
             </div>
             <span class="work-action">4 个项目 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-official.webp?v=rose-garden187" alt="" loading="lazy" /></div>
+          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-official.webp?v=rose-garden198" alt="" loading="lazy" /></div>
         </a>
         <a class="work-entry tone-violet" data-idx="02" role="button" tabindex="0" data-goto="creatorWork">
           <div class="work-entry-copy">
@@ -535,7 +535,7 @@ const DATA = {
             </div>
             <span class="work-action">2 个部分 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-kol.webp?v=rose-garden187" alt="" loading="lazy" /></div>
+          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-kol.webp?v=rose-garden198" alt="" loading="lazy" /></div>
         </a>
         <a class="work-entry tone-ember" data-idx="03" role="button" tabindex="0" data-goto="dataWork">
           <div class="work-entry-copy">
@@ -550,7 +550,7 @@ const DATA = {
             </div>
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-data.webp?v=rose-garden187" alt="" loading="lazy" /></div>
+          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-data.webp?v=rose-garden198" alt="" loading="lazy" /></div>
         </a>
         <a class="work-entry tone-rose" data-idx="04" role="button" tabindex="0" data-goto="caseRoseGarden" data-track-only="game">
           <div class="work-entry-copy">
@@ -565,7 +565,7 @@ const DATA = {
             </div>
             <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-game.webp?v=rose-garden187" alt="" loading="lazy" /></div>
+          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-game.webp?v=rose-garden198" alt="" loading="lazy" /></div>
         </a>
       </nav>
     `,
@@ -982,7 +982,7 @@ const DATA = {
               <span class="work-kicker">个人 · 抖音</span>
               <h3>cos 账号运营</h3>
             </div>
-            <img class="project-preview" src="assets/previews/personal-asuka-hero.webp?v=rose-garden187" data-original-src="assets/case/personal-asuka-hero.jpg?v=rose-garden187" alt="" width="800" height="450" loading="lazy" decoding="async" />
+            <img class="project-preview" src="assets/previews/personal-asuka-hero.webp?v=rose-garden198" data-original-src="assets/case/personal-asuka-hero.jpg?v=rose-garden198" alt="" width="800" height="450" loading="lazy" decoding="async" />
           </div>
           <p>Cos 是我坚持了十年的爱好。这里放一些账号记录、拍照前的构思，还有我喜欢的角色和画面。</p>
           <div class="case-stats">
@@ -1049,7 +1049,7 @@ const DATA = {
 
 
       <header class="case-banner">
-        <img class="case-banner-image" src="assets/previews/hero.webp?v=rose-garden187" data-original-src="assets/case/hero.jpg?v=rose-garden187" alt="" width="1000" height="542" decoding="async" />
+        <img class="case-banner-image" src="assets/previews/hero.webp?v=rose-garden198" data-original-src="assets/case/hero.jpg?v=rose-garden198" alt="" width="1000" height="542" decoding="async" />
         <div class="case-banner-copy">
           <p class="case-detail-kicker">网易互娱《大唐无双》· 2026 年末</p>
           <h3 class="case-detail-title">资料片宣发与<span>赛事内容</span></h3>
@@ -1759,8 +1759,8 @@ const DATA = {
       <div class="case-layout">
         <div class="case-main">
       <p class="case-detail-kicker">个人项目 · Godot 4 / Blender / 图生 3D</p>
-      <h3 class="case-detail-title">一个人把《爱丽丝》里的玻璃花房做出来</h3>
-      <p class="case-detail-lead">题材来自红桃皇后那句「砍掉她的头」。原著里花园是罚人的地方，玫瑰刷不红就要挨刀。我想把这儿做成一座玻璃穹顶罩住的花园，玫瑰从地缝里往外涌。我自己打了很多年游戏，玩着玩着就想知道这种能走进去的场景到底是怎么做出来的，干脆自己试一次。</p>
+      <h3 class="case-detail-title">从构思到可玩：独立制作 3D 花园 Demo</h3>
+      <p class="case-detail-lead">以《爱丽丝梦游仙境》中的红桃皇后花园为灵感，我尝试把它做成一个可以探索的 3D 场景。项目从故事大纲和白模开始，独立完成场景搭建、交互设计、调优与打包。</p>
 
 
 
@@ -1768,13 +1768,13 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">00 / 成品</span>
           <div>
-            <h4 id="rose-cover-title">先看现在能玩到什么</h4>
-            <p>花园里能自由走动、转视角，走近 NPC 会触发对话，茶区能坐下看一圈花，走到边界会有提示。开场是一张章节页，结尾有收束，看完还能重开。后面按顺序写：先是大纲，再是白模、建模、调参、对话，最后是打包和一段实机视频。</p>
+            <h4 id="rose-cover-title">可玩内容</h4>
+            <p>玩家可以在花园里自由探索、与 NPC 对话并推进任务，也可以在茶区坐下观察场景。Demo 包含边界提示、章节开场、结尾和重新体验功能。</p>
           </div>
         </header>
         <figure class="case-shot">
-          <a class="shot-frame" href="assets/case/rose-cover.jpg" data-shot>
-            <img src="assets/case/rose-cover.jpg" alt="游戏内实机画面：玫瑰主路、路灯、花海、远处喷泉与任务面板" width="1280" height="722" loading="eager" fetchpriority="high" decoding="async" />
+          <a class="shot-frame" href="assets/case/rose-cover.jpg?v=rose-garden198" data-shot>
+            <img src="assets/case/rose-cover.jpg?v=rose-garden198" alt="游戏内实机画面：玫瑰主路、路灯、花海、远处喷泉与任务面板" width="1280" height="722" loading="eager" fetchpriority="high" decoding="async" />
           </a>
           <figcaption><b>花园主路实机画面</b><span>游戏里直接截的，左上角是任务面板</span></figcaption>
         </figure>
@@ -1784,8 +1784,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">01</span>
           <div>
-            <h4 id="rose-outline-title">先写大纲：故事、分区、每样东西多大</h4>
-            <p>动引擎之前先写了三页文档：想做什么、故事分几幕、花园分几个区、每样东西多大、四周怎么排。穹顶直径、茶桌高度、椅子离桌心多远，都是先在纸上定下来的，后面调的只是数值。</p>
+            <h4 id="rose-outline-title">项目策划与场景分区</h4>
+            <p>动手搭建前，我先写了三页策划大纲，梳理故事、场景分区、交互和四周排期。穹顶、茶桌和座椅的尺寸也先确定范围，再在引擎中调整比例。</p>
           </div>
         </header>
         <div class="case-media is-narrow">
@@ -1802,8 +1802,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">02</span>
           <div>
-            <h4 id="rose-grey-title">再搭白模，把比例定死</h4>
-            <p>照大纲搭出来的第一版没有玫瑰，也没有材质，只有几何体。从上面看分区，站在地面看门洞和柱子挡不挡视线，再塞一堆彩色球数花海密度。穹顶最后定在 40 米直径、16.6 米高，比例不对，后面加多少装饰都白搭。</p>
+            <h4 id="rose-grey-title">白模搭建与比例验证</h4>
+            <p>先用几何体搭白模，从俯视角检查分区，再从玩家视角检查门洞、柱子和视线；用简单球体测试花海密度。穹顶最终确定为直径 40 米、高 16.6 米。</p>
           </div>
         </header>
         <div class="case-media is-trio">
@@ -1830,9 +1830,9 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">03</span>
           <div>
-            <h4 id="rose-assets-title">从一张四视图到能走的人物</h4>
-            <p>画面是先让 AI 出图，再把它变成模型。拿爱丽丝举例：豆包出四视图，正面、45 度、侧面、背面，四张脸得是同一个人；四视图丢进 Tripo 出粗模，白袍褶子、发丝那层都是它生的；Tripo 顺手把骨架也绑上，再到 Blender 里减面、把 A-pose 摆正、调朝向；最后导进 Godot 当玩家角色。</p>
-            <p>光影和镜头是另一摊事，基本靠跟 Claude、GPT 一句句磨。紫光偏色、SSAO 太脏、雾太浓、镜头穿墙，我说不出术语，就把截图丢过去问这看着像哪个参数，再回 level.gd 改数值试。五千多行的脚本，报错也是这么一行行读下来的。</p>
+            <h4 id="rose-assets-title">角色建模与场景资产</h4>
+            <p>以爱丽丝为例：先用豆包生成四视图，确认角色外观，再用 Tripo 生成模型和骨架；随后在 Blender 中减面、调整姿态与朝向，导入 Godot。</p>
+            <p>场景调优时，我结合截图和 AI 辅助排查，逐项调整光影、雾效和镜头碰撞，再回到实机中验证效果。</p>
           </div>
         </header>
         <div class="case-media is-pair">
@@ -1849,7 +1849,7 @@ const DATA = {
             <figcaption><b>② Tripo 出模就带骨架</b><span>82 万顶点，减面后再调姿势</span></figcaption>
           </figure>
         </div>
-        <p class="case-note">往后每一步都是这套：出粗模、减面、贴图降到 2K、拖进 Godot。玫瑰、茶椅、喷泉、真理时钟、蘑菇、茶杯茶碟、扑克牌头 NPC，二十来件资产都这样做的，单件最高到过 <strong>560 万顶点</strong>（喷泉）、<strong>194 万三角面</strong>（茶椅）。AI 给不了判断，比如花瓣要多厚、椅子腿多细、茶杯离桌沿多远才不像悬空。</p>
+        <p class="case-note">玫瑰、茶椅、喷泉和 NPC 等约 20 件资产沿用生成、减面、贴图压缩和导入流程；导入后再根据场景调整比例与摆放。</p>
         <div class="case-media is-narrow">
 <figure class="case-shot">
         <a class="shot-frame" href="assets/case/rose-assets.jpg" data-shot>
@@ -1864,8 +1864,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">04</span>
           <div>
-            <h4 id="rose-param-title">把「感觉不对」拆成能改的参数</h4>
-            <p>调这个花园花的时间比建模还多。我干活有个习惯：觉得哪里不对，就去代码里找那个能改的数，而不是说一句「再好看点」。</p>
+            <h4 id="rose-param-title">场景与交互调优</h4>
+            <p>实机测试中，针对光影偏色、人物与家具比例、镜头碰撞和中文字体显示等问题，逐项定位并调整参数。</p>
           </div>
         </header>
         <div class="case-table-wrap">
@@ -1880,17 +1880,14 @@ const DATA = {
             </tbody>
           </table>
         </div>
-        <p class="case-note">上面每一条，最开始都只是一句吐槽，最后都变成了一个具体的数。</p>
       </section>
 
       <section class="case-node" aria-labelledby="rose-talk-title">
         <header class="case-node-head">
           <span class="case-node-date">05</span>
           <div>
-            <h4 id="rose-talk-title">每个能聊的 NPC，前后两套话</h4>
-            <p>能对话的 NPC 不止一个，任务没做完时是一套话，做完回来再聊，首句就换另一句。这里只截了牌园丁红桃三当例子：第一次他嫌你踩了他刚刷的漆，任务面板从 0/3 走到 1/3；这圈聊完再回去，他开口的第一句话就不一样了。改这个不是为了塞彩蛋，是想让对话说得通，一个刚跟你吵过的人，下一句又热情招呼，看着就假。</p>
-            <p>我自己也喜欢这种。以前玩到会记得你做过什么的游戏，回头发现台词变了，当时挺震的，就想在自己的场景里也放一点。</p>
-            <p class="case-note">还有个彩蛋：中间那座真理时钟出自很喜欢的一部小说，台词是照原句改的，「真理时钟尊重一切真理，你只能选择成为真理，或击溃真理」。</p>
+            <h4 id="rose-talk-title">NPC 对话随任务进度变化</h4>
+            <p>为可对话的 NPC 设置任务前后的不同台词，并通过任务面板反馈互动进度。以牌园丁为例，首次交互后进度从 0/3 变为 1/3，再次对话时首句也会变化。</p>
           </div>
         </header>
         <div class="case-media is-pair" style="align-items: start;">
@@ -1913,8 +1910,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">06</span>
           <div>
-            <h4 id="rose-open-title">开场和结尾单独做了，没套模板</h4>
-            <p>启动图没用引擎默认的那张，自己做了一张黑底金字的章节页：「本章地点 · 红桃皇后的玫瑰花房」，下面一条细金线和英文副标题。结尾也不是直接关窗口，黑场，一句收束的话，过几秒才允许按 F 重开，免得手一快把结局按过去。</p>
+            <h4 id="rose-open-title">开场与结尾设计</h4>
+            <p>设计章节开场和结尾页，统一黑底金字的视觉风格。结尾展示几秒后才允许按 F 重开，避免玩家误触跳过。</p>
           </div>
         </header>
         <div class="case-media is-pair">
@@ -1937,8 +1934,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="case-node-date">07</span>
           <div>
-            <h4 id="rose-code-title">这五千行里，挑一段能看懂的</h4>
-            <p>网页版和手机上打开时，虚拟摇杆不是我在场景里一个个摆的，是脚本判断完自己挂上去的。先看是不是网页版、机器有没有触屏，桌面上打开就直接 return，这段根本不跑；过了这关再去场景树里找玩家节点，找不到就翻子节点，碰到 CharacterBody3D 就当玩家；最后把摇杆脚本 new 出来挂进去，再把玩家交给它。</p>
+            <h4 id="rose-code-title">触屏操作适配</h4>
+            <p>脚本先判断是否为触屏网页环境，再查找玩家节点并加载虚拟摇杆；不符合条件时直接退出，避免桌面端出现多余操作界面。</p>
           </div>
         </header>
 
@@ -1963,15 +1960,14 @@ const DATA = {
 	add_child(ui)
 	ui.setup(p)</code></pre>
         </figure>
-        <p class="case-note">挑这段是因为它最能说明问题：一个功能要不要开，先看运行环境，再看设备能力，最后才去场景里找人，而不是一股脑全跑一遍。</p>
       </section>
 
       <section class="case-node" aria-labelledby="rose-result-title">
         <header class="case-node-head">
           <span class="case-node-date">08</span>
           <div>
-            <h4 id="rose-result-title">结果：别人拿到能直接玩</h4>
-            <p>Windows 145MB、Mac 165MB，双击就能玩。场景资源 1100 多个，主脚本五千多行，都是自己写的。朋友说电脑带不动，就加了 <strong>F1 三档画质</strong>：低档关阴影、关 SSAO、关辉光、渲染 70%，中档留阴影和 2x 抗锯齿，高档不动。选择会记住，下次进来还是上次那档。打包从 689MB 压到 145MB。</p>
+            <h4 id="rose-result-title">成果与性能优化</h4>
+            <p>完成 Windows 和 Mac 可玩包，场景包含 1100 多个资源。针对设备性能差异，加入 <strong>F1 三档画质</strong>并保存用户选择；通过资源优化，将 Windows 包体从 689MB 降至 145MB。</p>
           </div>
         </header>
         <div class="case-stats">
@@ -1989,8 +1985,6 @@ const DATA = {
           </figure>
         </div>
       </section>
-
-      <p class="case-detail-text case-related">这个 demo 有多大：一座 40 米直径的穹顶、二十来件自己做的资产、三个能聊的 NPC、一张能坐下的茶桌，加上开场章节页和结尾页。大纲、白模、建模、脚本、BGM 都是我一个人弄的。</p>
 
       <a class="case-back" href="#works" data-goto="works">← 返回作品</a>
     
@@ -2278,7 +2272,7 @@ const DATA = {
 
       <section class="personal-hero-card" aria-label="明日香 cos 视觉引导">
         <a class="personal-hero-photo" href="assets/case/personal-asuka-hero.jpg" data-shot>
-          <img src="assets/previews/personal-asuka-hero.webp?v=rose-garden187" data-original-src="assets/case/personal-asuka-hero.jpg?v=rose-garden187" alt="夕阳下的明日香 cos 剪影照片" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" />
+          <img src="assets/previews/personal-asuka-hero.webp?v=rose-garden198" data-original-src="assets/case/personal-asuka-hero.jpg?v=rose-garden198" alt="夕阳下的明日香 cos 剪影照片" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" />
         </a>
         <div class="personal-hero-copy">
           <span class="work-kicker">HOBBY 01 / COSPLAY</span>
@@ -2534,8 +2528,8 @@ const DATA = {
       <div class="case-layout">
         <div class="case-main">
       <p class="case-detail-kicker">赢商网 · 商业选址数据运营实习 · 2026 年</p>
-      <h3 class="case-detail-title">抓回来的数据对不上内部库，先查错在哪一边</h3>
-      <p class="case-detail-lead">选址报告是要交给品牌客户的，数据一半靠公开渠道抓回来，一半是公司自己的商场库。两边对不上，报告就出不去。我的活是把两边对齐：先逐条核，再抽检，最后把这套判断写成后面接手的人照着就能做的东西。</p>
+      <h3 class="case-detail-title">商业选址数据核查与清洗</h3>
+      <p class="case-detail-lead">商业选址报告需要结合公开渠道数据和内部商场库。我负责核对两边的数据，排查匹配差异、抽检复核，并把清洗规则整理成 SOP，支持后续报告交付。</p>
       <div class="case-stats">
         <span><b>6.8w+</b>条原始数据</span>
         <span><b>4,200+</b>条重复剔除</span>
@@ -2567,7 +2561,7 @@ const DATA = {
         <li>
           <span class="flow-no" aria-hidden="true">05</span>
           <b>交付与 SOP</b>
-          <p>字段口径写进描述列，整条流程写成后面照着做的 SOP。</p>
+          <p>整理字段口径与清洗 SOP。</p>
         </li>
       </ol>
 
@@ -2575,9 +2569,10 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">01 / 逐条核查</span>
           <div>
-            <h4 id="clean-check">名字写法不一致、区号错位，都会掉成 #N/A</h4>
-            <p>匹配表一行一个门店。一边是内部库的项目编号、区划和楼层，一边是抓回来的商场名和品牌，中间几列专门算差异。名字写法不一样、区号对不上、楼层空着，差异列就掉成 <strong>#N/A</strong> 或 <strong>#VALUE!</strong>。我先按项目编号和省市区分组，把差异行挑出来，再一行一行看：是抓错了，还是库里本来就是旧的。</p>
-            <p>挑完不算完。每批按 <strong>12%</strong> 抽检、不少于 <strong>200 条</strong>，差错率压在 <strong>0.8%</strong> 以内；同一类错误在一批里出现两次以上，就回到全量按同一规则再捋一遍，而不是逐条改到不出错为止。实习期经手地理、人口、消费三类原始数据 <strong>6.8 万余条</strong>，去重 <strong>4,200 余条</strong>，把能补的缺失字段补回 <strong>1.1 万余处</strong>，剔掉冲突和无效异常 <strong>2,200 余条</strong>。</p>
+            <h4 id="clean-check">匹配差异与抽检复核</h4>
+            <p>抓取结果和内部库可能因名称写法、区划或楼层信息不同而匹配失败。我按项目编号及省市区分组，逐条判断差异是来源错误还是库中信息待更新。</p>
+            <p>每批抽检 <strong>12%</strong>、不少于 <strong>200 条</strong>，差错率控制在 <strong>0.8%</strong> 以内；同类错误重复出现时，按统一规则进行全量复核。</p>
+            <p>处理地理、人口、消费数据 <strong>6.8 万余条</strong>，去重 <strong>4,200 余条</strong>，补全缺失字段 <strong>1.1 万余处</strong>，剔除冲突和无效异常 <strong>2,200 余条</strong>。</p>
           </div>
         </header>
         <figure class="case-shot" style="max-width: 720px;">
@@ -2592,9 +2587,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">02 / 交付口径</span>
           <div>
-            <h4 id="clean-sample">客户拿到表就要做判断，所以每个字段都写清怎么算</h4>
-            <p>客户看这张表，是要决定这个商圈值不值得进、进哪个楼层。所以样例表按商场一列一列给数：商圈类型、工作日和节假日的客流、3 公里内上班和住在这儿的人口、地铁站和停车位、各业态开了多少家店。每个字段怎么算，都写在描述列里，客户问到不用再解释第二遍。</p>
-            <p>拿不到的数我宁愿空着，也不填 0。这张表后面要进客户自己的选址模型，一个假的 0 会把整列判断带偏。</p>
+            <h4 id="clean-sample">整理客户交付字段与口径</h4>
+            <p>为客户样例整理商圈、工作日与节假日客流、周边人口、交通和业态字段，在描述列注明计算口径，方便后续选址判断。无法获取的数据保留缺失状态，避免误填为零影响模型。</p>
           </div>
         </header>
         <figure class="case-shot" style="max-width: 720px;">
@@ -2609,10 +2603,9 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">03 / 沉淀 SOP</span>
           <div>
-            <h4 id="clean-sop">同样的问题一个月遇上十几次，就写成流程</h4>
-            <p>重复的按主键去；写法不同、编码对不上的疑似重复只标记，交人工确认，不自动合并。缺失按比例分三档：不到 <strong>5%</strong> 补全并留痕，<strong>5% 到 30%</strong> 回溯原始来源，超过三成不进报告、退回上游重报。异常值先用 IQR 和 Z 分数筛一遍，再对着业务规则判断，最后按留、改、剔三分法处置，剔掉的另存台账，能查回原值。</p>
-            <p>交付固定六件：数据集、字段说明书、清洗日志、质量报告、异常台账、脚本周。验收基线也写死：保留率 <strong>≥95%</strong>、缺失率 <strong>≤3%</strong>、重复率 0、单位口径一致 <strong>100%</strong>、抽检差错率 <strong>≤0.8%</strong>、准时交付 <strong>100%</strong>。单批次处理从 <strong>7 小时</strong> 压到 <strong>4.9 小时</strong>，新人上手周期少了约 <strong>30%</strong>。</p>
-            <p>也把这些毛病的源头指回去：区号错位、单位混用、项目名和项目编号对不上。反馈之后，同类脏数据占比少了约 <strong>17%</strong>。</p>
+            <h4 id="clean-sop">沉淀清洗与验收规范</h4>
+            <p>重复项按主键处理，疑似重复项标记后交由人工确认。缺失值按比例分级：低于 <strong>5%</strong> 补全并留痕，<strong>5%—30%</strong> 回溯来源，超过 30% 退回上游。异常值结合 IQR、Z 分数及业务规则判断，并保留处理台账。</p>
+            <p>将字段说明、清洗日志、质量报告及验收口径整理为可复用的流程。单批处理从 <strong>7 小时</strong> 降至 <strong>4.9 小时</strong>，新人上手周期缩短约 <strong>30%</strong>；反馈数据源问题后，同类脏数据占比减少约 <strong>17%</strong>。</p>
           </div>
         </header>
         <figure class="case-shot is-scroll" style="max-width: 800px;">
@@ -2633,8 +2626,8 @@ const DATA = {
         <header class="case-node-head">
           <span class="focus-kicker">04 / 品类研究</span>
           <div>
-            <h4 id="clean-category">框架定下来，不同人写出来的报告才对得上</h4>
-            <p>品类研究我先把框架拉出来：场所端看商圈和客流，品类端看业态结构和开关店，品牌端看开店清单和档次分布，每个维度后面跟一条取数规则。后面接新品类，按这张表往下拆，谁写都能落在同一套口径上。</p>
+            <h4 id="clean-category">统一品类研究框架</h4>
+            <p>按场所、品类和品牌三个维度整理研究框架：分别关注商圈与客流、业态结构与开关店、品牌清单与档次分布，并补充取数规则，方便后续报告沿用统一口径。</p>
           </div>
         </header>
         <figure class="case-shot" style="max-width: 560px;">
@@ -2658,7 +2651,7 @@ const DATA = {
           <div><dt>我的角色</dt><dd>数据运营</dd></div>
           <div><dt>时间</dt><dd>2026.07 — 09</dd></div>
           <div><dt>平台</dt><dd>Excel / 飞书 / Python</dd></div>
-          <div><dt>关键节点</dt><dd>6.8w+ 条 · 抽检 95% · 清洗 SOP</dd></div>
+          <div><dt>关键节点</dt><dd>6.8w+ 条 · 抽检 12% · 清洗 SOP</dd></div>
         </dl>
         <p class="proj-core"><span>核心能力</span>匹配核查、缺失值分级、异常值处置、SOP 编写。</p>
       </section>
@@ -2714,17 +2707,20 @@ const DATA = {
     en: "CONTACT",
     title: "组队邀请",
     html: `
-      <div class="contact-panel">
-        <a class="contact-row contact-email" href="mailto:2825641638@qq.com"><span>EMAIL / 邮箱</span><span>2825641638@qq.com</span></a>
-        <a class="contact-row" href="tel:19066712893"><span>PHONE / 电话</span><span>19066712893</span></a>
-      </div>
-      <div class="contact-row"><span>LOCATION / 城市</span><span>广州</span></div>
-      <div class="tags" style="margin-top:24px;">
-        <span class="tag" data-track-only="game">抖音 · cosplay</span>
-        <span class="tag" data-track-only="marketing">抖音 · 内容创作</span>
-        <span class="tag">B 站</span>
-        <span class="tag">小红书</span>
-      </div>
+      <section class="contact-layout" aria-label="联系方式">
+        <div class="contact-copy">
+          <span class="contact-kicker">LET'S CONNECT / 保持联系</span>
+          <h3>期待下一次<span>组队。</span></h3>
+          <p>欢迎聊聊游戏、内容与创意。</p>
+          <div class="contact-list">
+            <a class="contact-row contact-email" href="mailto:2825641638@qq.com"><span>EMAIL / 邮箱</span><span>2825641638@qq.com</span></a>
+            <a class="contact-row" href="tel:19066712893"><span>PHONE / 电话</span><span>19066712893</span></a>
+            <div class="contact-row"><span>LOCATION / 城市</span><span>广州</span></div>
+          </div>
+          <div class="contact-platforms"><span>内容平台</span><div class="tags"><span class="tag" data-track-only="game">抖音 · cosplay</span><span class="tag" data-track-only="marketing">抖音 · 内容创作</span><span class="tag">B 站</span><span class="tag">小红书</span></div></div>
+        </div>
+        <div class="contact-art"><img src="assets/pet/contact-guide.png?v=rose-garden198" alt="" width="1536" height="1536" decoding="async" /></div>
+      </section>
     `,
   },
 };
@@ -2854,6 +2850,7 @@ function openView(key, index) {
   view.classList.toggle("wide", key === "profile" || key === "works" || key === "skill" || isWorkCategory || isCase);
   view.classList.toggle("case-view", isCase);
   view.classList.toggle("work-category-view", isWorkCategory || key === "officialDaily");
+  view.classList.toggle("contact-view", key === "contact");
   view.classList.add("open");
   if (renderedView !== key || viewBody.querySelector("img[data-load-failed]")) {
     viewBody.innerHTML = d.html;
