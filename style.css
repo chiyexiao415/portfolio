@@ -2745,8 +2745,8 @@ a.project-card:focus-visible { outline: 2px solid var(--section-accent); outline
 .pet.bubble-below .pet-bubble { bottom: auto; top: calc(100% + 8px); }
 .pet-body {
   display: block;
-  width: 58px;
-  height: 58px;
+  width: 68px;
+  height: 68px;
   padding: 0;
   border: 0;
   background: transparent;
@@ -2789,7 +2789,7 @@ html[data-theme="light"] .pet-bubble {
   box-shadow: 0 12px 30px rgba(29, 59, 52, .16);
 }
 @media (max-width: 880px) {
-  .pet-body { width: 44px; height: 44px; }
+  .pet-body { width: 54px; height: 54px; }
   .pet-bubble { font-size: 11.5px; padding: 8px 11px; }
 }
 
