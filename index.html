@@ -15,7 +15,7 @@
   })();
 </script>
 <title>陈宇萱 · PLAYER FILE</title>
-<link rel="stylesheet" href="style.css?v=rose-garden168" />
+<link rel="stylesheet" href="style.css?v=rose-garden173" />
 </head>
 <body>
 
@@ -48,6 +48,7 @@
       <p class="hero-eyebrow" id="heroEyebrow">PLAYER PROFILE <span> / </span> GAME & CONTENT</p>
       <h1>陈宇萱</h1>
       <div class="hero-tags" id="heroTags"><span>内容营销</span><span>游戏运营</span><span>AIGC 创作</span></div>
+      <div class="hero-note"><span>CONTENT <i>×</i> GROWTH</span><p>从内容创意到传播增长，<br />把想法变成看得见的作品。</p></div>
       <div class="hero-dock" aria-hidden="true">
         <span id="petDock" class="hero-dock-ring"></span>
         <span class="hero-dock-label">小向导</span>
@@ -85,7 +86,7 @@
         <li data-view="works" class="menu-item">
           <span class="num">04</span>
           <span class="menu-copy">
-            <span class="name">作品 <span class="menu-star" aria-hidden="true">★</span></span>
+            <span class="name">作品 <span class="menu-star" aria-hidden="true">★</span><span class="menu-feature">精选案例</span></span>
             <span class="menu-detail" id="worksDetail">版本内容 · 赛事 · 直播</span>
           </span>
           <span class="en">WORKS</span>
@@ -147,7 +148,7 @@
 <div id="pet" class="pet">
   <div class="pet-bubble" id="petBubble"><span id="petText"></span></div>
   <button class="pet-body" id="petBody" type="button" aria-label="小向导：点我说话，也可以拖动">
-    <img class="pet-img" src="assets/pet/chihuahua.png" alt="" draggable="false" />
+    <img class="pet-img" src="assets/pet/chihuahua.png?v=rose-garden173" alt="" draggable="false" />
   </button>
 </div>
 
@@ -179,7 +180,7 @@
   (() => {
     const refresh = new URLSearchParams(location.search).get("v");
     const siteScript = document.createElement("script");
-    const hostedScript = `script.js?v=rose-garden168${refresh ? `&refresh=${encodeURIComponent(refresh)}` : ""}`;
+    const hostedScript = `script.js?v=rose-garden173${refresh ? `&refresh=${encodeURIComponent(refresh)}` : ""}`;
     siteScript.src = location.protocol === "file:" ? "script.js" : hostedScript;
     document.body.append(siteScript);
   })();
