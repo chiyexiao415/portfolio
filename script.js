@@ -2842,7 +2842,7 @@ function openView(key, index) {
   }
   viewScroll.scrollTop = 0;
   document.title = d.title + " · 陈宇萱";
-  if (location.hash.slice(1) !== key) history.replaceState(null, "", "#" + key);
+  if (location.hash.slice(1) !== key) history.pushState(null, "", "#" + key);
   const parentKey = VIEW_PARENTS[key];
   viewUp.hidden = !parentKey;
   viewUp.dataset.up = parentKey || "";
