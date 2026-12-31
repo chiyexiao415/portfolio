@@ -7,6 +7,7 @@ const DATA = {
     html: `
       <div class="resume-layout">
         <aside class="resume-side">
+          <figure class="resume-photo"><img src="assets/me/photo.jpg" alt="陈宇萱" /></figure>
           <h3 class="resume-name">陈宇萱</h3>
           <p class="resume-tagline">2024 级 · 金融工程 / 内容营销</p>
           <div class="resume-facts">

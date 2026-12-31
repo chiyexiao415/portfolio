@@ -925,6 +925,17 @@ html[data-theme="dark"] .logo-netease.logo-netease-dark { display: block; }
   background: rgba(13, 19, 26, .6);
   box-shadow: 0 18px 46px rgba(0, 0, 0, .22);
 }
+.resume-photo {
+  margin: 0 0 18px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.resume-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 .resume-name {
   font-size: 30px;
   font-weight: 500;
