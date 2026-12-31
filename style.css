@@ -3610,8 +3610,8 @@ html[data-theme="light"] #app {
 }
 
 /* ---------- 大框换色：一块一色 + 渐变 + 外沿光边（全用实色，不依赖变量） ---------- */
-/* 作品入口：2×2 错位，四块四色 */
-.work-index { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+/* 作品入口：单列横卡，四张等宽 */
+.work-index { grid-template-columns: minmax(0, 1fr); gap: 20px; align-items: stretch; }
 .work-entry {
   position: relative;
   padding: 24px 26px 26px;
@@ -3772,7 +3772,7 @@ html[data-theme="dark"] #view .focus-panel.is-hero {
   transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
 }
 .work-entry-illus {
-  width: 124px;
+  width: 150px;
   height: auto;
   align-self: center;
   pointer-events: none;

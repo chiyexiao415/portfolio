@@ -515,7 +515,7 @@ const DATA = {
             </div>
             <span class="work-action">4 个项目 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <img class="work-entry-illus" src="assets/pet/card-official.webp" alt="" loading="lazy" />
+          <img class="work-entry-illus" src="assets/pet/card-official.webp?v=rose-garden161" alt="" loading="lazy" />
         </a>
         <a class="work-entry tone-violet" data-idx="02" href="#creatorWork" data-goto="creatorWork">
           <div class="work-entry-copy">
@@ -531,7 +531,7 @@ const DATA = {
             </div>
             <span class="work-action">2 个部分 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <img class="work-entry-illus" src="assets/pet/card-kol.webp" alt="" loading="lazy" />
+          <img class="work-entry-illus" src="assets/pet/card-kol.webp?v=rose-garden161" alt="" loading="lazy" />
         </a>
         <a class="work-entry tone-ember" data-idx="03" href="#dataWork" data-goto="dataWork">
           <div class="work-entry-copy">
@@ -545,7 +545,7 @@ const DATA = {
             </div>
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <img class="work-entry-illus" src="assets/pet/card-data.webp" alt="" loading="lazy" />
+          <img class="work-entry-illus" src="assets/pet/card-data.webp?v=rose-garden161" alt="" loading="lazy" />
         </a>
         <a class="work-entry tone-rose" data-idx="04" href="#caseRoseGarden" data-goto="caseRoseGarden" data-track-only="game">
           <div class="work-entry-copy">
@@ -559,7 +559,7 @@ const DATA = {
             </div>
             <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
           </div>
-          <img class="work-entry-illus" src="assets/pet/card-game.webp" alt="" loading="lazy" />
+          <img class="work-entry-illus" src="assets/pet/card-game.webp?v=rose-garden161" alt="" loading="lazy" />
         </a>
       </nav>
     `,
