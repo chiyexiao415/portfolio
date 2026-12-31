@@ -2785,6 +2785,8 @@ a.project-card:focus-visible { outline: 2px solid var(--section-accent); outline
 }
 .pet-shadow { fill: rgba(0, 0, 0, .16); }
 .pet-blob { fill: var(--accent); }
+.pet-ear { fill: var(--accent); }
+.pet-ear-inner { fill: rgba(255, 255, 255, .34); }
 .pet-eye { fill: #fff; }
 .pet-pupil { fill: #14212a; }
 .pet-mouth { stroke: #14212a; stroke-width: 1.7; fill: none; stroke-linecap: round; }
