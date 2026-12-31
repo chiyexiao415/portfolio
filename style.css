@@ -2754,19 +2754,19 @@ a.project-card:focus-visible { outline: 2px solid var(--section-accent); outline
   touch-action: none;
   user-select: none;
 }
-.pet-body svg {
+.pet-body .pet-img {
   display: block;
   width: 100%;
   height: 100%;
-  overflow: visible;
+  object-fit: contain;
   pointer-events: none;
   animation: petFloat 3.4s ease-in-out infinite;
 }
 .pet-body:hover { filter: brightness(1.08); }
-.pet-body.arrive svg { animation: petArrive .68s .24s ease-out both; }
-.pet-body.jump svg { animation: petJump .55s ease; }
+.pet-body.arrive .pet-img { animation: petArrive .68s .24s ease-out both; }
+.pet-body.jump .pet-img { animation: petJump .55s ease; }
 .pet.is-dragging .pet-body { cursor: grabbing; }
-.pet.is-dragging .pet-body svg { animation: none; }
+.pet.is-dragging .pet-body .pet-img { animation: none; }
 @keyframes petArrive {
   0% { opacity: 0; transform: translate(42px, 12px) scale(.87, .9); }
   36% { opacity: 1; transform: translate(21px, -19px) scale(.98, 1.04); }
@@ -2783,39 +2783,18 @@ a.project-card:focus-visible { outline: 2px solid var(--section-accent); outline
   58% { transform: translateY(2px) scale(.93, 1.09); }
   100% { transform: translateY(0) scale(1, 1); }
 }
-.pet-shadow { fill: rgba(0, 0, 0, .16); }
-.pet-blob { fill: var(--accent); }
-.pet-ear { fill: var(--accent); }
-.pet-ear-inner { fill: rgba(255, 255, 255, .34); }
-.pet-eye { fill: #fff; }
-.pet-pupil { fill: #14212a; }
-.pet-mouth { stroke: #14212a; stroke-width: 1.7; fill: none; stroke-linecap: round; }
-.pet-blush { fill: rgba(255, 116, 116, .38); }
-.pet-eyes {
-  transform-origin: 24px 23px;
-  animation: petBlink 5.4s infinite;
-}
-@keyframes petBlink {
-  0%, 91%, 100% { transform: scaleY(1); }
-  94%, 96% { transform: scaleY(.1); }
-}
-
 html[data-theme="light"] .pet-bubble {
   background: rgba(255, 253, 249, .96);
   border-color: rgba(48, 40, 30, .18);
   box-shadow: 0 12px 30px rgba(29, 59, 52, .16);
 }
-html[data-theme="light"] .pet-pupil,
-html[data-theme="light"] .pet-mouth { stroke: #17332c; }
-html[data-theme="light"] .pet-pupil { fill: #17332c; }
-
 @media (max-width: 880px) {
   .pet-body { width: 44px; height: 44px; }
   .pet-bubble { font-size: 11.5px; padding: 8px 11px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pet-body svg, .pet-body.arrive svg, .pet-body.jump svg, .pet-eyes { animation: none; }
+  .pet-body .pet-img, .pet-body.arrive .pet-img, .pet-body.jump .pet-img { animation: none; }
   .pet-bubble { transition: none; }
 }
 

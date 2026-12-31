@@ -15,7 +15,7 @@
   })();
 </script>
 <title>陈宇萱 · PLAYER FILE</title>
-<link rel="stylesheet" href="style.css?v=rose-garden151" />
+<link rel="stylesheet" href="style.css?v=rose-garden153" />
 </head>
 <body>
 
@@ -147,23 +147,7 @@
 <div id="pet" class="pet">
   <div class="pet-bubble" id="petBubble"><span id="petText"></span></div>
   <button class="pet-body" id="petBody" type="button" aria-label="小向导：点我说话，也可以拖动">
-    <svg viewBox="0 0 48 48" aria-hidden="true">
-      <ellipse class="pet-shadow" cx="24" cy="45" rx="11" ry="2.6" />
-      <path class="pet-ear" d="M13.5 12.5 L10 3.5 L18.8 8.3 Z" />
-      <path class="pet-ear" d="M34.5 12.5 L38 3.5 L29.2 8.3 Z" />
-      <path class="pet-blob" d="M24 10c10 0 16 8 16 17 0 9.5-7 16-16 16S8 36.5 8 27 14 10 24 10z" />
-      <path class="pet-ear-inner" d="M13.3 10.8 L11.6 6.2 L16.2 8.8 Z" />
-      <path class="pet-ear-inner" d="M34.7 10.8 L36.4 6.2 L31.8 8.8 Z" />
-      <g class="pet-eyes">
-        <circle class="pet-eye" cx="17.5" cy="23" r="4.6" />
-        <circle class="pet-eye" cx="30.5" cy="23" r="4.6" />
-        <circle class="pet-pupil" cx="18.6" cy="24" r="2.1" />
-        <circle class="pet-pupil" cx="31.6" cy="24" r="2.1" />
-      </g>
-      <path class="pet-mouth" d="M21 31.5q3 2.6 6 0" />
-      <circle class="pet-blush" cx="12.5" cy="29" r="2.2" />
-      <circle class="pet-blush" cx="35.5" cy="29" r="2.2" />
-    </svg>
+    <img class="pet-img" src="assets/pet/chihuahua.png" alt="" draggable="false" />
   </button>
 </div>
 
@@ -195,7 +179,7 @@
   (() => {
     const refresh = new URLSearchParams(location.search).get("v");
     const siteScript = document.createElement("script");
-    const hostedScript = `script.js?v=rose-garden151${refresh ? `&refresh=${encodeURIComponent(refresh)}` : ""}`;
+    const hostedScript = `script.js?v=rose-garden153${refresh ? `&refresh=${encodeURIComponent(refresh)}` : ""}`;
     siteScript.src = location.protocol === "file:" ? "script.js" : hostedScript;
     document.body.append(siteScript);
   })();
