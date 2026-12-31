@@ -4328,8 +4328,8 @@ html[data-theme="dark"] #view .skill-card {
   right: clamp(18px, 2vw, 24px);
   width: 20px;
   height: 20px;
-  background: var(--tone-spine);
-  opacity: .6;
+  background: var(--tone-ink);
+  opacity: .9;
   -webkit-mask: var(--tone-icon) center / contain no-repeat;
   mask: var(--tone-icon) center / contain no-repeat;
   pointer-events: none;
@@ -5089,6 +5089,17 @@ html[data-theme="dark"] #app.dock-layout .hero h1 span:last-child { color: #efaa
   font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
 }
 html[data-theme] #view :is(.view-head h2, .case-detail-title, .work-entry h3, .work-map-head h3, .resume-sec-head h3, .games-heading h3, .works-overview h3, .contact-copy h3) { font-weight: 800; }
+#view .work-entry .work-visual {
+  width: 128px;
+  height: 128px;
+  align-self: center;
+  background: radial-gradient(circle, color-mix(in srgb, var(--tone-spine) 15%, transparent) 0 47%, transparent 48%);
+}
+#view .work-entry .work-visual .work-entry-illus { width: 120px; height: 120px; object-fit: contain; }
+@media (max-width: 520px) {
+  #view .work-entry .work-visual { width: 96px; height: 96px; }
+  #view .work-entry .work-visual .work-entry-illus { width: 90px; height: 90px; }
+}
 @media (max-width: 640px) {
   #view .contact-layout { grid-template-columns: minmax(0, 1fr); gap: 10px; padding-top: 0; }
   #view .contact-art { max-width: 220px; margin: 0 auto; }
