@@ -3641,7 +3641,7 @@ a.work-entry:hover {
     linear-gradient(142deg, color-mix(in srgb, var(--section-accent) 10%, transparent), transparent 55%),
     color-mix(in srgb, var(--section-accent) 4%, var(--work-surface));
 }
-@media (max-width: 900px) {
+@media (max-width: 640px) {
   .work-index { grid-template-columns: minmax(0, 1fr); }
   .work-entry::after { display: none; }
 }
@@ -3764,28 +3764,36 @@ html[data-theme="dark"] #view .focus-panel.is-hero {
     linear-gradient(135deg, var(--focus-base), var(--focus-end));
 }
 /* ---------- 质感层：纸卡 + 柔光阴影 + 幽灵编号，参考编辑排版 ---------- */
-.work-index { gap: 18px 20px; }
+.work-index { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; align-items: stretch; }
 .work-entry {
-  grid-template-columns: minmax(0, 1fr) auto;
+  display: flex;
+  flex-direction: row;
+  grid-template-columns: none;
+  align-items: center;
+  gap: 16px;
   border-radius: 6px;
   border: 1px solid #ddd3c0;
   background: #fffdf8;
   box-shadow: 0 14px 28px -22px rgba(60, 45, 25, .42), inset 0 1px 0 rgba(255, 255, 255, .75);
-  padding: 24px 26px 22px;
+  padding: 22px 24px 20px;
   transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
 }
+.work-entry-copy { flex: 1 1 auto; min-width: 0; }
 .work-entry-illus {
-  width: 150px;
+  flex: none;
+  width: 104px;
   height: auto;
   align-self: center;
+  margin: 0 0 0 4px;
   pointer-events: none;
   filter: drop-shadow(0 6px 10px rgba(60, 45, 25, .16));
 }
-@media (max-width: 900px) {
-  .work-entry-illus { width: 96px; }
+@media (max-width: 640px) {
+  .work-index { grid-template-columns: minmax(0, 1fr); }
+  .work-entry-illus { width: 92px; }
 }
 @media (max-width: 520px) {
-  .work-entry-illus { width: 76px; }
+  .work-entry-illus { width: 80px; }
 }
 .work-entry:hover {
   transform: translateY(-2px);
@@ -4326,6 +4334,12 @@ html[data-theme="dark"] #view .skill-card {
   mask: var(--tone-icon) center / contain no-repeat;
   pointer-events: none;
 }
+#view .skill-card.tone-blue::before {
+  --tone-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12a8 8 0 0 1-8 8H4l2-3.2A8 8 0 1 1 21 12z'/%3E%3C/svg%3E");
+}
+#view .skill-card.tone-violet::before {
+  --tone-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'/%3E%3Ccircle cx='9' cy='7' r='4'/%3E%3C/svg%3E");
+}
 #view .skill-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 0 0 10px; }
 #view .skill-head h3 {
   margin: 0;
@@ -4409,8 +4423,8 @@ html[data-theme="dark"] #view .tool-label { color: #8d9aa5; }
 #view .skill-card { display: flex; flex-direction: column; }
 #view .skill-metrics { margin-top: auto; padding-top: 14px; }
 #view .skill-link { align-self: flex-start; }
-#view .skill-card.tone-rose::before {
-  --tone-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 21V3.6'/%3E%3Cpath d='M6 4.2h11.4l-2.4 4.2 2.4 4.2H6'/%3E%3C/svg%3E");
+#view .skill-card.tone-ember::before {
+  --tone-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20V10M10 20V4M16 20v-7M22 20H2'/%3E%3C/svg%3E");
 }
 /* 技能树：三张主卡 + 一行“也做过” */
 #view .skill-grid.is-trio { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }

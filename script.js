@@ -500,7 +500,7 @@ const DATA = {
       <p class="works-intro" data-track-only="marketing">按内容传播、达人投放、数据运营三块整理，都是可以直接迁移到品牌与产品岗的工作。</p>
 
       <nav class="work-index" aria-label="作品分类">
-        <a class="work-entry tone-blue" data-idx="01" href="#officialContent" data-goto="officialContent">
+        <a class="work-entry tone-blue" data-idx="01" role="button" tabindex="0" data-goto="officialContent">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 01 / OFFICIAL CHANNELS</span>
             <h3>官方内容与社媒运营</h3>
@@ -515,9 +515,9 @@ const DATA = {
             </div>
             <span class="work-action">4 个项目 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <img class="work-entry-illus" src="assets/pet/card-official.webp?v=rose-garden161" alt="" loading="lazy" />
+          <img class="work-entry-illus" src="assets/pet/card-official.webp?v=rose-garden168" alt="" loading="lazy" />
         </a>
-        <a class="work-entry tone-violet" data-idx="02" href="#creatorWork" data-goto="creatorWork">
+        <a class="work-entry tone-violet" data-idx="02" role="button" tabindex="0" data-goto="creatorWork">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 02 / KOL &amp; SOCIAL</span>
             <h3>达人合作与创作运营</h3>
@@ -531,9 +531,9 @@ const DATA = {
             </div>
             <span class="work-action">2 个部分 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <img class="work-entry-illus" src="assets/pet/card-kol.webp?v=rose-garden161" alt="" loading="lazy" />
+          <img class="work-entry-illus" src="assets/pet/card-kol.webp?v=rose-garden168" alt="" loading="lazy" />
         </a>
-        <a class="work-entry tone-ember" data-idx="03" href="#dataWork" data-goto="dataWork">
+        <a class="work-entry tone-ember" data-idx="03" role="button" tabindex="0" data-goto="dataWork">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 03 / DATA OPERATIONS</span>
             <h3>数据运营</h3>
@@ -545,9 +545,9 @@ const DATA = {
             </div>
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <img class="work-entry-illus" src="assets/pet/card-data.webp?v=rose-garden161" alt="" loading="lazy" />
+          <img class="work-entry-illus" src="assets/pet/card-data.webp?v=rose-garden168" alt="" loading="lazy" />
         </a>
-        <a class="work-entry tone-rose" data-idx="04" href="#caseRoseGarden" data-goto="caseRoseGarden" data-track-only="game">
+        <a class="work-entry tone-rose" data-idx="04" role="button" tabindex="0" data-goto="caseRoseGarden" data-track-only="game">
           <div class="work-entry-copy">
             <span class="work-kicker">CASE 04 / INDEPENDENT BUILD</span>
             <h3>独立开发 · 3D 游戏 Demo</h3>
@@ -559,7 +559,7 @@ const DATA = {
             </div>
             <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
           </div>
-          <img class="work-entry-illus" src="assets/pet/card-game.webp?v=rose-garden161" alt="" loading="lazy" />
+          <img class="work-entry-illus" src="assets/pet/card-game.webp?v=rose-garden168" alt="" loading="lazy" />
         </a>
       </nav>
     `,
@@ -2844,7 +2844,7 @@ function openView(key, index) {
   viewIdx.textContent = index >= 0
     ? String(index + 1).padStart(2, "0") + " / " + String(items.length).padStart(2, "0")
     : isWorkCategory ? "CASE " + d.caseNumber : "WORKS";
-  view.classList.toggle("wide", key === "profile" || isWorkCategory || isCase);
+  view.classList.toggle("wide", key === "profile" || key === "works" || key === "skill" || isWorkCategory || isCase);
   view.classList.toggle("case-view", isCase);
   view.classList.toggle("work-category-view", isWorkCategory || key === "officialDaily");
   view.classList.add("open");
