@@ -518,7 +518,7 @@ const DATA = {
             </div>
             <span class="work-action">4 个项目 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-official.webp?v=rose-garden199" alt="" loading="lazy" /></div>
+          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-official.webp?v=rose-garden200" alt="" loading="lazy" /></div>
         </a>
         <a class="work-entry tone-violet" data-idx="02" role="button" tabindex="0" data-goto="creatorWork">
           <div class="work-entry-copy">
@@ -535,7 +535,7 @@ const DATA = {
             </div>
             <span class="work-action">2 个部分 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-kol-cropped.webp?v=rose-garden199" alt="" loading="lazy" /></div>
+          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-kol-cropped.webp?v=rose-garden200" alt="" loading="lazy" /></div>
         </a>
         <a class="work-entry tone-ember" data-idx="03" role="button" tabindex="0" data-goto="dataWork">
           <div class="work-entry-copy">
@@ -550,7 +550,7 @@ const DATA = {
             </div>
             <span class="work-action">2 个案例 · 查看 <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-data.webp?v=rose-garden199" alt="" loading="lazy" /></div>
+          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-data.webp?v=rose-garden200" alt="" loading="lazy" /></div>
         </a>
         <a class="work-entry tone-rose" data-idx="04" role="button" tabindex="0" data-goto="caseRoseGarden" data-track-only="game">
           <div class="work-entry-copy">
@@ -565,7 +565,7 @@ const DATA = {
             </div>
             <span class="work-action">查看案例 <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-game-cropped.webp?v=rose-garden199" alt="" loading="lazy" /></div>
+          <div class="work-visual"><img class="work-entry-illus" src="assets/pet/card-game-cropped.webp?v=rose-garden200" alt="" loading="lazy" /></div>
         </a>
       </nav>
     `,
@@ -982,7 +982,7 @@ const DATA = {
               <span class="work-kicker">个人 · 抖音</span>
               <h3>cos 账号运营</h3>
             </div>
-            <img class="project-preview" src="assets/previews/personal-asuka-hero.webp?v=rose-garden199" data-original-src="assets/case/personal-asuka-hero.jpg?v=rose-garden199" alt="" width="800" height="450" loading="lazy" decoding="async" />
+            <img class="project-preview" src="assets/previews/personal-asuka-hero.webp?v=rose-garden200" data-original-src="assets/case/personal-asuka-hero.jpg?v=rose-garden200" alt="" width="800" height="450" loading="lazy" decoding="async" />
           </div>
           <p>Cos 是我坚持了十年的爱好。这里放一些账号记录、拍照前的构思，还有我喜欢的角色和画面。</p>
           <div class="case-stats">
@@ -1049,7 +1049,7 @@ const DATA = {
 
 
       <header class="case-banner">
-        <img class="case-banner-image" src="assets/previews/hero.webp?v=rose-garden199" data-original-src="assets/case/hero.jpg?v=rose-garden199" alt="" width="1000" height="542" decoding="async" />
+        <img class="case-banner-image" src="assets/previews/hero.webp?v=rose-garden200" data-original-src="assets/case/hero.jpg?v=rose-garden200" alt="" width="1000" height="542" decoding="async" />
         <div class="case-banner-copy">
           <p class="case-detail-kicker">网易互娱《大唐无双》· 2026 年末</p>
           <h3 class="case-detail-title">资料片宣发与<span>赛事内容</span></h3>
@@ -1773,8 +1773,8 @@ const DATA = {
           </div>
         </header>
         <figure class="case-shot">
-          <a class="shot-frame" href="assets/case/rose-cover.jpg?v=rose-garden199" data-shot>
-            <img src="assets/case/rose-cover.jpg?v=rose-garden199" alt="游戏内实机画面：玫瑰主路、路灯、花海、远处喷泉与任务面板" width="1280" height="722" loading="eager" fetchpriority="high" decoding="async" />
+          <a class="shot-frame" href="assets/case/rose-cover.jpg?v=rose-garden200" data-shot>
+            <img src="assets/case/rose-cover.jpg?v=rose-garden200" alt="游戏内实机画面：玫瑰主路、路灯、花海、远处喷泉与任务面板" width="1280" height="722" loading="eager" fetchpriority="high" decoding="async" />
           </a>
           <figcaption><b>花园主路实机画面</b><span>游戏里直接截的，左上角是任务面板</span></figcaption>
         </figure>
@@ -2272,7 +2272,7 @@ const DATA = {
 
       <section class="personal-hero-card" aria-label="明日香 cos 视觉引导">
         <a class="personal-hero-photo" href="assets/case/personal-asuka-hero.jpg" data-shot>
-          <img src="assets/previews/personal-asuka-hero.webp?v=rose-garden199" data-original-src="assets/case/personal-asuka-hero.jpg?v=rose-garden199" alt="夕阳下的明日香 cos 剪影照片" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" />
+          <img src="assets/previews/personal-asuka-hero.webp?v=rose-garden200" data-original-src="assets/case/personal-asuka-hero.jpg?v=rose-garden200" alt="夕阳下的明日香 cos 剪影照片" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" />
         </a>
         <div class="personal-hero-copy">
           <span class="work-kicker">HOBBY 01 / COSPLAY</span>
@@ -2719,7 +2719,7 @@ const DATA = {
           </div>
           <div class="contact-platforms"><span>内容平台</span><div class="tags"><span class="tag" data-track-only="game">抖音 · cosplay</span><span class="tag" data-track-only="marketing">抖音 · 内容创作</span><span class="tag">B 站</span><span class="tag">小红书</span></div></div>
         </div>
-        <div class="contact-art"><img src="assets/pet/contact-guide-optimized.webp?v=rose-garden199" alt="" width="720" height="720" decoding="async" /></div>
+        <div class="contact-art"><img src="assets/pet/contact-guide-optimized.webp?v=rose-garden200" alt="" width="720" height="720" decoding="async" /></div>
       </section>
     `,
   },

@@ -5090,15 +5090,19 @@ html[data-theme="dark"] #app.dock-layout .hero h1 span:last-child { color: #efaa
 }
 html[data-theme] #view :is(.view-head h2, .case-detail-title, .work-entry h3, .work-map-head h3, .resume-sec-head h3, .games-heading h3, .works-overview h3, .contact-copy h3) { font-weight: 800; }
 #view .work-entry .work-visual {
-  width: 128px;
-  height: 128px;
+  width: 108px;
+  height: 108px;
   align-self: center;
   background: radial-gradient(circle, color-mix(in srgb, var(--tone-spine) 15%, transparent) 0 47%, transparent 48%);
 }
-#view .work-entry .work-visual .work-entry-illus { width: 120px; height: 120px; object-fit: contain; }
+#view .work-entry .work-visual .work-entry-illus { width: 100px; height: 100px; object-fit: contain; }
+#view .work-entry.tone-rose .work-visual { width: 148px; height: 148px; }
+#view .work-entry.tone-rose .work-visual .work-entry-illus { width: 144px; height: 144px; }
 @media (max-width: 520px) {
-  #view .work-entry .work-visual { width: 96px; height: 96px; }
-  #view .work-entry .work-visual .work-entry-illus { width: 90px; height: 90px; }
+  #view .work-entry .work-visual { width: 86px; height: 86px; }
+  #view .work-entry .work-visual .work-entry-illus { width: 80px; height: 80px; }
+  #view .work-entry.tone-rose .work-visual { width: 118px; height: 118px; }
+  #view .work-entry.tone-rose .work-visual .work-entry-illus { width: 114px; height: 114px; }
 }
 @media (max-width: 640px) {
   #view .contact-layout { grid-template-columns: minmax(0, 1fr); gap: 10px; padding-top: 0; }
