@@ -720,9 +720,9 @@ html[data-theme="dark"] .hint kbd { border-bottom-color: rgba(255, 255, 255, .22
   width: auto;
   display: block;
 }
-.employer-logos .logo-netease-dark { display: none; }
-html[data-theme="dark"] .employer-logos .logo-netease-light { display: none; }
-html[data-theme="dark"] .employer-logos .logo-netease-dark { display: block; }
+.logo-netease.logo-netease-dark { display: none; }
+html[data-theme="dark"] .logo-netease.logo-netease-light { display: none; }
+html[data-theme="dark"] .logo-netease.logo-netease-dark { display: block; }
 
 /* ---------- 内容页（整页） ---------- */
 .view {
@@ -1008,11 +1008,20 @@ html[data-theme="dark"] .employer-logos .logo-netease-dark { display: block; }
 }
 #view.wide .view-inner { max-width: 1120px; }
 .resume-date {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
   font-family: ui-monospace, Consolas, monospace;
   font-size: 12px;
   letter-spacing: .08em;
   color: var(--dim);
   padding-top: 4px;
+}
+.resume-date img {
+  height: 16px;
+  width: auto;
+  display: block;
 }
 .resume-item h4 {
   font-size: 17px;

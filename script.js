@@ -446,7 +446,11 @@ const DATA = {
         <header class="resume-sec-head"><h3>实习经历</h3><em>INTERNSHIP</em></header>
 
         <div class="resume-item">
-          <div class="resume-date">2026.09–2027.01</div>
+          <div class="resume-date">
+            <span class="resume-date-text">2026.09–2027.01</span>
+            <img class="logo-netease logo-netease-light" src="assets/employer/netease.png" alt="网易游戏" />
+            <img class="logo-netease logo-netease-dark" src="assets/employer/netease-dark.png" alt="网易游戏" />
+          </div>
           <div>
             <h4>网易互娱 · 用户增长营销实习</h4>
             <div class="resume-stats tone-ember" role="group" aria-label="网易互娱实习成果">
@@ -465,7 +469,10 @@ const DATA = {
         </div>
 
         <div class="resume-item">
-          <div class="resume-date">2026.06 — 2026.09</div>
+          <div class="resume-date">
+            <span class="resume-date-text">2026.06 — 2026.09</span>
+            <img class="resume-logo" src="assets/employer/yingshang.png" alt="赢商网" />
+          </div>
           <div>
             <h4>广东赢商网 · 数据运营实习</h4>
             <div class="resume-stats tone-blue" role="group" aria-label="赢商网实习成果">
