@@ -3622,7 +3622,6 @@ html[data-theme="light"] #app {
     color-mix(in srgb, var(--section-accent) 2%, var(--work-surface));
   box-shadow: none;
 }
-.work-entry:nth-child(2n) { margin-top: 46px; }
 .work-entry::after {
   content: attr(data-idx);
   position: absolute;
@@ -3641,7 +3640,6 @@ a.work-entry:hover {
 }
 @media (max-width: 900px) {
   .work-index { grid-template-columns: minmax(0, 1fr); }
-  .work-entry:nth-child(2n) { margin-top: 0; }
   .work-entry::after { display: none; }
 }
 
@@ -3780,20 +3778,12 @@ html[data-theme="dark"] #view .focus-panel.is-hero {
   pointer-events: none;
   filter: drop-shadow(0 6px 10px rgba(60, 45, 25, .16));
 }
-.work-entry:first-child .work-entry-illus,
-.work-entry:last-child .work-entry-illus { width: 150px; }
 @media (max-width: 900px) {
-  .work-entry-illus,
-  .work-entry:first-child .work-entry-illus,
-  .work-entry:last-child .work-entry-illus { width: 96px; }
+  .work-entry-illus { width: 96px; }
 }
 @media (max-width: 520px) {
-  .work-entry-illus,
-  .work-entry:first-child .work-entry-illus,
-  .work-entry:last-child .work-entry-illus { width: 76px; }
+  .work-entry-illus { width: 76px; }
 }
-.work-entry:first-child,
-.work-entry:last-child { grid-column: 1 / -1; }
 .work-entry:hover {
   transform: translateY(-2px);
   border-color: #c9bfa6;
@@ -3814,9 +3804,6 @@ html[data-theme="dark"] #view .focus-panel.is-hero {
 .work-action { margin-top: 14px; padding-top: 13px; border-top: 1px solid #ece4d4; color: #1f4a41; }
 .work-action > span { border-color: #cfc7b0; color: #1f4a41; }
 .work-entry::after { display: none; }
-@media (max-width: 900px) {
-  .work-entry:first-child, .work-entry:last-child { grid-column: 1 / -1; }
-}
 
 /* 案例页相框：圆角纸卡 + 柔光阴影，去掉顶部粗色条 */
 html[data-theme="light"] #view :is(.case-shot, .case-doc, .kf-card .shot-frame) {
