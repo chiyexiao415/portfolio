@@ -15,7 +15,7 @@
   })();
 </script>
 <title>陈宇萱 · PLAYER FILE</title>
-<link rel="stylesheet" href="style.css?v=rose-garden144" />
+<link rel="stylesheet" href="style.css?v=rose-garden145" />
 </head>
 <body>
 
@@ -110,6 +110,15 @@
     </div>
   </section>
 
+  <div class="employer-bar">
+    <span class="employer-label">实习公司</span>
+    <span class="employer-logos">
+      <img class="logo-netease logo-netease-light" src="assets/employer/netease.png" alt="网易游戏" />
+      <img class="logo-netease logo-netease-dark" src="assets/employer/netease-dark.png" alt="网易游戏" />
+      <img src="assets/employer/yingshang.png" alt="赢商股份" />
+    </span>
+  </div>
+
   <footer class="hint"><kbd>↑↓</kbd> 选择<i>·</i><kbd>ENTER</kbd> 进入<i>·</i><kbd>ESC</kbd> 返回</footer>
 </main>
 
@@ -182,7 +191,7 @@
   (() => {
     const refresh = new URLSearchParams(location.search).get("v");
     const siteScript = document.createElement("script");
-    const hostedScript = `script.js?v=rose-garden144${refresh ? `&refresh=${encodeURIComponent(refresh)}` : ""}`;
+    const hostedScript = `script.js?v=rose-garden145${refresh ? `&refresh=${encodeURIComponent(refresh)}` : ""}`;
     siteScript.src = location.protocol === "file:" ? "script.js" : hostedScript;
     document.body.append(siteScript);
   })();
